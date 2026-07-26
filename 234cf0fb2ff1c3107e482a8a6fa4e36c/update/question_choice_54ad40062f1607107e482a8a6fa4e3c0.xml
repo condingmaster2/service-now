@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
-        <misc>2500</misc>
+        <misc>0</misc>
         <order>100</order>
         <published_ref/>
         <question display_value="Laptop">f53dc0022f9207107e482a8a6fa4e3a0</question>
