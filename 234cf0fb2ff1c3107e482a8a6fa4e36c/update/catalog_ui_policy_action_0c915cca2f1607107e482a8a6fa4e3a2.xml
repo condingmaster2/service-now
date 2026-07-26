@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item/>
+        <catalog_variable>IO:f48f00862f1607107e482a8a6fa4e37d</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-26 15:58:09</sys_created_on>
+        <sys_id>0c915cca2f1607107e482a8a6fa4e3a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>justification</sys_name>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_0c915cca2f1607107e482a8a6fa4e3a2</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-26 15:58:09</sys_updated_on>
+        <table/>
+        <ui_policy display_value="Justification Policy">f87054c22f1607107e482a8a6fa4e396</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>justification</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=0c915cca2f1607107e482a8a6fa4e3a2"/>
+</record_update>
