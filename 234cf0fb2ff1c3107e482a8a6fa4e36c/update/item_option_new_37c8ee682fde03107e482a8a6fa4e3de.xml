@@ -5,8 +5,8 @@
         <cat_item display_value="create Project issue">936e46e42f5e03107e482a8a6fa4e3a7</cat_item>
         <category/>
         <choice_direction>down</choice_direction>
-        <choice_field/>
-        <choice_table/>
+        <choice_field>issue_category</choice_field>
+        <choice_table>x_2128720_techno_0_project_issue</choice_table>
         <conversational_label/>
         <create_roles/>
         <default_html_value/>
@@ -33,10 +33,10 @@
         <instructions/>
         <layout>normal</layout>
         <list_table/>
-        <lookup_dependent_question/>
+        <lookup_dependent_question display_value="Staus Field">541d8ea52f1643107e482a8a6fa4e395</lookup_dependent_question>
         <lookup_label/>
         <lookup_price/>
-        <lookup_source/>
+        <lookup_source>choices</lookup_source>
         <lookup_table/>
         <lookup_unique>false</lookup_unique>
         <lookup_value/>
@@ -84,18 +84,18 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-22 11:14:19</sys_created_on>
         <sys_id>37c8ee682fde03107e482a8a6fa4e3de</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Issue Type</sys_name>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
         <sys_update_name>item_option_new_37c8ee682fde03107e482a8a6fa4e3de</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-22 12:27:04</sys_updated_on>
+        <sys_updated_on>2026-07-26 14:20:44</sys_updated_on>
         <table/>
         <tooltip/>
         <topic_block/>
-        <type>5</type>
+        <type>18</type>
         <ui_page/>
         <unique>false</unique>
         <use_dynamic_default>false</use_dynamic_default>
