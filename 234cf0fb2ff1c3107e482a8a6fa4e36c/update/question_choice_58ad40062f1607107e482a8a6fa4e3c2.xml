@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
+        <misc>2000</misc>
         <order>200</order>
         <published_ref/>
         <question display_value="Laptop">f53dc0022f9207107e482a8a6fa4e3a0</question>
+        <rec_misc>0</rec_misc>
         <sys_class_name>question_choice</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-26 15:40:57</sys_created_on>

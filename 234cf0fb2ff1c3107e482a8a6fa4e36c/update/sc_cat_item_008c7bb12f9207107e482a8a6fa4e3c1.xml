@@ -20,7 +20,7 @@
         <group/>
         <hide_sp>false</hide_sp>
         <icon/>
-        <ignore_price>true</ignore_price>
+        <ignore_price>false</ignore_price>
         <image/>
         <location/>
         <make_item_non_conversational>false</make_item_non_conversational>
@@ -67,21 +67,21 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-26 15:37:03</sys_created_on>
         <sys_id>008c7bb12f9207107e482a8a6fa4e3c1</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_name>TechNova Developer Laptop</sys_name>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
         <sys_update_name>sc_cat_item_008c7bb12f9207107e482a8a6fa4e3c1</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-26 16:17:06</sys_updated_on>
+        <sys_updated_on>2026-07-26 16:31:26</sys_updated_on>
         <taxonomy_topic/>
         <template/>
         <template_manager_roles/>
         <type>item</type>
         <use_sc_layout>true</use_sc_layout>
         <vendor/>
-        <version>1</version>
+        <version>2</version>
         <visible_bundle>true</visible_bundle>
         <visible_guide>true</visible_guide>
         <visible_standalone>true</visible_standalone>
