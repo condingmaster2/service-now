@@ -14,4 +14,4 @@ jobs:
           nowPassword: ${{ secrets.SN_PASSWORD }}
           nowSourceInstance: ${{ vars.SN_INSTANCE_DOMAIN }}
           appSysID: 234cf0fb2ff1c3107e482a8a6fa4e36c
-          branch: main
+          branch: sn_instances/dev424445
