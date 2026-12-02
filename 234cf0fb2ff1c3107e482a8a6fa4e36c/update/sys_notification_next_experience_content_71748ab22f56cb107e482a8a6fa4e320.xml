@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_notification_next_experience_content">
+    <sys_notification_next_experience_content action="INSERT_OR_UPDATE">
+        <action_name/>
+        <action_payload/>
+        <active>true</active>
+        <is_default>false</is_default>
+        <message><![CDATA[New Project Created
+Name: ${name} with 
+No Of Archietect: ${no_of_archietect}
+No Of Developer: ${no_of_developer}
+No Of Qa: ${no_of_qa}]]></message>
+        <message_heading><![CDATA[New Project]]></message_heading>
+        <name>Notification</name>
+        <notification display_value="Flow Req1">9693ca322f56cb107e482a8a6fa4e360</notification>
+        <route display_value="Next Experience Route">bccd1214533201107cd3ddeeff7b1289</route>
+        <sys_class_name>sys_notification_next_experience_content</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 08:16:39</sys_created_on>
+        <sys_id>71748ab22f56cb107e482a8a6fa4e320</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Notification</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_notification_next_experience_content_71748ab22f56cb107e482a8a6fa4e320</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 08:16:39</sys_updated_on>
+        <use_action>false</use_action>
+    </sys_notification_next_experience_content>
+</record_update>

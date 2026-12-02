@@ -1,25 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
     <question_choice action="INSERT_OR_UPDATE">
         <inactive>false</inactive>
-        <misc>0</misc>
+        <misc>2500</misc>
         <order>100</order>
         <published_ref/>
         <question display_value="Laptop">f53dc0022f9207107e482a8a6fa4e3a0</question>
-        <rec_misc>0</rec_misc>
         <sys_class_name>question_choice</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-26 15:40:57</sys_created_on>
         <sys_id>54ad40062f1607107e482a8a6fa4e3c0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Mac Book Pro 16</sys_name>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
         <sys_update_name>question_choice_54ad40062f1607107e482a8a6fa4e3c0</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-26 15:40:57</sys_updated_on>
+        <sys_updated_on>2026-07-27 07:06:27</sys_updated_on>
         <text>Mac Book Pro 16</text>
         <value>mac_book_pro_16</value>
     </question_choice>
     <fx_price action="delete_multiple" query="id=54ad40062f1607107e482a8a6fa4e3c0"/>
+    <fx_price action="INSERT_OR_UPDATE">
+        <amount>2500</amount>
+        <currency display_value="USD">USD</currency>
+        <field>misc</field>
+        <id>54ad40062f1607107e482a8a6fa4e3c0</id>
+        <parent/>
+        <reference_amount>2500</reference_amount>
+        <reference_currency display_value="USD">USD</reference_currency>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-27 07:06:28</sys_created_on>
+        <sys_id>e97127862fde47107e482a8a6fa4e39f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-27 07:06:28</sys_updated_on>
+        <table>question_choice</table>
+        <type>calculated</type>
+    </fx_price>
 </record_update>

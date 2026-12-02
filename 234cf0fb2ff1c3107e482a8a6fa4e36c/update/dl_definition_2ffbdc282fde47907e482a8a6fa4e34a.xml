@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="dl_definition">
+    <dl_definition action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <matcher_table>x_2128720_techno_0_esource_group_lookup</matcher_table>
+        <name>Resource Allocation</name>
+        <run_on_form_change>true</run_on_form_change>
+        <run_on_insert>true</run_on_insert>
+        <run_on_update>false</run_on_update>
+        <source_table>x_2128720_techno_0_resource_allocation</source_table>
+        <sys_class_name>dl_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 00:54:24</sys_created_on>
+        <sys_id>2ffbdc282fde47907e482a8a6fa4e34a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Resource Allocation</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>dl_definition_2ffbdc282fde47907e482a8a6fa4e34a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-27 01:42:51</sys_updated_on>
+    </dl_definition>
+</record_update>

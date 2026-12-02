@@ -8,7 +8,7 @@
         <can_cancel>false</can_cancel>
         <category display_value="Technova Services">294a9eac2f9e03107e482a8a6fa4e3e8</category>
         <cc_render_type>system</cc_render_type>
-        <checked_out>false</checked_out>
+        <checked_out>true</checked_out>
         <cost>0</cost>
         <custom_cart/>
         <delivery_plan display_value="DEFAULT">523da512c611228900811a37c97c2014</delivery_plan>

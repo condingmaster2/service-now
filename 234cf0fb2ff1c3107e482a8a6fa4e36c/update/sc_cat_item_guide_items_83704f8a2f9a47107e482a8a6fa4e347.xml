@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_guide_items">
+    <sc_cat_item_guide_items action="INSERT_OR_UPDATE">
+        <condition>IO:7151d6ca2f1647107e482a8a6fa4e323=^ORIO:02919ac62f1647107e482a8a6fa4e3b1IN2,3^EQ</condition>
+        <guide display_value="New Employee Onboarding Request">6360164a2f1647107e482a8a6fa4e39c</guide>
+        <ignore_mandatory_eval>false</ignore_mandatory_eval>
+        <item display_value="Noise-Cancelling Headphones">5dcbc6c62fd247107e482a8a6fa4e314</item>
+        <order>3</order>
+        <quantity>1</quantity>
+        <requested_by/>
+        <requested_for/>
+        <show_quantity>false</show_quantity>
+        <sys_class_name>sc_cat_item_guide_items</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-27 04:43:38</sys_created_on>
+        <sys_id>83704f8a2f9a47107e482a8a6fa4e347</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>5dcbc6c62fd247107e482a8a6fa4e314</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sc_cat_item_guide_items_83704f8a2f9a47107e482a8a6fa4e347</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-27 04:55:03</sys_updated_on>
+        <use_sc_layout>true</use_sc_layout>
+    </sc_cat_item_guide_items>
+</record_update>

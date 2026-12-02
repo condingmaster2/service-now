@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0c34c09c2fca87107e482a8a6fa4e385" label="Employee Skills" max_length="40" name="x_2128720_techno_0_employee_skills" type="collection">
+        <element label="Employee" max_length="32" name="employee" reference="sys_user" type="reference"/>
+        <element choice="1" label="Proficiency" max_length="40" name="proficiency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Advanced" sequence="0" value="Advanced"/>
+                <element inactive_on_update="false" label="Intermediate" sequence="1" value="Intermediate"/>
+                <element inactive_on_update="false" label="Beginner" sequence="0" value="Beginner"/>
+                <element inactive_on_update="false" label="Expert" sequence="2" value="Expert"/>
+            </choice>
+        </element>
+        <element label="Skill" max_length="32" name="skill" reference="x_2128720_techno_0_skills" type="reference"/>
+        <index name="index">
+            <element name="employee"/>
+        </index>
+        <index name="index2">
+            <element name="skill"/>
+        </index>
+    </element>
+</database>

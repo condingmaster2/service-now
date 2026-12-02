@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="35304fe82fd243107e482a8a6fa4e3c9" extends="dl_matcher" label="Test Data Lookup Catalog" max_length="40" name="x_2128720_techno_0_test_data_lookup_catalog" type="collection">
+        <element choice="1" label="Severity" max_length="40" name="severity" type="choice">
+            <choice/>
+        </element>
+        <element label="Project" max_length="32" name="project" reference="x_2128720_techno_0_technova_project_management" type="reference"/>
+        <index name="index">
+            <element name="project"/>
+        </index>
+    </element>
+</database>

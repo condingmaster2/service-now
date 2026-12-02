@@ -1,0 +1,871 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1800000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>purchase_approval_reques</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item.sys_id","label":"Trigger - Service Catalog➛Requested Item Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_req_item","column_name":"sys_id","usedInstances":{"47321067-3381-438d-970e-3c081e1e2d94":[null]}},{"name":"47321067-3381-438d-970e-3c081e1e2d94.Record","label":"1 - Look Up Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"0c63b837-b688-4fa6-9387-16afab07dbf1":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0c63b837-b688-4fa6-9387-16afab07dbf1.record.approval","label":"2➛Requested Item Record➛Approval","reference":"","reference_display":"Approval","type":"choice","base_type":"choice","parent_table_name":"sc_req_item","column_name":"approval","choices":[{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Not Yet Requested"}},"sequence":0.0,"label":"Not Yet Requested","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Not Yet Requested","value":"not requested"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Requested"}},"sequence":1.0,"label":"Requested","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Requested","value":"requested"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":2.0,"label":"Approved","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Approved","value":"approved"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":3.0,"label":"Rejected","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Rejected","value":"rejected"}],"usedInstances":{"93a01972-764f-4578-8684-bc7077008e91":["condition"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"8e5e074b-8def-430c-bb8f-757add2da78b":["record"]},"attributes":{"default_search_field":"number"}},{"name":"47321067-3381-438d-970e-3c081e1e2d94.Record.sys_created_by","label":"1 - Look Up Record➛Requested Item Record➛Created by","reference":"","reference_display":"Created by","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"sys_created_by","usedInstances":{"8e5e074b-8def-430c-bb8f-757add2da78b":["parm1"]}}]</label_cache>
+        <master_snapshot>7087f78b2fba4b507e482a8a6fa4e306</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Purchase Approval Reques</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>0b873b8b2fba4b507e482a8a6fa4e360</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:00</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9f90774b2f7a4b507e482a8a6fa4e3d8</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_name>Purchase Approval Reques</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_hub_flow_9f90774b2f7a4b507e482a8a6fa4e3d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:18</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>b197bb8b2fba4b507e482a8a6fa4e350</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_variable_value action="delete_multiple" query="document_key=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0b873b8b2fba4b507e482a8a6fa4e360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:17</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=9f90774b2f7a4b507e482a8a6fa4e3d8^sys_idNOT INe390774b2f7a4b507e482a8a6fa4e3da"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>9f90774b2f7a4b507e482a8a6fa4e3d8</id>
+        <name>Purchase Approval Reques</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:00</sys_created_on>
+        <sys_id>e390774b2f7a4b507e482a8a6fa4e3da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:18:00</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=e390774b2f7a4b507e482a8a6fa4e3da"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=9f90774b2f7a4b507e482a8a6fa4e3d8^sys_idNOT IN03c0b74f2f7a4b507e482a8a6fa4e320,d4d07b4f2f7a4b507e482a8a6fa4e372"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</model>
+        <model_id>9f90774b2f7a4b507e482a8a6fa4e3d8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_9f90774b2f7a4b507e482a8a6fa4e3d8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:47</sys_created_on>
+        <sys_id>03c0b74f2f7a4b507e482a8a6fa4e320</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:54</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=03c0b74f2f7a4b507e482a8a6fa4e320"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</model>
+        <model_id>9f90774b2f7a4b507e482a8a6fa4e3d8</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_9f90774b2f7a4b507e482a8a6fa4e3d8</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:53</sys_created_on>
+        <sys_id>d4d07b4f2f7a4b507e482a8a6fa4e372</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:55</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d4d07b4f2f7a4b507e482a8a6fa4e372"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=9f90774b2f7a4b507e482a8a6fa4e3d8^sys_idNOT INbdc03b8b2f7a4b507e482a8a6fa4e3a8"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:42</sys_created_on>
+        <sys_id>bdc03b8b2f7a4b507e482a8a6fa4e3a8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:58</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TXWvbMBT9K0FPG3hgJ2uz+G0UCoFuhabrSxlGka4SMVlyJdmtF/rfd29sJ2nnjUH3Jt2vc3TP0f2OGb4Gw3J2U9vJpXGPk6VlCdM2grfc3LYVYFJsnRaA8e5wpUNk+f2OqRU81GAxlX/IEqbuuKmpfs3Fj413tZXYo65OIBRBaDs5VkzeSVC8NvE91S5LvqEJdF6BARFBslxxEwAj38Lp7YsOQdtNH3hO/sxHOQ9/5/Oy4g0svies5Fby6Hx7LPKuvIWyMjzCIei8BM/yLE0T1hDRVRuWskO1vCR8X9uCGBaaRGn61+BR6oDD2rtjRGy1kR4s6oIUKu5xQqT5u1epiJIWg+oXg7CagM/TRSrm08V8Pk1nszRVZ2sllBDzT1l6np0tsG7cLqN04yvvnL4XniJYebLG33fmgctra46BLZqye2vJn4L+icM/plSnwHeaU+5wLfodDeshFmHvWvPvfmzGDN0/JCXHjc164aVmzILDKsgtPdrF/yeYvZnglAh2q7uuonZoITYjafnaUE9oQye4B4EtRfR6s8FGbHKmLu3XMV/07E+8WwdUCypyBEk8fJrV1j3eDHJearun1CeNE9wcbjwi8rqOtL8d47Lh2EGOjh4xnveuKB5q6tj/ngGr2L+ICoLwuoqfRdQNHL7yL2htBDgfBQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=9f90774b2f7a4b507e482a8a6fa4e3d8^sys_idNOT INb611bb0b2f7a4b507e482a8a6fa4e34b,ba91f38f2f7a4b507e482a8a6fa4e338,ea53b3cf2f7a4b507e482a8a6fa4e33f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:20:08</sys_created_on>
+        <sys_id>b611bb0b2f7a4b507e482a8a6fa4e34b</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:59</sys_updated_on>
+        <ui_id>47321067-3381-438d-970e-3c081e1e2d94</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VYW1PrNhD+Kxo/0mDs3EOfGChTZtrDzOH0vACjkS05UStLRpLDbfLfu7LsJEAIIaQ9nKeMpdXut7vfrla5fAw4DQ4DOopG2WjUGw6iqNOJon6/k5I4STr9NIkS0g1agSQ5A0lLEsHgc0pE6b5NijW7wdyyHFYpN4Ug99/rza/spmTGMorO/H464YJqJoPDy+tWUBANSi3TweHjsy17XzAsSMIEqPnmbKIvDkBrY7xPDr/E7ww0n1h61UpThyVqBezOMkkZmMqIMKwV5ERSYpW+n69oRui5FIuFCZcWNAZO+M7wB1A/jJxcxsCtlPm9+SeuY+WX04niKTsvLFfSr3igflOJMpdfvAMuyiwjpbBNlGGlNKCPFQ6zA1Ejyi4m6vZrY/CUy8q9elOolIj5F7FW86S0zLhcMMFyUIRzUhRcjnGh1ZRXhwFLHo4FfISZULdg1PCxDEnqgIcQIhKewvpJtfydaO68+BPUwGEAxAVkG/ugG1XqKipTnIrSVBuaSON1BbMqVvimdCi917V/2IcIBEyqeWGP4MCU1a7MWg2le2spMlpQIlWScmfTLPP63mBOr0o4TB8fL5ieQn7QMTgo1BjHofbUrogfeuHZ7GUFbKtmu0I5XvZk0yisPLwqNHXJPFmrSybeWcl0o+gHFY3V5eermbeqwDv8RinEdC0J6CLfRmmLfeSWauElrbdm6Clngj5p5RuAaw6fO7Kh5P41vDVBM2fjWU9v//Q9/YP0zCj2ceFScFldfaAQzHxi3vbWUiOJn/GgSv9SB3drxKQv2UuQVehh+y5b5bXh7wYgm4MXgAh98yhXAG/6a6O+pm5nZ9TttN9HXSDO5eMc/TxqKwLcTE4udY38g5Mnz+WBREsH4tn1nPrH29mM32uz7Ww+q83Ou4pzmVl+5+QVgu14Lvufi7jlDE7gaG0P+2LFt5yOmV1Yb6SosrdE/LNqv2bXvIYq97aY8XwX9GsuIov6cR9rRN0kdrB3Jff2jlJgmUHO64OjKgzIhQGVBiKH7IQhh9etqORvltoQXVQ6UA5DKtLMlloigiqGhchp9PeSLPMEfrhBKssMs3BRoV9ixCX6TWul0e9Qs8KZuGA++BWYKeGiet6oiosG1ZFCZQHACg1Q3ZmrILwKEMmgOzXw3HF2R/JCsENAo5GZQDAgkSny82YjGAKFxmOmw7TUwDgbVoJVVTi/wOqvTlft2VyLWzwIZrPFGLH20ZUsTdQ8wzlUBQdo8DpMofAMJprhTJWS4nrAXxSpq5KMaxiDvfCqh2SFTUGD8xly0mguvYs+voF3zcGzDDXu1RgMAvdQ5R6au/e+YLzS/bs7nKw/0v1PgadV6OGhVizljjluv3IDvJG1Nenf8HrYEFS8U1Afvz9W8X3lPfIG1p/i1f/Rd3zKSNJtk/6gE8dRFEd0EA0Hg3jYT7I+GXSzRaFhbGQKlxBozoAYoB43RGiyGr1sLf4m2vqvKbhkDk5rFZvibQ6fKOk6dXtgkQMMeUYN4LddqvtFopRgRC7o2fthDeOz/HtVcjdj/7EqQ//VnORNPklHyf+S/KZkZ44UQxa1hzFN94eDeLDfzWh/f0RJb5+Mkt6gQ1nazbaZhnylXP8Lrq8WBsYVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b611bb0b2f7a4b507e482a8a6fa4e34b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:22:19</sys_created_on>
+        <sys_id>ba91f38f2f7a4b507e482a8a6fa4e338</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:59</sys_updated_on>
+        <ui_id>0c63b837-b688-4fa6-9387-16afab07dbf1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VyW7bMBD9FYNn2aUW27JvAYwAOTQB3CKXOBAoceQQoJaQlBPX8L93SEmOszQ1ggBtgeo2w1nem3kUb3ZEcDInEXDqz/xJFvphGFAaxJGfTsLUD3jIAHzikZIVgJEKskpxtDdMNtax20XTMPDpZDoMw9gfRmHMh7MphWGY0dgHHwI+i0ZLl7ffYyYXupZse90VQE92JyRXUJL5za1HaqawlwFF5rsXR2ZbQyJZChITF1XWFFCawcUCa5zKo89e9kReErM90OZd9URYJx5ZPD71CDwaKDlgu5xJDR4pWMmZqdSWzI1q0KGA8atSbg8Rd6I0LdOCPWrxA+tH1MblgNSybgoHM+km1A+nEhlc1UZUZesxLJX95CrZFOVlS8HOFnLWSHM020ZjPagtZAuiRZh/u6seln2/c1E6dh1aWWVMHixmjBJpY0DbdYAEN5SC1bUo10mtqo1wyQilGK0lGqNcVg/YU4t1OWKZxT3CAbHROfoXzn3NlLAkvmIZTN478sl9Y/u2NDrAiePsCCduURiqMyVqc4aFN9DB3HudkNPxewLIZk/7Pqr5JGadJQruE2GgeC3UJdw3oA3wwUV7/jHZfreNB5dt41NBP0v+BYlOuM98nW7Hn6bb+A/ptkP0jwn3d3Klwbv/q6NNO4XqI6kybfE4TmtVNfWqoTTku1Wv2hWZr8hZbXmCGnwZ4KwYjmxFvFVbwwWwcerPpnEa5NNJlI7pFKI4YDGb5CyCkEUuXG81/gVPjH/jD/83Q/3gHYYCgRsYtBS9k7fZFzgXILl+Y739Je4aJJuuweEB+rSb7E+o+/6/Q5/4Dt3+BHJ3qD1SCQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ba91f38f2f7a4b507e482a8a6fa4e338"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>93a01972-764f-4578-8684-bc7077008e91</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:29:57</sys_created_on>
+        <sys_id>ea53b3cf2f7a4b507e482a8a6fa4e33f</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:59</sys_updated_on>
+        <ui_id>8e5e074b-8def-430c-bb8f-757add2da78b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2WW2/bNhTHv4qgZ8ugSOrmt2BphwBbWyRdX4pCoMhDW4MsOZSUxgvy3Xuoiy9x4wROgmLDXgzwdq7/n4++3rm5cmduLAUjoEBrRpjvkygSSaCEjBKWaT8Bd+KWYgl4E26gbNJuMXFvRNHaTT8jXGvJqM4EzwISAY+piEWoBQcWULyq8npViPWX4cVtSn0aR5SkDchFWaVk+qk1ciFqcM5WK1OhaecSrvGlXOSFMlC6s6/fJu5KGPTdgHFndw+OmvUK0kJkUKCDS9CAJ9KG+dwUx7fvbI6PpGyd4J7ZMV8ZZcPxJy7cNlAqQHdaFDVM3KUolWgqs3ZnjWlxw4BQH8tivbmxyNHVzD2HOjegnKt13cDS6SJwmoVonHpRtYVyMnC0veFao7d1/g9GwehkJ5CZW6/rPlYD87y2Ndo5T4cOjPlhde0lI5q8KrsyV7mEj6tuOXNtqiIrHjMrq6Jdlh/6Atn2ghZt0YztxZ22RpewsvWwGQ7p6qtF9X3Tm/d52ZVuOCwqKYrNSjSNybO2gdq2us0/Y+X/+El3oYCljW4pVqu8nKdWPHlnFqNcTucFLqa6qL5jOHU+L6dC2hyn2BgxfY/75932F2Fym/CfaKZLsff4oNdt/leZX7dwYSUFQBioSHuR4NzjPMi8LOPMkyRIEkEo1T5177sepNetTa0v1VCUtC80XqilyVfNGcZ1A0P+95MBTUmO6VbwrU4NSJTiDpZ3d1dgbrCrzm+Ya1HNU39qAKOvmzRHmd3fH4J5MnDnlWxtH5yL8xG5Z4S+xXWI/WEuA29qsJ7makscfQ3ifrf66N07VfY3yMbRploifOBAj2HHwRHuHsHsKFSnMNQn9EoI7ffrzSHab+AeRtqXIvAp8yiLpMcTGXsxB/xBmChPYkll+CRGfV2fYunoDBDRVn9jz0eUaon/ftcdNYfMXPZMoZgu+vPTCPpsfTof+jnz3Hj3Hh/GP+DTLccRNtDDjtMz7Bzgs6EgJr+GgtedJHtFf3MK9vqwB0FCOddhHHsZFcrjcchxlpDYi3xOKEqAsoC9eJao+Kiesq1+ULNLf2+U8IhRn4SRx1jse5zFyksiAh6TJPbBB6oSPu3/R6f4xZBKVA4ikWbrn42ZF9s7DbErFEI5H/F6RjnGh59GB45/WKQBsno0PgDGTwNsmE9n5drpqt9/Bhqoq+IGaqepHOFsXO3QSP4TPG469OYsbmq4x2EYkIQQqj0VxuBxX1NP+EnsUcoyX4WS0zB5OYf8qPD0vsToDoev+MH2gIWnQzpkgR4G+ggLwf8s/PtY0DzkTEaRx1EZ+GEW40yKIPBYoHTEVSTD2D+ZhW8/ACAt+r98EAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=ea53b3cf2f7a4b507e482a8a6fa4e33f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=9f90774b2f7a4b507e482a8a6fa4e3d8^sys_idNOT IN2bc2b7432fba4b507e482a8a6fa4e3b7"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f277778b2fba4b507e482a8a6fa4e3c8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:27:34</sys_created_on>
+        <sys_id>2bc2b7432fba4b507e482a8a6fa4e3b7</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:47:59</sys_updated_on>
+        <ui_id>93a01972-764f-4578-8684-bc7077008e91</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnW6AkW37cghYBCrQN0AS5tIGwIimbKEWqJGXHNfzvXephG42DGkWOvZlD7u7MaBbeE9P4uvHuwdw4J1eaLL89jYjUAcPfeyI5WZKSQhkvWMzSJEsTSpP5JC6ytIgTnoKAlIyIhkrgS2Y0l14anbfAiGxANeECf3LpagW7xxPC1lJxK/qpNVis8cKS5f6PK7+rRa6gEAoL772VeoXl13IbCt8P5N59apHXWYd5iLthkrE80IrpiIhnLzQXOLoE5cSIVKA5eGN3R8QK4HdanYC11L5TXMGzk7+wdzKdhoelQI2st+N4zHurBpeMZOKuDgQ7xEOhBguNair9pdMRTBYlNMqfmdw47CfqQDqw6CmV92uz/ToMvJW6FdhfKsNAHU/g0Yai8cKFDyOUqLBRXkFdozl5bc1GtsXIpYpWCg9RqcwWh4ZERcAC8Qg9gugW8Q8t/AhWBhWfsQ0WdzQLcJLlbfqwnbco4dDakv9sAqFOYC8l79zAB45ZWfsbnLMRPevDqI/uAqblNKbTy/GYZBdCcJba/Z4yfDxPZ+Mim8/HkxKy8SKdz8ZxBiUUdMaLMo6sYJiQCKWgGaAOh+8NpSnvzhiVF9l/s75vsUFXWPRigy7b9sraJH9Zm/Chr9waSun/tTlfG+nyLv69tnb4P2/NU4h+N8F1ueGCSYdEHgL2cfhfCBc7DIBk59DW2B9Bwgk7/AZqFjnZYQYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_9f90774b2f7a4b507e482a8a6fa4e3d8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:52</sys_created_on>
+        <sys_id>40d07b4f2f7a4b507e482a8a6fa4e316</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:18:52</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_9f90774b2f7a4b507e482a8a6fa4e3d8</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:18:58</sys_created_on>
+        <sys_id>bdd07b4f2f7a4b507e482a8a6fa4e3e3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:18:58</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>purchase_approval_reques</internal_name>
+        <label_cache>[{"name":"Service Catalog_1.request_item.sys_id","label":"Trigger - Service Catalog➛Requested Item Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sc_req_item","column_name":"sys_id","usedInstances":{"47321067-3381-438d-970e-3c081e1e2d94":[null]}},{"name":"47321067-3381-438d-970e-3c081e1e2d94.Record","label":"1 - Look Up Record➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"0c63b837-b688-4fa6-9387-16afab07dbf1":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0c63b837-b688-4fa6-9387-16afab07dbf1.record.approval","label":"2➛Requested Item Record➛Approval","reference":"","reference_display":"Approval","type":"choice","base_type":"choice","parent_table_name":"sc_req_item","column_name":"approval","choices":[{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Not Yet Requested"}},"sequence":0.0,"label":"Not Yet Requested","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Not Yet Requested","value":"not requested"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Requested"}},"sequence":1.0,"label":"Requested","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Requested","value":"requested"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Approved"}},"sequence":2.0,"label":"Approved","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Approved","value":"approved"},{"parameters":{"name":"task","dependent_values":[""],"dependent_values_map":{"":"Rejected"}},"sequence":3.0,"label":"Rejected","used":false,"selected":false,"reference":false,"image":"","missing":false,"rawLabel":"Rejected","value":"rejected"}],"usedInstances":{"93a01972-764f-4578-8684-bc7077008e91":["condition"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"8e5e074b-8def-430c-bb8f-757add2da78b":["record"]},"attributes":{"default_search_field":"number"}},{"name":"47321067-3381-438d-970e-3c081e1e2d94.Record.sys_created_by","label":"1 - Look Up Record➛Requested Item Record➛Created by","reference":"","reference_display":"Created by","type":"string","base_type":"string","parent_table_name":"sc_req_item","column_name":"sys_created_by","usedInstances":{"8e5e074b-8def-430c-bb8f-757add2da78b":["parm1"]}}]</label_cache>
+        <master>true</master>
+        <name>Purchase Approval Reques</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Purchase Approval Reques">9f90774b2f7a4b507e482a8a6fa4e3d8</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:07</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>7087f78b2fba4b507e482a8a6fa4e306</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:07</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_variable_value action="delete_multiple" query="document_key=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=7087f78b2fba4b507e482a8a6fa4e306^sys_idNOT INb887f78b2fba4b507e482a8a6fa4e307"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>7087f78b2fba4b507e482a8a6fa4e306</id>
+        <name>Purchase Approval Reques</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:07</sys_created_on>
+        <sys_id>b887f78b2fba4b507e482a8a6fa4e307</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:07</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=b887f78b2fba4b507e482a8a6fa4e307"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=7087f78b2fba4b507e482a8a6fa4e306^sys_idNOT IN0987f78b2fba4b507e482a8a6fa4e349,b087f78b2fba4b507e482a8a6fa4e309"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</model>
+        <model_id>7087f78b2fba4b507e482a8a6fa4e306</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7087f78b2fba4b507e482a8a6fa4e306</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:08</sys_created_on>
+        <sys_id>0987f78b2fba4b507e482a8a6fa4e349</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=0987f78b2fba4b507e482a8a6fa4e349"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</model>
+        <model_id>7087f78b2fba4b507e482a8a6fa4e306</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_7087f78b2fba4b507e482a8a6fa4e306</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:07</sys_created_on>
+        <sys_id>b087f78b2fba4b507e482a8a6fa4e309</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:08</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b087f78b2fba4b507e482a8a6fa4e309"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=7087f78b2fba4b507e482a8a6fa4e306^sys_idNOT INb987f78b2fba4b507e482a8a6fa4e3d3"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:12</sys_created_on>
+        <sys_id>b987f78b2fba4b507e482a8a6fa4e3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:12</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61TXWvbMBT9K0FPG3hgJ2uz+G0UCoFuhabrSxlGka4SMVlyJdmtF/rfd29sJ2nnjUH3Jt2vc3TP0f2OGb4Gw3J2U9vJpXGPk6VlCdM2grfc3LYVYFJsnRaA8e5wpUNk+f2OqRU81GAxlX/IEqbuuKmpfs3Fj413tZXYo65OIBRBaDs5VkzeSVC8NvE91S5LvqEJdF6BARFBslxxEwAj38Lp7YsOQdtNH3hO/sxHOQ9/5/Oy4g0svies5Fby6Hx7LPKuvIWyMjzCIei8BM/yLE0T1hDRVRuWskO1vCR8X9uCGBaaRGn61+BR6oDD2rtjRGy1kR4s6oIUKu5xQqT5u1epiJIWg+oXg7CagM/TRSrm08V8Pk1nszRVZ2sllBDzT1l6np0tsG7cLqN04yvvnL4XniJYebLG33fmgctra46BLZqye2vJn4L+icM/plSnwHeaU+5wLfodDeshFmHvWvPvfmzGDN0/JCXHjc164aVmzILDKsgtPdrF/yeYvZnglAh2q7uuonZoITYjafnaUE9oQye4B4EtRfR6s8FGbHKmLu3XMV/07E+8WwdUCypyBEk8fJrV1j3eDHJearun1CeNE9wcbjwi8rqOtL8d47Lh2EGOjh4xnveuKB5q6tj/ngGr2L+ICoLwuoqfRdQNHL7yL2htBDgfBQAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=7087f78b2fba4b507e482a8a6fa4e306^sys_idNOT IN2587f78b2fba4b507e482a8a6fa4e391,a987f78b2fba4b507e482a8a6fa4e392,f187f78b2fba4b507e482a8a6fa4e394"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:11</sys_created_on>
+        <sys_id>2587f78b2fba4b507e482a8a6fa4e391</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:11</sys_updated_on>
+        <ui_id>47321067-3381-438d-970e-3c081e1e2d94</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VY227jNhD9FUKPqaNIvjt9CpIGDbDdAJt0XzYLghIpmy1NKiTlXAz/e4eiZBu240vrAAn6ZGg4HJ4ZnsMh/WMacBqcB3QQDbLBoNPvRVGrFUXdbislcZK0umkSJaQdNAJJxgw8LUkEg88JEYX7NinW7BFzy8Zgpdzkgrx8rwa/sceCGcsouvHj6YgLqpkMzn/8bAQ50RDUMh2cT1eG9kUlSMIEuN5XsFZQ2pd8/onLMW/7sjwNffUDSlMHJWoE7NkySRlgyIgwrBGMiaTEKv0yt2hG6K0UC8OISwsRA+f8bPgrrNuPnF/GIKuU+bH5J65K5c3ZFbHkzuoitYWuXNOR4ikzvh6UZaQQ9nLZ5h1uc8uV9FN82n62EsVYfvXlCOYB6p0BS2EABMtdog55lUZ2N1JP32qU11yWNakGhUqJmH8RazVPCuvwTAMm2BgC4THJcy6HONdqwsvJgGUcDgV8hJlQT7Co4UMZktQBD6GuJLwG+1Vp/k40d1n8AWFgMgDiAhiC/RYaVeiylBOcisKUA5pI42MFs0ZgXsylIMYsMoeS48fC4fZ1qDLGvmhuSqp5bi8gxIRVyc0atTA6Wyk4WFAuVZJyh8Isq+PFYE4fCphMp9M7piewY+gSUhZqiONQe4GU8gm982y2rqN/G+ZAue3OtZbb5XKymwpQCW/N9mVTgEp48dGE146izyQ9WPzjKe9wLfkS7BBUTLeSjC74ZJS22NdySVHr4jiY53tAqHl+65iJkpe3UFU0zzgTdFN/uXYDK/2l+f/sLx+S5ACIYr97XAouy8sCAH0v9ne2Ui+JV3hW0mupmzgbMem6BgiyCr0erIQ94NRKuIO10b3HswFifd6XlFk962tjJYDW0QTQah5HANN5mvNCbqh5fT90u1n7vzp/suoPFFyaEM82CeygNeND12zO1gXcOkjBy2TzI1dvcO7IF8k3FNl4zyNgBFOr9bDXL37idMjsYvXaiyr7RMTfm8YrxuF6o8r0jnIp9Yent7kaLaTnPra4uqXPTh7kyclFCrwzyNXh7KIsDHKFQYWBWiI7Yshl4Cwq+YulNkR3ZQw0hns20gx0IxFBJedC5CL65iiLcQI/3CCVZYZZ6JbolxhxiX7TWmn0OyhbuCXumN+OEsyEcFG+vVTJToOq2qEiB2C5BqhuzkMQPgSIZHCE1fDcdPZMxrlg54BGIzOCYsDWpshfkGvHEEg1HDIdpoUGDtqwdCx14vKCVX91sarM5lGc8SyYzRY3lq2v0GTpCcAzPAadcIAGj+IUpGgw0QxnqpAUV2+UhWydbjKu4d7unTe9n0tsCo5Bv0POG829D7z27M6jJu5NhupEqtUMgkRQmQiaJ3JY2oe0iPYRnwLHbhHXQN1yN+D5mS9tJ3N0f6NN7NjILYzYs4fsCSo+Kqj/3mQ2SWBjs9mB9VP8l3H8fydSRpJ2k3R7rTiOojiivajf68X9bpJ1Sa+dLTSKsZEp9C6InAFVIDyuqVHvc7R+/vgGduhBsweqmoJXSrpDu9mzyMGC/UU1rN3AqwMlUUowIldOlHtog2fXFf6Kr50Pd6p8in/2Cn6/Wmlv2ljr97qlFfxPyR8LduMo1mdRsx/T9LTfi3un7Yx2TweUdE7JIOn0WpSl7ew4Fy+vt5//AAYiXV4oFwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2587f78b2fba4b507e482a8a6fa4e391"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:11</sys_created_on>
+        <sys_id>a987f78b2fba4b507e482a8a6fa4e392</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:11</sys_updated_on>
+        <ui_id>0c63b837-b688-4fa6-9387-16afab07dbf1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVy07jMBT9lcrrtJNX27Q7RIWExIBURmwoim7im2LJeeA4QKfqv8+N45QKEFMkFoMmO9+Hfc7xyfXtlgnO5ixE7nozb5IGXhD4rutHoZdMgsTzeQCIHnNYATlSpcK0VJzWjyCbNrDdhtPA99zJdBgEkTcMg4gPZ1MXh0HqRh566PNZOFqavt2OOrmoKwmbG7sBRdJ7IbnCgs1v7xxWgaKzNCo2375KHQtWQoKSSpc92tfo9aZq17xMmxwLHYs+eGE7FzYzOF9QhppaOJ7rMHzWWHAkIBnIGh2WQ8FBl2rD5lo1FFAI/KqQm33FvSh0RzSH51r8ppNDt63LkJilVoT9MrYCdeFsARquaedUN2qvVylSrDtNOGbQSH16GOsKriotyqJr0ZDIvruUTV5cdoqw/QYH99HUBAKrlmeLvKOVXd+XT8se5JkojCSWoixTkPsVaK1E0ugWzpahRKNxDlUlinVcqfJRmGaCko/WkhajTJZPdGYt1sUI0hb3iFSF0RnFFyZ8A0q0JH7SNtS8c1i9qU8l1PULFdIwfmhaJB0xSyE2KhgJYuOEtjlVotIndNQjWuA7x/4Oyfgjh6WzF0Md7PnyS9RprPAhFhrzt3Zf4kODtUY+OO/ynzP/EdB68/8yV/4+VOv/N7GLw97BZZew7h9/mfuj7+R+S+Pb2/9vpnf9D8fqgZOMz+sDwxMIQmhYrlXZVKvGdQO+XfXeX7H5ip1ULXNUgx8DUg9IxBVzVt0epgDGiTebRomfTSdhMnanGEY+RDDJIMQAQlNOpGlYH1n/zmvzL0P93CQ44r76SXAmUPL6nQvsxwDmxF1j3F3oq1Fgk4Mbm9w/hl82D7yJa75vNBX+mzfx7g8TZhMjJAoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a987f78b2fba4b507e482a8a6fa4e392"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>93a01972-764f-4578-8684-bc7077008e91</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:11</sys_created_on>
+        <sys_id>f187f78b2fba4b507e482a8a6fa4e394</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:11</sys_updated_on>
+        <ui_id>8e5e074b-8def-430c-bb8f-757add2da78b</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2W227bOBCGX0XQtWVIJHXyXRA3iwDdtki6vSkKgSKHMRey5FBUGm+Qd9/RwefGjds0wKJ7Y0BDcvTPP/OZ+vzgaulO3ERw6oMEpahPg8CPY56Gkos4pbkKUnBHbsnngDvhDkqbdQ8j944XTRsMcp8pJShROWd56MfAEsITHinOgIYEt0pdLwq+/DScuM9IQJKY+JkFMSurzB9/aIyY8Rqcs8XCVJjauYJbPClmupAGSnfy+cvIXXCD77Zg3MnD3tJzKyl4DgVufdOW8kRldrloYwYUYH6xCr0djl5txSsjWzXByIV7C6UElKF4UcPInfNScluZpTuxpsGAAS7fl8VyvWOmUcLEnUKtDUjnellbmDudMsfOuHXqWdUU0snBUe0Ot016X+t/UB0loy2BE7de1n0NBm503Vq0tZ4NDVjVjea2mwy3uipxo5pyy69RpbCNabN1zldaQN27i5byprDn27F+w/tFl6M7YnlePKVFVEUzL9/1brvrjKuRwEhTo05YtCa2tgweqetZ9XXt+IUuO7+HxaISvNjaChyn6EJDIfdbyq01Om9sK/7BbfTHwxb3wW81GQqYt7nmfLHQ5U3WTqjudGBZ8/FNgQ9jVVRfUX+tb8oxF60pY2w/H19gfNqFP3GjW4f+xDSdJ43+q9S3DVx2csGnIGPlxZwxj7Ew9/KcUU/4YZpynxAVEPdx1Jp7XvC63liJRWS3TWtEb+xgYda3pT0ijF7YMxR1B4Nbj6MBfuEfQ4azDSIGBE77FvgPD9dg7nAGnHMstKhusmBsAOupbaZxkh8fD9E/Geln6CvWLRsE7gseeJaVaLo+arlH9HRYcS6nG6bJSzD9RzsbvTCnyv8GYR1lqjniDQ70oHfQHCH7CZBfHtsfobR34QRInwBxtze7KO5251VgVIHgYUCoR2gsPJaKxEsY4A8iSViaCCKiH4Cxd/p7RB69xHi8GfDV6KyArAX+49527B2Sd9WTiTN52a+fyOH3Va04/DjI2lM5UNg9bt+0b7ePOe/6hYFBepzBIbKBsB/HNUqJ/x9C6fQL7wmWdhzeRWnH41chKSWMqShJvJxw6bEkYnit+YkXB8wnOE+EhvQXXGsyOTqu+WY8cfDnwc6txmJKAj+KPUqTwGM0kV4a++BR4ScBBEBkysb9f/oYZWcC5w+5yvLlt268n853GqfPKHzF6YdVKic4tGOgFT8ScTT2SL1eBQdK2YmU7l6VZ+XS6czvv3kN1FVxB7VjK4c76/dvMe3/llSvndglet2LV6E5Cv3U94nyZJSAxwJFPB6kiUcIzQMZCUai9FfQzI4OtdodX7JF8wt8gT7j5YdEkUNJpxAV/k/Ub0KUYhGjIo49hjOGX5oJ3o8xhB4NpYqZjEWUBC9I1Jd/AbEpLZP1EQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f187f78b2fba4b507e482a8a6fa4e394"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=7087f78b2fba4b507e482a8a6fa4e306^sys_idNOT INa987f78b2fba4b507e482a8a6fa4e38e"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f277778b2fba4b507e482a8a6fa4e3c8</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Purchase Approval Reques">7087f78b2fba4b507e482a8a6fa4e306</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:10</sys_created_on>
+        <sys_id>a987f78b2fba4b507e482a8a6fa4e38e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:10</sys_updated_on>
+        <ui_id>93a01972-764f-4578-8684-bc7077008e91</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27bMBD8lYJnWaAkW37cAgcBCqQN0AS5tIGwIqmYKCWqJGXHNfzvXUqybDQu6qA59mYOubszox14R3Tj6sbZB31lrXyuyOLrU0Bk5TH8vSOSkwUpKBTRnEUsidMkpjSejaM8TfIo5gkISEhAKigFvmS64tJJXWUtEJA1qMZf4E8uba1g+3hE2EoqbkQ/tQaDNU4Ystj9dnUpCwW5UPh0eaDx4bZF/szPbWuPW2dk9dyfb/su9wdQG+5ZRTQg4sWJigvkU4CyIiAlVBycNtsBMQL4XaWOwEpWrhNcwouVP3FgPJn4h4VAiax3YzhmvVMdXFyDA6TSMNeYwTgtmbCdOVwU0Ci3PMW6B3e1l9qVOMjVoVqrpqw+d46QocHJh2kskhC1V+qp9zqK+5XefDmwvJFV60p/qTQDNZzAoXd54zyfHRFKlNgoK6Gu0dGsNnot22LkUobPCg9hofQGh/otDIF54iEaC+EN4tct/AhGehWfsA0WdzRzsJJl7cZiO7RJkH1A7NYuFVh7FInuZj8aT7GT3IvLOn98CTOydlc4eS16HfugD8AcJsUkopPzqzdOzyzYye7vdpTh41kyHeXpbDYaF5CO5slsOopSKCCnU54XUWgEw0ULURzaA2q//9ZQmvDujBv3KkHv1vdtObzAjFc5PG/QW8IX/yV8/stfmD1K6f/w/XP4pM26yPTa2uHvmL0nH6Bu5uA1kxapPXjs4+E/yl9scbkkO4U22nz3oo7Y/hdGmyiQ7QYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7087f78b2fba4b507e482a8a6fa4e306</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:08</sys_created_on>
+        <sys_id>0187f78b2fba4b507e482a8a6fa4e345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:08</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_7087f78b2fba4b507e482a8a6fa4e306</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:09</sys_created_on>
+        <sys_id>8987f78b2fba4b507e482a8a6fa4e350</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:09</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_7087f78b2fba4b507e482a8a6fa4e306"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>9f90774b2f7a4b507e482a8a6fa4e3d8</sys_id>
+        <latest_snapshot>7087f78b2fba4b507e482a8a6fa4e306</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=9f90774b2f7a4b507e482a8a6fa4e3d8^sys_idNOT IN87873b8b2fba4b507e482a8a6fa4e361"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan/>
+        <plan_id>9f90774b2f7a4b507e482a8a6fa4e3d8</plan_id>
+        <snapshot>7087f78b2fba4b507e482a8a6fa4e306</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-24 07:48:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>87873b8b2fba4b507e482a8a6fa4e361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-24 07:48:17</sys_updated_on>
+        <trigger display_value="">0b873b8b2fba4b507e482a8a6fa4e360</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=9f90774b2f7a4b507e482a8a6fa4e3d8"/>
+</record_update>

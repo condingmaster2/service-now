@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysrule_assignment">
+    <sysrule_assignment action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2128720_techno_0_project_issue">issue_category=Ci CD &amp; Pipeline^EQ<item display_value="Ci CD &amp; Pipeline" endquery="false" field="issue_category" goto="false" newquery="false" operator="=" or="false" value="Ci CD &amp; Pipeline"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <description/>
+        <group display_value="Technova_Devops" name="Technova_Devops">1d4e85e82f1603107e482a8a6fa4e333</group>
+        <match_conditions>ALL</match_conditions>
+        <name>IssueCategory</name>
+        <order>100</order>
+        <script>/**&#13;
+* Example:&#13;
+* The following script requires personalizing the instance to add the Malware category and the Security assignment group.&#13;
+* if (current.category == "Hardware")&#13;
+*    current.assignment_group.setDisplayValue("Hardware"); &#13;
+* else if (current.category == "Software")&#13;
+*    current.assignment_group.setDisplayValue("Software");&#13;
+* else if (current.category == "Malware")&#13;
+*    current.assignment_group.setDisplayValue("Security");	&#13;
+*&#13;
+* Another Example:&#13;
+* Release Planning Example, which assigns the last person assigned to a release to the current release.&#13;
+* current.release.product.service.assigned_to;&#13;
+*/</script>
+        <sys_class_name>sysrule_assignment</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 04:56:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>326315a42f5603107e482a8a6fa4e31d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>IssueCategory</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sysrule_assignment_326315a42f5603107e482a8a6fa4e31d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 04:56:34</sys_updated_on>
+        <table>x_2128720_techno_0_project_issue</table>
+        <user/>
+    </sysrule_assignment>
+</record_update>

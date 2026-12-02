@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_2128720_techno_0_data_lookup_req2">
+    <x_2128720_techno_0_data_lookup_req2 action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <impact>Low</impact>
+        <order>100</order>
+        <priority>Medium</priority>
+        <sys_class_name>x_2128720_techno_0_data_lookup_req2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 07:58:13</sys_created_on>
+        <sys_id>bf4d31e02fda03107e482a8a6fa4e361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>100</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>x_2128720_techno_0_data_lookup_req2_bf4d31e02fda03107e482a8a6fa4e361</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 07:58:13</sys_updated_on>
+        <urgency>Medium</urgency>
+    </x_2128720_techno_0_data_lookup_req2>
+</record_update>

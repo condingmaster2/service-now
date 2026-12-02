@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="a6ba54a42fde47907e482a8a6fa4e32e" extends="dl_matcher" label="esource Group Lookup" max_length="40" name="x_2128720_techno_0_esource_group_lookup" type="collection">
+        <element choice="1" label="Assigned Role" max_length="40" name="assigned_role" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Architecct" sequence="0" value="Architecct"/>
+                <element inactive_on_update="false" label="QA" sequence="2" value="QA"/>
+                <element inactive_on_update="false" label="Developer" sequence="1" value="Developer"/>
+            </choice>
+        </element>
+        <element label="Group" max_length="32" name="group" reference="sys_user_group" type="reference"/>
+        <index name="index">
+            <element name="group"/>
+        </index>
+    </element>
+</database>

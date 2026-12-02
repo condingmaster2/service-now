@@ -1,0 +1,2228 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=89254000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>When a new Project record is created, the system must automatically
+generate Project Resource Allocation records based on the required
+resource counts defined on the Project.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>auto_generate_resorce_allocation_record</internal_name>
+        <label_cache>[{"name":"flow_variable.total_no_of_resources","label":"Flow Variables➛Total  No of Resources","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","choices":[{"order":0.0}],"usedInstances":{"a1344414-e28c-4eb8-a7b9-5d711a588fc9":["condition"],"0d59175b-368f-4fcf-8a9c-c4434aeeb719":["condition"]},"attributes":{"sourceId":"","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"integer","uiUniqueId":"c0b65516-b764-49ff-9a16-3dfe6c1c973b"}},{"name":"Created_1.current.no_of_archietect","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Archietect","reference":"","reference_display":"No Of Archietect","type":"integer","base_type":"integer","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_archietect","choices":[{"order":0.0}],"usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_architect-2"]}},{"name":"Created_1.current.no_of_qa","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Qa","reference":"","reference_display":"No Of Qa","type":"integer","base_type":"integer","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_qa","choices":[{"order":0.0}],"usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_qa-1"]}},{"name":"Created_1.current.no_of_delelopers","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Delelopers","reference":"","reference_display":"No Of Delelopers","type":"string","base_type":"string","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_delelopers","choices":[{"order":0.0}],"usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_developers-0"]}},{"name":"flow_variable.state","label":"Flow Variables➛State","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["status"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["status"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"837cda54-2e83-4ec6-b369-42571fb0b71f","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"flow_variable.no_of_architect","label":"Flow Variables➛No of Architect","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["total_no_of_archgitect"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["total_no_of_archgitect"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"544562a8-60be-4a33-be37-af165a4ec3d2","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"flow_variable.no_of_qa","label":"Flow Variables➛No Of QA","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["total_no_of_qa"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["total_no_of_qa"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"ad138bba-f148-4b8f-8348-63071ca7ecab","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"flow_variable.no_of_developers","label":"Flow Variables➛No OF Developers","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["total_no_of_developers"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["total_no_of_developers"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"886d56ca-57aa-44d6-9e60-1f5ee82ea74e","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"Created_1.current","label":"Trigger - Record Created➛TechNova Project Management Record","reference":"x_2128720_techno_0_technova_project_management","reference_display":"TechNova Project Management","type":"reference","base_type":"reference","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["ptoject"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["ptoject"],"7d8bdf46-2faf-4650-9e2e-b4bf68413624":["record"],"33442fb1-a53d-409e-86da-a2bf74b9175a":["record"]},"attributes":{}},{"name":"Created_1.current.no_of_developer","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Developer","reference":"","reference_display":"No Of Developer","type":"integer","base_type":"integer","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_developer","usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_developers-0"]}}]</label_cache>
+        <master_snapshot>eefe6df62f12cb107e482a8a6fa4e3b7</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Auto Generate Resorce allocation Record</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>b88efd7e2fd2cb107e482a8a6fa4e3ef</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:01:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d90ae4622f1a0b107e482a8a6fa4e329</sys_id>
+        <sys_mod_count>60</sys_mod_count>
+        <sys_name>Auto Generate Resorce allocation Record</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_hub_flow_d90ae4622f1a0b107e482a8a6fa4e329</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:36</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>298e31be2fd2cb107e482a8a6fa4e3a1</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_variable_value action="delete_multiple" query="document_key=d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_flow_record_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <condition table="x_2128720_techno_0_technova_project_management">^EQ<item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <name/>
+        <on_delete>false</on_delete>
+        <on_insert>true</on_insert>
+        <on_update>false</on_update>
+        <published_version/>
+        <run_flow_in>background</run_flow_in>
+        <run_on_extended>false</run_on_extended>
+        <run_when_setting>both</run_when_setting>
+        <run_when_user_list/>
+        <run_when_user_setting>any</run_when_user_setting>
+        <sys_class_name>sys_flow_record_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 07:49:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b88efd7e2fd2cb107e482a8a6fa4e3ef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:36</sys_updated_on>
+        <table>x_2128720_techno_0_technova_project_management</table>
+        <trigger_definition/>
+    </sys_flow_record_trigger>
+    <sys_trigger_runner_mapping action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <data>{"run_flow_in":"background","run_when_user_list":[],"run_when_setting":"both","run_when_user_setting":"any","run_on_extended":"false"}</data>
+        <identifier>d90ae4622f1a0b107e482a8a6fa4e329</identifier>
+        <identifier_type>flow</identifier_type>
+        <runner>FDTriggerRunner</runner>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 07:49:36</sys_created_on>
+        <sys_id>b48efd7e2fd2cb107e482a8a6fa4e3f0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:36</sys_updated_on>
+        <trigger display_value="">b88efd7e2fd2cb107e482a8a6fa4e3ef</trigger>
+    </sys_trigger_runner_mapping>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT INb48efd7e2fd2cb107e482a8a6fa4e3f0"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN290ae4622f1a0b107e482a8a6fa4e32e"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>d90ae4622f1a0b107e482a8a6fa4e329</id>
+        <name>Auto Generate Resorce allocation Record</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:01:59</sys_created_on>
+        <sys_id>290ae4622f1a0b107e482a8a6fa4e32e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:01:59</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=290ae4622f1a0b107e482a8a6fa4e32e"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN432aaca22f1a0b107e482a8a6fa4e3e8,d43aeca22f1a0b107e482a8a6fa4e3ee"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:02:38</sys_created_on>
+        <sys_id>432aaca22f1a0b107e482a8a6fa4e3e8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:13</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=432aaca22f1a0b107e482a8a6fa4e3e8"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:02:43</sys_created_on>
+        <sys_id>d43aeca22f1a0b107e482a8a6fa4e3ee</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:13</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d43aeca22f1a0b107e482a8a6fa4e3ee"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN392ae4a22f1a0b107e482a8a6fa4e3d5"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:02:32</sys_created_on>
+        <sys_id>392ae4a22f1a0b107e482a8a6fa4e3d5</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:41</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLZAFdLFjO2/bJIsG2E1ax9s+BKlASUNbLU16JUqJu8i/d6iLLevi2LG8dZ4S8Xrm8MwZ0g/fdUZcYPqFPiEuA/1MD7iEkBM2WS4Am6VqdjiZq7454T6RIlzqFzKM4UynoZhPYL5gROJgSliEjSL0IdQvzDM9ISyG+2V04+NKOD9dJl9Tz7vx+9mxTGs4sAxHgjfjwin+SYizCMXf4EkHtyZTmAOXONEPItxy+Uc+f4KDb3Gw9ls2WPtSHuzNAuaHwPWLh8czfUFCBCEVwO+VrkCh9KhHRhYYnm3almUY1rBnuue2a1q+TcAwcMEqY5WoZANxa0rgWQL3wV+xVeM0BOLfcbZcjZjhkWT8zclzFPyLqw8NNY4CYvcg61t9Ojk7WbM3E4EHdwsZCJ61ZDizTsHiOb/N8CtegZKYyYJXbIkjXA8WCrICkSOi9zPxNC42/BTwNLq8kwmPsNUXkTIM3FhCpAinAUPqnYybSMRhin58fXk3vnL+/Di5/PV67Iyv7yfjm8vJ9ZX+ksblfIvVihnCHIuThfOyEsOnAJg6wJzxyAuDhfzoySAplPlytlb7peB+kHJSU7xXdEWbii9i3yZ5w2gVvVfasRD+X9e/19WcNe6n2vNzQnwgLap1aUm15cgboMkGEsrRbdNv3rKLgHuG8T9JODeutyr4iXAZOVI4xPedEkuY8LiwClH4wK7W+2F7MJ2i6AO+iGX0qqSz2F5eVXAYc5zgrM6jruOUthV/n4MI0TxgDt7Dtzgj/QMaEi2oyvHTz/kG45hrgmteHCJHUsNj1orNtBSkkga9maPTZoHgwgzdt6QN+jUqf30Joijg01IwbVjSAXUwbFlGVBjuIRgeu0zx+pEklXgqqb53npsmpS5QyxioLDcN26WmMTD6hPq2YXhWKc/rYFpRyopgjpLv+2V7lEqV7XD6VYpz8EY5V3aScrKZBwUJSiK5qVx2A83sCJqloFXM0d7LHVeyzJqvNtW5LbSO7wXETwjO8IsYd6n7O/gjZeIJffdwb6QihGkoYu5XTUltoQX4d2PEcVzRJd4/21GsR2g/5Yf686k55PpQClkTvuzAG21quiPogYGWaKMbuv3RyPWIRengfACWWfHGNYxGbO/CE1859qRJN23+2CjkpEn/ezjjAQBrLrk3wMP9MRdmoztmfe/DB59mwB2EGjpMOV3NDqcs8KHo6zbba1sn6/w+NOPpcOT1zcHAG+CLBzOe9sAlZs/qk9Hg3B72Kxlfg7INpmxg5oe8g6JllAJpcYOvWddpPeuPKdsIpFTl6OAank4n2X6l8qlOSEv9RYSaYle7WQ/U7gGLYfowPlZNF3JWq+aI5Bds30Ciboa3gn9oQHfEhxjHl8IuxLUgO7W7R0VRyeYhHPw6g96wP6J2sx/RUZMfrcG0wzz5u8iOUkhaRdV0Kdk1MZPG/G69RbwhtyoyKV8vttx/uiLF7JwU63ik2AffuYpcbH2SvgXsO6p36SWks6InODiCNtp2QLX8p0nwNXepyRkgtwxv2bizpmAcsa5kt+da1cNmLb/8HK2gqTOpknIlNOzQwh9Cy3GqWkU33b6twR+Qft9uuWmPqm/rJkCv4D35Gre3RJImxW0tdPutW12zsdSVEmpTETsWsU6jbq5kh0XdWMtei/rwKrXtl4EGFCdafx7/A/XsN90AIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN26be25f62f12cb107e482a8a6fa4e355,4cee29f62f12cb107e482a8a6fa4e3b0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:40:38</sys_created_on>
+        <sys_id>26be25f62f12cb107e482a8a6fa4e355</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:58:17</sys_updated_on>
+        <ui_id>7d8bdf46-2faf-4650-9e2e-b4bf68413624</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2W3W7bOBCFX4XQtWVIFK0f3xXJZlGgTYsk25uiMChyZHMhSw5FufEGefcOJdmW7bUTF2mARffGsIZD6syZ+UB9fXSUdMZOLHjggYQsC7zA970o4slIchElQZr5CTgDp+BzwExYQmEmzcPAWfK8tsGRiIAnaUgzn4oUtwOLKY95mHEGQRpjqlTVIuerL92Ohwn1aRxRb2JAzIpy4g1v4J745Covv1eYL2YqlxoKZ/z128BZcI1vNKCd8ePe0kv15zyFHFP/sAUcqcesFjamIQM8X6xDH7qtN714qaVV4w8ceDBQSEAZGc8rGDhzXkhuSr1yxkbXGNDA5aciX20yZgoljJ1LqJQGSW5XlYE5aZQRM+OGVLOyziVJgWQ2w7GHPlTqH1QX0EFP4NipVlVbg4apqqxFvfVJZ/u6bnLTJGluVFlgYnbJDb9FlcLU2p7WOF8qAVXrLlrK69xc9GNtwqdFc0azxfA0P6ZFlHk9L65bt53NietBwEhdoU5YWBOtLZ1H2e2s/L5x/EoVjd/dYl4KnvdSgWsxu1KQy/2WcmO0SmtjxT86tbo7bHEb/LcmQw5ze9acLxaqmE4WulyqRgeWNR9Oc3wYZjixqL9S02LIhTVliO3nQzvJl034C9fKOvQRj2k8qdVfhbqv4X0jF7wAZJS5EWfMZWyUumnKAld4oyThHrVQOU8Da+5FzqtqayUWMbmvrRGtsZ2Fk7YtdovQamHeoagldG49DTrkhXcKGc62iGgQOO093B8fL3CkDciJPxS1RrfM09Mh42dT/AJJ+aZLnaZ9jR3CshR10zol9yC+7FbI+8stxvQ1MP7TjkMrjJTp3yAMyXQ5R6KBQMt2w8kJmI+w+/qk/gyYrQtncHmEvd3e7NK325034S/zBR/5NHBpEAmXJSJ2Ywb4gxRSlsSCivAn+Gudfg7Ck/cWj7YDvh6d5dELtPuz5NYmO31oW8GnjYOHcN5h8jUmk89tMvnYTz6T2+erWHN715WxV1VHbfPYv4w/9LeR63ahYzY4zWwX2ULbju8Gvdj7D6F3/p14hL0dh3fR2/H4TchLKGNZGMduSrl0WRwyvPm82I185lGcJxqMgl9w88n45Lim2/HEwZ/7Pehe4Y57wcvXrHxeH0X8Q0kdMfgth+3Zo+V2HexIYWeSsnu9vStWpDGg/TTVUJX5EipiSsLJ5v09rrzfkqyNE7tUbXrxJkSFIy/xPJq5MozBZX5GXe4nsUtpkPoyFIyGya8gip0c6mx3fOkrE/X8yw+JooeSziFq9D9RvwlRGQtZIKLIZThj+HUY4x0VwcgNRjKLmIxEGPuvSNS3H2iQ7D2SEQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=26be25f62f12cb107e482a8a6fa4e355"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:17</sys_created_on>
+        <sys_id>4cee29f62f12cb107e482a8a6fa4e3b0</sys_id>
+        <sys_mod_count>11</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:58:17</sys_updated_on>
+        <ui_id>33442fb1-a53d-409e-86da-a2bf74b9175a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2W3W7bOBCFX4XQtWVIFK0f3xXJZlGgTYsk25uiMChyZHMhSw5FufEGefcOJdmW7bUTF2mARffGsIZD6syZ+UB9fXSUdMZOLHjggYQsC7zA970o4slIchElQZr5CTgDp+BzwExYQmEmzcPAWfK8tsGRiIAnaUgzn4oUtwOLKY95mHEGQRpjqlTVIuerL92Ohwn1aRxRb2JAzIpy4g1v4J745Covv1eYL2YqlxoKZ/z128BZcI1vNKCd8ePe0kv15zyFHFP/sAUcqcesFjamIQM8X6xDH7qtN714qaVV4w8ceDBQSEAZGc8rGDhzXkhuSr1yxkbXGNDA5aciX20yZgoljJ1LqJQGSW5XlYE5aZQRM+OGVLOyziVJgWQ2w7GHPlTqH1QX0EFP4NipVlVbg4apqqxFvfVJZ/u6bnLTJGluVFlgYnbJDb9FlcLU2p7WOF8qAVXrLlrK69xc9GNtwqdFc0azxfA0P6ZFlHk9L65bt53NietBwEhdoU5YWBOtLZ1H2e2s/L5x/EoVjd/dYl4KnvdSgWsxu1KQy/2WcmO0SmtjxT86tbo7bHEb/LcmQw5ze9acLxaqmE4WulyqRgeWNR9Oc3wYZjixqL9S02LIhTVliO3nQzvJl034C9fKOvQRj2k8qdVfhbqv4X0jF7wAZJS5EWfMZWyUumnKAld4oyThHrVQOU8Da+5FzqtqayUWMbmvrRGtsZ2Fk7YtdovQamHeoagldG49DTrkhXcKGc62iGgQOO093B8fL3CkDciJPxS1RrfM09Mh42dT/AJJ+aZLnaZ9jR3CshR10zol9yC+7FbI+8stxvQ1MP7TjkMrjJTp3yAMyXQ5R6KBQMt2w8kJmI+w+/qk/gyYrQtncHmEvd3e7NK325034S/zBR/5NHBpEAmXJSJ2Ywb4gxRSlsSCivAn+Gudfg7Ck/cWj7YDvh6d5dELtPuz5NYmO31oW8GnjYOHcN5h8jUmk89tMvnYTz6T2+erWHN715WxV1VHbfPYv4w/9LeR63ahYzY4zWwX2ULbju8Gvdj7D6F3/p14hL0dh3fR2/H4TchLKGNZGMduSrl0WRwyvPm82I185lGcJxqMgl9w88n45Lim2/HEwZ/7Pehe4Y57wcvXrHxeH0X8Q0kdMfgth+3Zo+V2HexIYWeSsnu9vStWpDGg/TTVUJX5EipiSsLJ5v09rrzfkqyNE7tUbXrxJkSFIy/xPJq5MozBZX5GXe4nsUtpkPoyFIyGya8gip0c6mx3fOkrE/X8yw+JooeSziFq9D9RvwlRGQtZIKLIZThj+HUY4x0VwcgNRjKLmIxEGPuvSNS3H2iQ7D2SEQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4cee29f62f12cb107e482a8a6fa4e3b0"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN3c1ead762f12cb107e482a8a6fa4e373,822065b62f9e8b107e482a8a6fa4e39f"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="req1 Flows">672e51b22f9e8b107e482a8a6fa4e3df</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2WS2/bOBCA/4qhs2VIFCVSuQVbFCjQJu027aUoBIoc2lrQkiJRbrJB/nuHsvyIY8fZxu3uAgV8MIfz5nzCfLnzCuWdeTyJlAijhOiQyDwMGFBOBBeJFhQiqryxV4o5oGZrhe1aPC+E6Zzg7k6b6lu2EE0hcgMTpwD396ihirY24vbzUUU5K4xqoPTOvnwde7VoMJSFxju727mytzVkRuRg0N9H2xTlFM2fW8HGcChhtyTnvj8PjqtGuSzCsQc3FkoFGEgL08LYm4tSCVs1t2tJA0JdlmYjmBWlRW+eU75pi7/RNQ+CwGlqwJIkLG/Xx2xo2FIsZ1Uh4bK2RVUuJda1bbisTDcvL5b5u1aDFp2xq1ajpGvRH9Qua5fGkJP+OKu+/bkK+Loo+wKHS1NJYdYnYbENeWehde/QFVc7zVlK3u4+BhiYY8RsLuoaJVndVIuij4JJzydTg4dJPwgK2mJaToR0FU6wm2LyGuWvevHnYUreoRs0duE+lcV1B2/cY2uQeQph7ichTXyqg8jPQ5L4SUCDKEhyxRX17vvWZtedK2rZpKEd2bKjqNDKpqjtOaawgKHy+/HABGME4jAnRKfAH02U3mLCVlaYrKyySmeikbNpYUHaJxjZqPaa+2j5YSzelBamfcueW8XK8sqVMbqoRpUenW+XcazMgZtiHXkAh5wMnCT+/5Ozac9DdDYP9kvY4bHEL2QqfRak1Kf4vfR5zKSfa6440YyGKn0xOzonkB6cuoDvH6prcZSZa/EzYXlG2vtg+XD+RD2H4Ih+w/HfgyNkSSxpwH3KY4QjioSfSiREMI3TQJX7vRiOkMeKKSaIVntWlTDaP0wKFmAqzPmp5WtX9WfC8owyHsFyqUevtus4VucheOjJ4KG/yTkJOYpwJSQkPpNh5NMUiM/TJPcFD3NFVR7HYfDylSx66vtM5Gaialv9tbuD/YHzYEFl4UR2Dfb7tHvX+hHXm9fxZFe279fZPkp/IKDZ8j4wEJ+MgYg8ZOAmIyHhjAQZLngzxHL1ZyHc8LjMcJhKMe3n6gAxV2hxgRaj90uL0btti8Mw/ePg/x5624/yEL7tYfgl+DES6UQB89NUMdzqcL/jiYp8QXUaJ1wxxvMfxu/rdw5lwj4nEAAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:37:47</sys_created_on>
+        <sys_id>3c1ead762f12cb107e482a8a6fa4e373</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:32</sys_updated_on>
+        <ui_id>de68b7a4-e239-417a-ac99-bb5f7dca5fd3</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="req1 Flows">672e51b22f9e8b107e482a8a6fa4e3df</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2WbW+bMBDHv0rE6xBhY7Dpu2rTpElbu4dub6YJGfucMBGgYLJ2Vb/7zgmhaZs03Zo9SZPyIpzvfPc/3w/z6crLtXfkmYxCQjJKTQIiIwEHJqgUMjaSQRgIb+yVcg7oaSsri7Ss0sqk5xLtC1l0buHqyhTV13Qhm1xmBUzWLtfX6KTzti7k5cfeFy1qlhe6gdI7+vR57NWywe0tNN7R1Z0le1lDWsgMCgx8WVqYotf40WWvI89c3aOTalSZ0dvjB/S4fGjPh0xVo11d4diDCwulBsxsZNHC2JvLUktbNZeDpQGpT8vixjDDjVaK5/Kizb/h3nEUBIFzNYAqVd+Q4THtm7XuU5UrOK1tXpUri3Xt7ReropuXJyslrs1gZFfYjTZ3Le4HtSvb1dEXZd7Pqq/v1glf5OVSYb9YVEoWw5O0tsmzzkLrjqbLz+62Z2V6de+AoIA55kznsq7zcprWTbXIl3mw7PlkWuDDZDkyGtp8Wk6kchon2FA5eYH250vzx36eXuM2fb4PZX7ewUs3AITHkWKB8JmImM/CUPqJMsSX3OA0MO1+3vWyuel552St2tQ3JF31FB1a1eS1PcYSFtBrvx73cBARaa65pEZTdW/KSLh9mDQsoKiw5nYvJDeuvxKWR8i4B8upGT3f1LFP5y542MHgYf/JOQg5mgotFcQ+VyT0WQLUF0mc+VKQTDOdRREJnkwO5xSine9no7dPlGzUbJpbUHYvOc516fkrwXmEim23zPGmjH0yd4FD/986fx87IlKEqkT5PEjw1qF44YiIKz8zQgtqOCM6eTo74UPfNlTdDFVtqy93YXmGI2FBp2Siugb7fVhAhkMcENlf7Dr2zVDtvfJ7CJqN3XsMooNhENLbDFyklFDBaZAiiTMkc/1nId3wuMpwmEo5Xc7VDmLOMOIEI0ZvVhGj15sRu2H64eR/Dr3NQ7kN3+Yw/Bb8OA1NrIH7SaI54ocgiliHvmQmiWKhORfZk/ETcaglCWOEe8vXEtu4ulorbffQR55zgG387Xb8OSzf48mV0zWTj1BwE9hLuCupJ7Jdb9zjSA6Go/j3L6WhObexGA7jtzBhQGUJkMyPCYt9ZoLQzwiN/ThgQRjEmRaa/TQTn78DXdwIticQAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 05:36:58</sys_created_on>
+        <sys_id>822065b62f9e8b107e482a8a6fa4e39f</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:32</sys_updated_on>
+        <ui_id>f54f558d-88e9-44df-87e6-d703acf3d2e3</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN1bdf24ee2f1a0b107e482a8a6fa4e335,4774b1e62f524b107e482a8a6fa4e339,5d8de57e2fde8b107e482a8a6fa4e3eb,a36f19f22f9e8b107e482a8a6fa4e348,c28fdd362f9e8b107e482a8a6fa4e358"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">57df24ee2f1a0b107e482a8a6fa4e334</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <flow_variables_assigned>no_of_developers,no_of_qa,no_of_architect,total_no_of_resources</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:27:30</sys_created_on>
+        <sys_id>1bdf24ee2f1a0b107e482a8a6fa4e335</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:31</sys_updated_on>
+        <ui_id>c3ba2ed8-9880-4a28-996c-7ea49ea4512a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZwW7jNhD9FULHbKRIliw76cnoNmiAdoPdpHupF8KIGtpsZVGhqCRu4H/vUJId162zRhEDPuhkcTjkzBu+ofTgF0fVpqxNda8mVSVnhXP1+7dzRxbWRs8vTgELdK6cQiVKJBk+Yq5K1JVz7jxCXtupl5cfNYLBLAk8XmuNhfF23Fcr8s9kVeaw/NotIwufyzwj/zZoCZpiGdTO1cvOlFmWmOSQYk4LbwqDM/KiNDMacu6LQRTjQATgp4E/wmg8gDHEAiIMg4z81is/KXZ7zT5ug9gPz8akGbmJpnRmcxucO/hssMiQogvIKzx3FlBkYJRebixUkey2yF8Nc9qoRb2A50r+RXvHQ9/3ratAQsq7omyGSVewda2U5HhbGqmK1mIgzdeFVHm9KD61WGypUUCdm61S1xXth6VN2+bRJSXu5urpyzrgtSwahN1krjjkmxEYo2VaG6zs8dTyfrc8remXfx0S5rigmMkCylIWs6TU6lE2cSjthTfLaeCJXD1RfpaBHnCL0aOCgndN9o+N+StoaQH/Stt08X4r5EONN5YE43GcDWMO7nAE4EZRFruXGPtuIIaI4wHCKEJn1RQ3eagtrLZMXUGStqbkUHEtSzOhFB6xw7463+mCBziI/Q9wVNr7b9E+xh3aC/Z5skv3Bsc+moc9zU+P5pAF4ThNwRVBNHajdCzccUhPceiPAg4j5JC+G81BExsNcnMQ2xtvtO7HZL0fvXnZx/9kvRJssgViL7p9PRD1PXB6PTCMomFMZ+7GfopuBGHophiOXBBBPCQW8DAbvEMPGGUgT1quaKxUrTluf/Ucj+PjKBP0KtvDcQi2OH5vk2SspfqXrSy/A2If4Yc94U+P8NxP4+EwiN10FEdudCmEewk0DDOBMQ/45Sj8P5e+0TWubRb2f3OFJt5a5lycTYuzswkn34pZRBeTBiKzEFldUVWYmSMTWdJYVPoH3bkeu2s2YIu6MkyjqXXBgDW95TG7460lJCvqRUo/siJ+iwoNS5fsQ8BkwX7SWmn2M3EztyHusC1sk8wjyNyWk6mGURXryMbqkhIrCVyT1tTxpg4DQQ26Ts8ux2dYlDleUTaaVXOlDR0SZ9Pa98Ns7egRYWbEgc1LsHG0p9zgoqg/2L06ZJtdrPFiWkyLbmLfbjty5MPbfq+v3u840gffarX6Zi+xlnCtxDtURvVSsJeCp39dHlsKHqq+esnYt8MJtMOxJeOhsqyXlr20PPVeOba0PFTe9RK0b4yTaoxegvYS9J0laIZcVpTkvS3Tzfr/RjuxpJtD8m3Tk9J/Wgq/2lZ/A1UHhD65HAAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8774b1e62f524b107e482a8a6fa4e338</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 12:27:18</sys_created_on>
+        <sys_id>4774b1e62f524b107e482a8a6fa4e339</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:31</sys_updated_on>
+        <ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U32vbMBD+V4aeg7HjJqx5Kx2FwbbCWvqyFXGWzomYLHmSnDQL+d93ku00LBktZY97833367u7z9ox24W2C/7eXnmvloYtvj1OmDIRo+8dM9AgWzBhjVRBWcMmbA26i9huV2u74WtwCiqNWbABNDeW25o79LZzAv1+/73L8xKLnDKl8q2G7cObC4iV0tLhQLMFR+wCOrbY/eEK2xa5hgo19bkLTpklpStJ1iXM6lmRz0Q5nZfTPJ++vyiqeVkVU1kCXswpbky8Ppr6zCJiE4L8WN46GblM8wnDp4BGIvWrQXucsAaMhGDdli2C6whwCPLW6O0hYqVMoGosxj559QtjpTyPkTXSYAJ778Hkwzp7WKysEnjbJm4JCXGpg9PqrjFf+hHiIbCGTofxEIR0nuphG0lHGgOn+m5lN1/HhjfKpAEHp7YC9MGCQGuouoA+XgM1NlSIN9C2tBzeOrtWKZm4NNlSk5Gl60uMustAROIZ7QiyG8I/JPhhkMZnKkPJdEHPvXCqHWdLzdk+bYX/7CKffr5hEt4vgwL6tCtqs8aB9H5yqm+egGeRn6r2H8mwzqEuLkVxXoZQnpPhu08JORXjyPoviixeUOSAvEqSs9l/RR4rMtKswCvB06tJ5eL//WZJPkbp9S18ryGJQnlich+xj+PLHB1buroSx9DGuh9xhmds/xsTHKuR4wUAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0afe6df62f12cb107e482a8a6fa4e342</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <flow_variables_assigned>state</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:35:21</sys_created_on>
+        <sys_id>5d8de57e2fde8b107e482a8a6fa4e3eb</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:32</sys_updated_on>
+        <ui_id>8874f6cc-c064-4e06-8187-d5ed13f14a02</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UwY7aMBD9F58hCiFA4LZStdJKbbfq0r1Uq2jiTMCqY3ttB5Yi/r3jOMCKXnqu9oIyb2bevHkecWS686bzbq3vnBMbxVY/X0ZMqIDR95EpaJGtmPPgkY3YDmQX4m+oaqE2hNTCGQmH578SfCtkbXGgNGCJyaNlq+NNyh8MlhIqlNT/5G1sFzVFFXKcLJssa5ZYVJN0gXmRQQHzBnKcpjOquzZGhTeCA3kfDrTa1kHDZMTwzZNWpDENSIcj1oKqwWt7uCAWoX5U8gpshfLExkLxmxO/ibpI0zRUNkgLcYzZS1gO9kSYb7Xg+Gi80CoiHio59HAtu1Z9jfKDsdhAJ/3ZWEI6R3xoguogY9DUPG31/vt54L1Q/YJDUmoO8hKBJxuqzqMLr9CJ9Y05Efl8+xQosaWJZQvGEFIaq3ein0Ki22QjKUgaqfekLhxRAjxsmJCbkNwT/qmHn8GKsO4XoqHmMO6HEq8dPoSnLqYLXsMsH2dYTMc58vm4ms6X4zybLSZNlVb0y069teVrF5aKJg12lNFRKnDcCuPvSMIOh81PL+Fy4/R41v96XR/n/3H+/8X518iFI1XrIOHh/P8eEgc6GcHfQ3ttf4V9rtjpD4QpShwpBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0a8fdd362f9e8b107e482a8a6fa4e356</block>
+        <comment/>
+        <connected_to>0d59175b-368f-4fcf-8a9c-c4434aeeb719</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 05:33:48</sys_created_on>
+        <sys_id>a36f19f22f9e8b107e482a8a6fa4e348</sys_id>
+        <sys_mod_count>19</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:32</sys_updated_on>
+        <ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4e8fdd362f9e8b107e482a8a6fa4e357</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</flow>
+        <flow_variables_assigned>state</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 05:34:14</sys_created_on>
+        <sys_id>c28fdd362f9e8b107e482a8a6fa4e358</sys_id>
+        <sys_mod_count>20</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:32</sys_updated_on>
+        <ui_id>7d45fb9f-7b36-4444-bc35-56fa9891c4ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UwY7aMBD9F58hCiFA4LZStdJK7a7UpXupVtHEmYBVx/baDixF/HvHcYAtp14r7QVl3sy8efM84sh0503n3VrfOSc2iq1+vo6YUAGj7yNT0CJbMefBIxuxHcguxI+4p6gWzkg4vPwF8q2QtcWByoAlBo+WrY43KX8wWEqoUFLvs7dCbahd1BRVyHGybLKsWWJRTdIF5kUGBcwbyHGazqju2hiV3QgN5H040GpbBw2TEcN3j6pGGtOAdDhiLagavLaHC2IR6iclr8BWKE9sLBS/O/GbqIs0TUNlg7QQx5i9hOVgTYT5VguOT8YLrSLioZJDD9eya9VjlB9MxQY66c+mEtI54kMTVAcZg6bmeav3388D74XqFxySUnOQlwg82VB1Hl14hU6sb8yJyNfbp0CJLU0sWzCGkNJYvRP9FBLdJhtJQdJIvSd14XgS4GHDhNyE5J7wLz38AlaEdb8RDTWHcT+UeOvwITx1MV3wGmb5OMNiOs6Rz8fVdL4c59lsMWmqtKJfduqtLd+6sFQ0abCjjI5SgeNWGH9HEnY4bH56DRcbp8dz/tfr+jz7z7P/r8++Ri4cqVoHCQ/n//OQONDJCP4R2mv7K+xzxU5/ANsjhgcZBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN040f246e2f1a0b107e482a8a6fa4e316,84df6cae2f1a0b107e482a8a6fa4e3a1,bece19f22f9e8b107e482a8a6fa4e305,c00f246e2f1a0b107e482a8a6fa4e36e,cc0f246e2f1a0b107e482a8a6fa4e31d"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=544562a8-60be-4a33-be37-af165a4ec3d2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>no_of_architect</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>No of Architect</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:23:43</sys_created_on>
+        <sys_id>040f246e2f1a0b107e482a8a6fa4e316</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=c0b65516-b764-49ff-9a16-3dfe6c1c973b</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>total_no_of_resources</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Total  No of Resources</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:27:16</sys_created_on>
+        <sys_id>84df6cae2f1a0b107e482a8a6fa4e3a1</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=837cda54-2e83-4ec6-b369-42571fb0b71f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>state</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>State</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 05:31:01</sys_created_on>
+        <sys_id>bece19f22f9e8b107e482a8a6fa4e305</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:13</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=ad138bba-f148-4b8f-8348-63071ca7ecab</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>no_of_qa</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>No Of QA</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:23:44</sys_created_on>
+        <sys_id>c00f246e2f1a0b107e482a8a6fa4e36e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=886d56ca-57aa-44d6-9e60-1f5ee82ea74e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>no_of_developers</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>No OF Developers</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</model>
+        <model_id>d90ae4622f1a0b107e482a8a6fa4e329</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:23:44</sys_created_on>
+        <sys_id>cc0f246e2f1a0b107e482a8a6fa4e31d</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:34:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>no_of_architect</element>
+        <help/>
+        <hint/>
+        <label>No of Architect</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:23:44</sys_created_on>
+        <sys_id>000f246e2f1a0b107e482a8a6fa4e31c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:23:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>total_no_of_resources</element>
+        <help/>
+        <hint/>
+        <label>Total  No of Resources</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:27:16</sys_created_on>
+        <sys_id>04df24ee2f1a0b107e482a8a6fa4e302</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:27:16</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>state</element>
+        <help/>
+        <hint/>
+        <label>State</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 05:31:01</sys_created_on>
+        <sys_id>3ace19f22f9e8b107e482a8a6fa4e309</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 05:31:01</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>no_of_qa</element>
+        <help/>
+        <hint/>
+        <label>No Of QA</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:23:44</sys_created_on>
+        <sys_id>4c0f246e2f1a0b107e482a8a6fa4e371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:23:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>no_of_developers</element>
+        <help/>
+        <hint/>
+        <label>No OF Developers</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:23:44</sys_created_on>
+        <sys_id>c00f246e2f1a0b107e482a8a6fa4e36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:23:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:02:44</sys_created_on>
+        <sys_id>643aeca22f1a0b107e482a8a6fa4e3f5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:02:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_d90ae4622f1a0b107e482a8a6fa4e329</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-28 07:02:42</sys_created_on>
+        <sys_id>cc3aeca22f1a0b107e482a8a6fa4e3aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-28 07:02:42</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d90ae4622f1a0b107e482a8a6fa4e329"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>When a new Project record is created, the system must automatically
+generate Project Resource Allocation records based on the required
+resource counts defined on the Project.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>auto_generate_resorce_allocation_record</internal_name>
+        <label_cache>[{"name":"flow_variable.total_no_of_resources","label":"Flow Variables➛Total  No of Resources","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","choices":[{"order":0.0}],"usedInstances":{"a1344414-e28c-4eb8-a7b9-5d711a588fc9":["condition"],"0d59175b-368f-4fcf-8a9c-c4434aeeb719":["condition"]},"attributes":{"sourceId":"","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","sourceUiUniqueId":"","sourceType":"","uiType":"integer","uiUniqueId":"c0b65516-b764-49ff-9a16-3dfe6c1c973b"}},{"name":"Created_1.current.no_of_archietect","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Archietect","reference":"","reference_display":"No Of Archietect","type":"integer","base_type":"integer","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_archietect","choices":[{"order":0.0}],"usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_architect-2"]}},{"name":"Created_1.current.no_of_qa","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Qa","reference":"","reference_display":"No Of Qa","type":"integer","base_type":"integer","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_qa","choices":[{"order":0.0}],"usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_qa-1"]}},{"name":"Created_1.current.no_of_delelopers","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Delelopers","reference":"","reference_display":"No Of Delelopers","type":"string","base_type":"string","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_delelopers","choices":[{"order":0.0}],"usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_developers-0"]}},{"name":"flow_variable.state","label":"Flow Variables➛State","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["status"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["status"]},"attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"837cda54-2e83-4ec6-b369-42571fb0b71f","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"flow_variable.no_of_architect","label":"Flow Variables➛No of Architect","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["total_no_of_archgitect"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["total_no_of_archgitect"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"544562a8-60be-4a33-be37-af165a4ec3d2","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"flow_variable.no_of_qa","label":"Flow Variables➛No Of QA","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["total_no_of_qa"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["total_no_of_qa"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"ad138bba-f148-4b8f-8348-63071ca7ecab","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"flow_variable.no_of_developers","label":"Flow Variables➛No OF Developers","reference":"","reference_display":"","type":"integer","base_type":"integer","column_name":"","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["total_no_of_developers"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["total_no_of_developers"]},"attributes":{"uiType":"integer","uiTypeLabel":"Integer","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"886d56ca-57aa-44d6-9e60-1f5ee82ea74e","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"Created_1.current","label":"Trigger - Record Created➛TechNova Project Management Record","reference":"x_2128720_techno_0_technova_project_management","reference_display":"TechNova Project Management","type":"reference","base_type":"reference","usedInstances":{"f54f558d-88e9-44df-87e6-d703acf3d2e3":["ptoject"],"de68b7a4-e239-417a-ac99-bb5f7dca5fd3":["ptoject"],"7d8bdf46-2faf-4650-9e2e-b4bf68413624":["record"],"33442fb1-a53d-409e-86da-a2bf74b9175a":["record"]},"attributes":{}},{"name":"Created_1.current.no_of_developer","label":"Trigger - Record Created➛TechNova Project Management Record➛No Of Developer","reference":"","reference_display":"No Of Developer","type":"integer","base_type":"integer","parent_table_name":"x_2128720_techno_0_technova_project_management","column_name":"no_of_developer","usedInstances":{"c3ba2ed8-9880-4a28-996c-7ea49ea4512a":["no_of_developers-0"]}}]</label_cache>
+        <master>true</master>
+        <name>Auto Generate Resorce allocation Record</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Auto Generate Resorce allocation Record">d90ae4622f1a0b107e482a8a6fa4e329</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:43</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>eefe6df62f12cb107e482a8a6fa4e3b7</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:35</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_variable_value action="delete_multiple" query="document_key=eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT INa6fe6df62f12cb107e482a8a6fa4e3b9"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>eefe6df62f12cb107e482a8a6fa4e3b7</id>
+        <name>Auto Generate Resorce allocation Record</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:43</sys_created_on>
+        <sys_id>a6fe6df62f12cb107e482a8a6fa4e3b9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:43</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=a6fe6df62f12cb107e482a8a6fa4e3b9"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT IN22fe6df62f12cb107e482a8a6fa4e3bc,26fe6df62f12cb107e482a8a6fa4e3f5"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent>table_name</dependent>
+        <dependent_on_field>table_name</dependent_on_field>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>current</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">document_id</internal_type>
+        <label>Record</label>
+        <mandatory>true</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:43</sys_created_on>
+        <sys_id>22fe6df62f12cb107e482a8a6fa4e3bc</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>true</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=22fe6df62f12cb107e482a8a6fa4e3bc"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>200</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>101</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:43</sys_created_on>
+        <sys_id>26fe6df62f12cb107e482a8a6fa4e3f5</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:34</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=26fe6df62f12cb107e482a8a6fa4e3f5"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT IN0bfeadf62f12cb107e482a8a6fa4e35a"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <generation_source/>
+        <name>Created</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:45</sys_created_on>
+        <sys_id>0bfeadf62f12cb107e482a8a6fa4e35a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:45</sys_updated_on>
+        <trigger_definition display_value="Created">798916a0c31322002841b63b12d3ae7c</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/9VY227jNhD9FUFPLZAFdLFjO2/bJIsG2E1ax9s+BKlASUNbLU16JUqJu8i/d6iLLevi2LG8dZ4S8Xrm8MwZ0g/fdUZcYPqFPiEuA/1MD7iEkBM2WS4Am6VqdjiZq7454T6RIlzqFzKM4UynoZhPYL5gROJgSliEjSL0IdQvzDM9ISyG+2V04+NKOD9dJl9Tz7vx+9mxTGs4sAxHgjfjwin+SYizCMXf4EkHtyZTmAOXONEPItxy+Uc+f4KDb3Gw9ls2WPtSHuzNAuaHwPWLh8czfUFCBCEVwO+VrkCh9KhHRhYYnm3almUY1rBnuue2a1q+TcAwcMEqY5WoZANxa0rgWQL3wV+xVeM0BOLfcbZcjZjhkWT8zclzFPyLqw8NNY4CYvcg61t9Ojk7WbM3E4EHdwsZCJ61ZDizTsHiOb/N8CtegZKYyYJXbIkjXA8WCrICkSOi9zPxNC42/BTwNLq8kwmPsNUXkTIM3FhCpAinAUPqnYybSMRhin58fXk3vnL+/Di5/PV67Iyv7yfjm8vJ9ZX+ksblfIvVihnCHIuThfOyEsOnAJg6wJzxyAuDhfzoySAplPlytlb7peB+kHJSU7xXdEWbii9i3yZ5w2gVvVfasRD+X9e/19WcNe6n2vNzQnwgLap1aUm15cgboMkGEsrRbdNv3rKLgHuG8T9JODeutyr4iXAZOVI4xPedEkuY8LiwClH4wK7W+2F7MJ2i6AO+iGX0qqSz2F5eVXAYc5zgrM6jruOUthV/n4MI0TxgDt7Dtzgj/QMaEi2oyvHTz/kG45hrgmteHCJHUsNj1orNtBSkkga9maPTZoHgwgzdt6QN+jUqf30Joijg01IwbVjSAXUwbFlGVBjuIRgeu0zx+pEklXgqqb53npsmpS5QyxioLDcN26WmMTD6hPq2YXhWKc/rYFpRyopgjpLv+2V7lEqV7XD6VYpz8EY5V3aScrKZBwUJSiK5qVx2A83sCJqloFXM0d7LHVeyzJqvNtW5LbSO7wXETwjO8IsYd6n7O/gjZeIJffdwb6QihGkoYu5XTUltoQX4d2PEcVzRJd4/21GsR2g/5Yf686k55PpQClkTvuzAG21quiPogYGWaKMbuv3RyPWIRengfACWWfHGNYxGbO/CE1859qRJN23+2CjkpEn/ezjjAQBrLrk3wMP9MRdmoztmfe/DB59mwB2EGjpMOV3NDqcs8KHo6zbba1sn6/w+NOPpcOT1zcHAG+CLBzOe9sAlZs/qk9Hg3B72Kxlfg7INpmxg5oe8g6JllAJpcYOvWddpPeuPKdsIpFTl6OAank4n2X6l8qlOSEv9RYSaYle7WQ/U7gGLYfowPlZNF3JWq+aI5Bds30Ciboa3gn9oQHfEhxjHl8IuxLUgO7W7R0VRyeYhHPw6g96wP6J2sx/RUZMfrcG0wzz5u8iOUkhaRdV0Kdk1MZPG/G69RbwhtyoyKV8vttx/uiLF7JwU63ik2AffuYpcbH2SvgXsO6p36SWks6InODiCNtp2QLX8p0nwNXepyRkgtwxv2bizpmAcsa5kt+da1cNmLb/8HK2gqTOpknIlNOzQwh9Cy3GqWkU33b6twR+Qft9uuWmPqm/rJkCv4D35Gre3RJImxW0tdPutW12zsdSVEmpTETsWsU6jbq5kh0XdWMtei/rwKrXtl4EGFCdafx7/A/XsN90AIAAA</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>record_create</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT INf2feadf62f12cb107e482a8a6fa4e358,f6feadf62f12cb107e482a8a6fa4e357"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>f2feadf62f12cb107e482a8a6fa4e358</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <ui_id>7d8bdf46-2faf-4650-9e2e-b4bf68413624</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2W3W7bOBCFX4XQtWVIFK0f3xXJZlGgTYsk25uiMChyZHMhSw5FufEGefcOJdmW7bUTF2mARffGsIZD6syZ+UB9fXSUdMZOLHjggYQsC7zA970o4slIchElQZr5CTgDp+BzwExYQmEmzcPAWfK8tsGRiIAnaUgzn4oUtwOLKY95mHEGQRpjqlTVIuerL92Ohwn1aRxRb2JAzIpy4g1v4J745Covv1eYL2YqlxoKZ/z128BZcI1vNKCd8ePe0kv15zyFHFP/sAUcqcesFjamIQM8X6xDH7qtN714qaVV4w8ceDBQSEAZGc8rGDhzXkhuSr1yxkbXGNDA5aciX20yZgoljJ1LqJQGSW5XlYE5aZQRM+OGVLOyziVJgWQ2w7GHPlTqH1QX0EFP4NipVlVbg4apqqxFvfVJZ/u6bnLTJGluVFlgYnbJDb9FlcLU2p7WOF8qAVXrLlrK69xc9GNtwqdFc0azxfA0P6ZFlHk9L65bt53NietBwEhdoU5YWBOtLZ1H2e2s/L5x/EoVjd/dYl4KnvdSgWsxu1KQy/2WcmO0SmtjxT86tbo7bHEb/LcmQw5ze9acLxaqmE4WulyqRgeWNR9Oc3wYZjixqL9S02LIhTVliO3nQzvJl034C9fKOvQRj2k8qdVfhbqv4X0jF7wAZJS5EWfMZWyUumnKAld4oyThHrVQOU8Da+5FzqtqayUWMbmvrRGtsZ2Fk7YtdovQamHeoagldG49DTrkhXcKGc62iGgQOO093B8fL3CkDciJPxS1RrfM09Mh42dT/AJJ+aZLnaZ9jR3CshR10zol9yC+7FbI+8stxvQ1MP7TjkMrjJTp3yAMyXQ5R6KBQMt2w8kJmI+w+/qk/gyYrQtncHmEvd3e7NK325034S/zBR/5NHBpEAmXJSJ2Ywb4gxRSlsSCivAn+Gudfg7Ck/cWj7YDvh6d5dELtPuz5NYmO31oW8GnjYOHcN5h8jUmk89tMvnYTz6T2+erWHN715WxV1VHbfPYv4w/9LeR63ahYzY4zWwX2ULbju8Gvdj7D6F3/p14hL0dh3fR2/H4TchLKGNZGMduSrl0WRwyvPm82I185lGcJxqMgl9w88n45Lim2/HEwZ/7Pehe4Y57wcvXrHxeH0X8Q0kdMfgth+3Zo+V2HexIYWeSsnu9vStWpDGg/TTVUJX5EipiSsLJ5v09rrzfkqyNE7tUbXrxJkSFIy/xPJq5MozBZX5GXe4nsUtpkPoyFIyGya8gip0c6mx3fOkrE/X8yw+JooeSziFq9D9RvwlRGQtZIKLIZThj+HUY4x0VwcgNRjKLmIxEGPuvSNS3H2iQ7D2SEQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f2feadf62f12cb107e482a8a6fa4e358"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>f6feadf62f12cb107e482a8a6fa4e357</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <ui_id>33442fb1-a53d-409e-86da-a2bf74b9175a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2W3W7bOBCFX4XQtWVIFK0f3xXJZlGgTYsk25uiMChyZHMhSw5FufEGefcOJdmW7bUTF2mARffGsIZD6syZ+UB9fXSUdMZOLHjggYQsC7zA970o4slIchElQZr5CTgDp+BzwExYQmEmzcPAWfK8tsGRiIAnaUgzn4oUtwOLKY95mHEGQRpjqlTVIuerL92Ohwn1aRxRb2JAzIpy4g1v4J745Covv1eYL2YqlxoKZ/z128BZcI1vNKCd8ePe0kv15zyFHFP/sAUcqcesFjamIQM8X6xDH7qtN714qaVV4w8ceDBQSEAZGc8rGDhzXkhuSr1yxkbXGNDA5aciX20yZgoljJ1LqJQGSW5XlYE5aZQRM+OGVLOyziVJgWQ2w7GHPlTqH1QX0EFP4NipVlVbg4apqqxFvfVJZ/u6bnLTJGluVFlgYnbJDb9FlcLU2p7WOF8qAVXrLlrK69xc9GNtwqdFc0azxfA0P6ZFlHk9L65bt53NietBwEhdoU5YWBOtLZ1H2e2s/L5x/EoVjd/dYl4KnvdSgWsxu1KQy/2WcmO0SmtjxT86tbo7bHEb/LcmQw5ze9acLxaqmE4WulyqRgeWNR9Oc3wYZjixqL9S02LIhTVliO3nQzvJl034C9fKOvQRj2k8qdVfhbqv4X0jF7wAZJS5EWfMZWyUumnKAld4oyThHrVQOU8Da+5FzqtqayUWMbmvrRGtsZ2Fk7YtdovQamHeoagldG49DTrkhXcKGc62iGgQOO093B8fL3CkDciJPxS1RrfM09Mh42dT/AJJ+aZLnaZ9jR3CshR10zol9yC+7FbI+8stxvQ1MP7TjkMrjJTp3yAMyXQ5R6KBQMt2w8kJmI+w+/qk/gyYrQtncHmEvd3e7NK325034S/zBR/5NHBpEAmXJSJ2Ywb4gxRSlsSCivAn+Gudfg7Ck/cWj7YDvh6d5dELtPuz5NYmO31oW8GnjYOHcN5h8jUmk89tMvnYTz6T2+erWHN715WxV1VHbfPYv4w/9LeR63ahYzY4zWwX2ULbju8Gvdj7D6F3/p14hL0dh3fR2/H4TchLKGNZGMduSrl0WRwyvPm82I185lGcJxqMgl9w88n45Lim2/HEwZ/7Pehe4Y57wcvXrHxeH0X8Q0kdMfgth+3Zo+V2HexIYWeSsnu9vStWpDGg/TTVUJX5EipiSsLJ5v09rrzfkqyNE7tUbXrxJkSFIy/xPJq5MozBZX5GXe4nsUtpkPoyFIyGya8gip0c6mx3fOkrE/X8yw+JooeSziFq9D9RvwlRGQtZIKLIZThj+HUY4x0VwcgNRjKLmIxEGPuvSNS3H2iQ7D2SEQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f6feadf62f12cb107e482a8a6fa4e357"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT IN07feadf62f12cb107e482a8a6fa4e35c,8ffeadf62f12cb107e482a8a6fa4e35c"/>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="req1 Flows">672e51b22f9e8b107e482a8a6fa4e3df</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2X32+jOBDH/5WI5xCBMWD6VrWqtNJtu7ft7ctqhYw9Tjg5QMFk24v6v984kISmadNKaVe6WykP8TCDv/Pjk06/L51cOicOiwLJ/SAiyici870YKCOc8UhxCgGVztgp+BzQszHctA2eF1y31rBcKl3+TBe8znmmYWId4OEBPWTeVJrffzvoKGa5ljUUzsn3H2On4jVeZaB2TpY7j16rVfMMNLper8Xuijf3VXeu82Lan//YBPXGspZWhD924M5AIQFvV1w3MHbmvJDclPX9xlIDl1eF3hpmeWHwbY51vmvyf/A+5nme9VSAGQnonm6OaV+vzqzOueEopRWmrXtXMStzAU1XCwmKt9qcDW2dw1Vl8rLoQowtdR9d6nZeXHaVcDYvWLcHLW2DIqCyqVrtfSLqelb+/LpWeZEXq6r0D3UpuN6cuMHaZa2xepZOm9/slLmzPCk0aJjjjemcVxVa0qouF/nqFhQ9n0w1Hiar4ZHQ5NNiwoXNcIIt4JMLtJ+vzN/6yfqMr8Fge91fRX7bwic7NgpEloCfuZFPI5cqL3Azn0Ru5FEv8KJMMkmdh7HT3DdnmjfNtlDYofS2tWl2ZesLlHY1tiGizitziqIW0NfiYdyTFccEQj8jRCXAnkyrGpBlSsN1WpRpqVJei9k0NyDMC6RtXVee+5h7M1yvkLuG68bqHV2Wo1KNTod6D+XTw4d8wHTVpyF9nzbWHj9yNPyi8H/K37bSjwHc1vpDCGShwF/sRLixl1CX4u+3y8JYuJlikhEVU18m70Cgyggkz460x/ZP7C0/SN4tPwpyr9C3D7k/T18Q/jbEgt+I/UcQ8+MoFNRjLmUhIhYE3E0EcsZjhYNFpf28A2I+C2UsY06U3LOS+cH+SZWwAF1iFi+tk7uuR0HuFXqfIHelRudDwYcSehuC9GgI0t/8/Tr+JGGSC4jcWPiBSxMgLkuizOXMzySVWRj63nssmcFLf0KI2I5rZcq/d7fKMxwrAzL1J6KtsQNH2iQPa1oz9mUj6onKnqLtQD/m6OvA3pMUHo2kgDwm6S4lPmEx8VJcZGeI/PrLgttpsopxugo+XQ3aM9zdYMQlRoy+dBGjz8OIIyP5ZsUfALC6BvvfwEUO2o7JquPPYj3s+2Owh53/ELRjEqhIQuwmiYxxe8U9lkUycDlVSRgxGccsOyLaP/4FcJtV0psRAAA=</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:45</sys_created_on>
+        <sys_id>07feadf62f12cb107e482a8a6fa4e35c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:34</sys_updated_on>
+        <ui_id>de68b7a4-e239-417a-ac99-bb5f7dca5fd3</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_sub_flow_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <comment/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <generation_source/>
+        <order>8</order>
+        <parent_ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</parent_ui_id>
+        <show_stages>false</show_stages>
+        <subflow display_value="req1 Flows">672e51b22f9e8b107e482a8a6fa4e3df</subflow>
+        <subflow_inputs>H4sIAAAAAAAA/+2WXU/bShCG/0rk6ziy119r7hAIqdIp9DS0N1VljXdnEx9tbGOvUzgR/727seOYEAhIgUptJS7weHb3nXfmyfrbysq4dWKJlGDspoSIGGnqOhH6lACFUICPnkOtsZXDAnWmKhTIJC+SQiQ3oONLkI15sVoJWfxIllBlkEqcbFLu73USz+pSwt3XLldH2DyTvMLcOvn2fWyVUOntFVbWyWrn1Uv1SUhR6tRrI3B0WYwKMfr39Bnh6q408SxXONMHt4F/ul0+9NGi4kaWN7bwVmHOUesRIGscWwvIOaiiuusjFQK/yuU2MNfbtwUv4LbO/tcnhoHjOCZVoC6SdX70j0nnVRsW56BgqqqGqabqrSsyhnVrD0cBjVRnw1ibcFWqrMjbJcq0pFtdyGaRX7amWP0Gg9Y0tRaBpanViO8qEdN58ePzRuVFlq9t6V7KgoHsn0CpKksbZfSsrCa73nW6DT32GiUu9JnJAsoyy2dJWRXLbH2Olr2YzKR+mKzHjGOdzfIJMFPjRHcBJhc6fr4Of+1m8KPepjvvS57dNPjBzJIbhQHzHWr7NPBt3/PAjplwbYiEHiyfmz/rfmzVd/WZhLreWqV7lNw0ptDWuM6ipHXZLGFVVqpTLWqJnRv34w4xlwY84hEQwQl7NMKut39SOS5RFrqK+iBq29SjIPcCvY+QuxKj86HgQwW9DkH/aAj6f/n7dfxxQjkwDO2IuZ7tx0hsGoepDdRNuc/TIHCdN+AviggGT14hgu8fV6jYfJYpZOogfyZ1nXkU/F4gd9+NdzrUe6ie1+FH/t6AvwmBNGAuYTGzIyfWNyDRlx8NImangnJKROS7PH4LAr3nPuII205sqYr/dpE705OlkCfuhDWV7sCRMDusaYPZp17UI5UdSNuBfojS50G8gyk4GkweeUjSbUJcQiPiJJryuaZ+888SzDQZxXq6cpitB+0J7q71iku9YvSpXTH6OFxxZCRfrfgdABZTND+VFxlKMybrjj+J9bDvD8Eedv5d0I6IJ0KOkR3HPNJoa8hpyD0bfBEHIeVRRNM3QJuGHgfXC/VPyZ6PRX9wudYKVPPcx6xJwH1sP534OuRfoHWD/HQjdld8B3ytxyGf7dA+3QQ71N2joU7/0Guzt/khXL3R70KWQJbG6KZ26Pqh7QvHs1OXhHbo+I7nhCmn3D8iWd9/AuZNgOKbEQAA</subflow_inputs>
+        <sys_class_name>sys_hub_sub_flow_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:45</sys_created_on>
+        <sys_id>8ffeadf62f12cb107e482a8a6fa4e35c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:34</sys_updated_on>
+        <ui_id>f54f558d-88e9-44df-87e6-d703acf3d2e3</ui_id>
+        <updation_source/>
+        <wait_for_completion>true</wait_for_completion>
+    </sys_hub_sub_flow_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT IN76feadf62f12cb107e482a8a6fa4e351,f2feadf62f12cb107e482a8a6fa4e353,f6feadf62f12cb107e482a8a6fa4e34f,f6feadf62f12cb107e482a8a6fa4e354,fafeadf62f12cb107e482a8a6fa4e355"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">8774b1e62f524b107e482a8a6fa4e338</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>76feadf62f12cb107e482a8a6fa4e351</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:35</sys_updated_on>
+        <ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXW/TMBT9K8jPUZQ0a8X6NnWahARMYtNeYLJuHKe1cOzgj3Yh6n/nOnHailaCAY+8xcf3Xp9zfJL0RHvXemcf9Y21Yq3I8vNzQoQKGD73REHDyZIwrSrhhFYkIVuQPmB9X0u9o1swAkrJU6cdSKo01TU13GpvGLf7/RefZQXPM+yshG0ldE9/PIBthKwMjzRbMMjOcUOW/U9bosL51zCv53k2Z8VsUcyybPb2Ki8XRZnPqgL41QIHSii5xNLVib4Lkl3XBsg6I9Q6rt/H1ocJ1KYKVGZZQviL46riSKIGaXlCGlAVOG06snTGI2A4VPdKdoeKjVAOp5FQ+2LFdx4mZVmorDnqYnzcPSxpdHOE61twgFQ8c97EUrbRAh0cHal4DV661Sk2Fty3g8qhxYWLiN1a+kZ9HM0ghwHT5SHiLZLgbVAauEch9cNG7z5NLO+EGlyJm1IzkIcVOPSu9C7w6QmXvMFBtIG2RUdpa/RWDM3IpUnXEhfpkJiKh6ymwALxFI2F9A7x2wF+inH6gGOwGbNgqWVGtJO24XCyT4jt7EqCtUeNaC795gPDUXHURkd7Qssw6AYP3vIoY5+cvyV0AI6vynn2Xx3mOoM6v2b55TBDcSnMb8aMnkd64veaXOe/yHVEfivY8/n/XP91rgPNEqxgdPhe47jwafmHwX4OAR4PPZjNhEVujwF7N/0lwkaHiRLsFNpp8zWoOmL7H6wGNpRvBgAA</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0afe6df62f12cb107e482a8a6fa4e342</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <flow_variables_assigned>state</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>0d59175b-368f-4fcf-8a9c-c4434aeeb719</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>f2feadf62f12cb107e482a8a6fa4e353</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:35</sys_updated_on>
+        <ui_id>8874f6cc-c064-4e06-8187-d5ed13f14a02</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS2/aQBD+L3sGy7wNtyhRpEhpUzU0lyqyxusxrLLedfYBoYj/3lnWmIhcqp65IOab1zffzsh7pr1rvLNLfWOtWCm2+P3aY0IFjP7vmSjZghXIcTCvhsNqjlkxSGc4zoaQwbSCMY7SCesxBTVSpHXgkMwNSB/sH6hKoVaElMI2EnYvXxx8LWRpsG3dgKFKDg1b7C9c/0pFQoGSQp9bLhfU3K6Jpon9g/3YpbSgNmWgMOgx/HBEFal3BdJij9WgSnDa7DrEIJRPSp6BtVCOqrEQ/GHFH+qXpWkaIiukeThGb2fmrToRru7AAVHx3HnThvK1FhxtVKLECrx0t5+xGPDUOKFVTHFQyFO2lr5W36MQrCtwegxCvCUS2IRRA/d2kOp5rbc/TyzvhTqq0jql5iA7CxxpV3gX+OyZF8sLmSPyRWiUWFPHvIamISRvjN6IYxciXScrSUZSSb0ldmFBE+BhwoSeAJJ7wu+O8AsYEcb9RmUoObT7pcS7x4ewNNloxkuYjPtDzEb9MfJpvxhN5/3xcDIbVEVa0C879Jjd2VsJ1p6FohfK330YM8rWCpRHjUMKN6JxN0Rqg60Wh9ew/5HP9YiuR3Q9ov88ohK5sMRzGUg9nL5JwbGjdRT8M7TV5i1MeMYOfwEITpMr3QYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">57df24ee2f1a0b107e482a8a6fa4e334</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <flow_variables_assigned>no_of_developers,no_of_qa,no_of_architect,total_no_of_resources</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>1</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>f6feadf62f12cb107e482a8a6fa4e34f</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:35</sys_updated_on>
+        <ui_id>c3ba2ed8-9880-4a28-996c-7ea49ea4512a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1ZTW/bOBD9K4SOqeVIliw76clINtgAuw3aZHtZF8aIGibclUWFpJJ4Df/3HUryB9zmC0gPDXSyNRySbx7fEz3w0lOVLStrrtTEGHldeMd/f+t5snAx+r70ZOYde5wHYhAnOBAhBGkYjDAeD2AMiYAYozDzel4Bc6TMQs2UmGV4h7kqURsauYO8ckPL5YlGsJjNwj6vtMbC9vfSVyvKz6Qpc1h8badRhN/IPKP8BlwJmvayqL3j5d7QS8HmkGJOqZ8Uuzhjp7toH6/DLko3IguL17R5E/ijXel8E1U6c9AGPQ8fLBYZEiYBucGeN4ciA6v0YhMhQrKLIt8Gbmj5pug5PBj5H+2YDIMgcKkCqVDecrJ5nLV8NWFxChYura64rfSGPiU5moaiDAVUuT3ZjTUJF6WVqmimWEjz9WyVV/PiU0OLt1lg53gqQyCwdLU68G0l4vJG3X9ZozyTRU1LO5grDvnmCazVMq2sw7P0Knm1z3QT+p5rzHFOe87mUJayuJ6VWt3Jeh+CPe9f5/TQF7m6J3xO3X3grsY+nQL0zyh+Woe/gpau4D9pmXa/vwp5W+G509N4nGTDhIM/HAH4cZwl/hEmgR+KIeJ4gDCK0Vv1PLMwJzkYs6WKzmh2W7lCG+JaimYNy24K17K0EwJ1hy0bq97ac8FTMk5wX6u38CKv3cLbmOx5dLsmE+zz5IeAX2eqqDPVOzEVZGE0TlPwRRiP/TgdC38c0bckCkYhhxFySH+CqYL4ybsh2dcoaNK+RW5f5K06G136m3jsBWB3PKYEm+ygfbSM1zku7hz3Thw3jONhQvLxkyBFP4Yo8lOMRj6IMBmSoHiUDX6C48ZxJujyfETEEG6lapWFfNYIVqNRlXYnu/XdGzjqBWDWjrpyaBhrjPVlB84zaF9nr2Fnr3diLx6kyXAYJn46SmI/PhLCPwJ6jDKBCQ/50Sh6mwuNTg3XMUfEj4VIA09N8w4PpsXBwYRTrmGuxsNJXTRzRbPKEE/M3iAT2ayOqPQfuj767LJegM0rY5lGUk/BgNUO7TO34oXTNSuqeUof0pB5hEHL0gX7EDJZsN+0Vpr9ThLP3RaX2FBdg7kDmTuCmao1ZlirWVaVBKyk4mpYU68/9RgIsvkanpuODzAvczwmNJqZG6UtHRtn0yoIomyd2CcJXZMqNhd3nejOva6Ldv3o1mor26zigofTYlq0A4+tttc1fng6b/tz4ZlE+qW8Wq2+uVdhI8GuNe9a8+6l27XmXWvemaprzbvWvHPcL+24rjXvWvPOXl1r3rXmv25rniGXhkBeOZrO1/+fu4EFvZYk3w3dK/2vE/U2tvofVqBxT4kfAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">0a8fdd362f9e8b107e482a8a6fa4e356</block>
+        <comment/>
+        <connected_to>0d59175b-368f-4fcf-8a9c-c4434aeeb719</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>f6feadf62f12cb107e482a8a6fa4e354</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:35</sys_updated_on>
+        <ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4e8fdd362f9e8b107e482a8a6fa4e357</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</flow>
+        <flow_variables_assigned>state</flow_variables_assigned>
+        <generation_source/>
+        <logic_definition display_value="Set Flow Variables">4f787d1e0f9b0010ecf0cc52ff767ea0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>01c27f26-2f0e-4b50-b720-1ab099616cdf</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>fafeadf62f12cb107e482a8a6fa4e355</sys_id>
+        <sys_mod_count>10</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:35</sys_updated_on>
+        <ui_id>7d45fb9f-7b36-4444-bc35-56fa9891c4ca</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VS2/aQBD+L3s2yJiX4RYlihSpTaSG5lJF1ng9hlXXu84+IBTx3zvLGkjpJblzQcw3r2++nZF3THvXemcX+sZasVRs/us1YUIFjP7vmKjYnJXIcTCrs6yeYV4O0imO8gxymNQwwmE6ZglT0CBFWgcOyVyD9MF+xA1ZlbCthO3LPyBfCVkZ7Fq2YKiCQ8PmuwvXZylIKFFS6HPH4YKS27bRNEItO/vbKaUDtakChUHC8N2hqpB61yAtJqwBVYHTZntCDEL1pOQZWAnlqBoLwe9W/KF+eZqmIbJGmodj9J7MolMmwvUdOCAqnjtvulC+0oKjjUpUWIOX7vYjFgOeWie0iikOSnnM1tI36jEKwU4Fjg9BiLdEAtswauDeDVI/r/Tmx5HlvVAHVTqn1BzkyQJH2pXeBT475sXiQuaI/Cc0SmyoY9FA2xJStEavxaELkW76S0lGv5Z6Q+zCYvaBhwn79ATQvyf87gC/gBFh3O9UhpJDu59KvHl8CEuTD6e8gvGol2E+7I2QT3rlcDLrjbLxdFCXaUm/bJ8wu7W3Eqw9C0UvVLz5MGaUrROoiBqHFG5E626I1Bo7LfavYe8jn+vxXI/nejxfPJ4KubDEcxFIPRy/QcGxpXUU/CO00eZ3mPCM7f8CiPvhGM0GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=eefe6df62f12cb107e482a8a6fa4e3b7^sys_idNOT IN72feadf62f12cb107e482a8a6fa4e33a,76feadf62f12cb107e482a8a6fa4e334,7afeadf62f12cb107e482a8a6fa4e345,7efeadf62f12cb107e482a8a6fa4e33f,fafeadf62f12cb107e482a8a6fa4e32d"/>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=ad138bba-f148-4b8f-8348-63071ca7ecab</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>no_of_qa</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>No Of QA</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>72feadf62f12cb107e482a8a6fa4e33a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=886d56ca-57aa-44d6-9e60-1f5ee82ea74e</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>no_of_developers</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>No OF Developers</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>76feadf62f12cb107e482a8a6fa4e334</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=c0b65516-b764-49ff-9a16-3dfe6c1c973b</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>total_no_of_resources</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>Total  No of Resources</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>5</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>7afeadf62f12cb107e482a8a6fa4e345</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=integer,uiTypeLabel=Integer,uiUniqueId=544562a8-60be-4a33-be37-af165a4ec3d2</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>no_of_architect</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Integer">integer</internal_type>
+        <label>No of Architect</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>7efeadf62f12cb107e482a8a6fa4e33f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_hub_flow_variable action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=837cda54-2e83-4ec6-b369-42571fb0b71f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>state</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>State</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Auto Generate Resorce allocation Record">eefe6df62f12cb107e482a8a6fa4e3b7</model>
+        <model_id>eefe6df62f12cb107e482a8a6fa4e3b7</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_variable</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>fafeadf62f12cb107e482a8a6fa4e32d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_variable>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>no_of_developers</element>
+        <help/>
+        <hint/>
+        <label>No OF Developers</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>72feadf62f12cb107e482a8a6fa4e338</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>state</element>
+        <help/>
+        <hint/>
+        <label>State</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>76feadf62f12cb107e482a8a6fa4e332</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>total_no_of_resources</element>
+        <help/>
+        <hint/>
+        <label>Total  No of Resources</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>76feadf62f12cb107e482a8a6fa4e349</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>no_of_architect</element>
+        <help/>
+        <hint/>
+        <label>No of Architect</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>7afeadf62f12cb107e482a8a6fa4e343</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>no_of_qa</element>
+        <help/>
+        <hint/>
+        <label>No Of QA</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>7efeadf62f12cb107e482a8a6fa4e33d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>current</element>
+        <help/>
+        <hint/>
+        <label>Record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:43</sys_created_on>
+        <sys_id>2afe6df62f12cb107e482a8a6fa4e3d7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:43</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_eefe6df62f12cb107e482a8a6fa4e3b7</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:44</sys_created_on>
+        <sys_id>e2fe6df62f12cb107e482a8a6fa4e3fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 06:41:44</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_eefe6df62f12cb107e482a8a6fa4e3b7"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>d90ae4622f1a0b107e482a8a6fa4e329</sys_id>
+        <latest_snapshot>eefe6df62f12cb107e482a8a6fa4e3b7</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch2-04-17-2026_04-29-2026_2044.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d90ae4622f1a0b107e482a8a6fa4e329^sys_idNOT IN9ffeadf62f12cb107e482a8a6fa4e382"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"9ffeadf62f12cb107e482a8a6fa4e382","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>d90ae4622f1a0b107e482a8a6fa4e329</plan_id>
+        <snapshot>f77042f62f16cb107e482a8a6fa4e3d0</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-29 06:41:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9ffeadf62f12cb107e482a8a6fa4e382</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-29 07:49:36</sys_updated_on>
+        <trigger display_value="">b88efd7e2fd2cb107e482a8a6fa4e3ef</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d90ae4622f1a0b107e482a8a6fa4e329"/>
+</record_update>
