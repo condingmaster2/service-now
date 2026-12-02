@@ -1,0 +1,36 @@
+name: Export from ServiceNow
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    env:
+      BASE: https://${{ vars.SN_INSTANCE_DOMAIN }}.service-now.com
+      APP_SYS_ID: 234cf0fb2ff1c3107e482a8a6fa4e36c
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pull app records from ServiceNow
+        env:
+          NOW_USER: ${{ secrets.SN_USERNAME }}
+          NOW_PASS: ${{ secrets.SN_PASSWORD }}
+        run: |
+          mkdir -p export
+          curl -s -f -u "$NOW_USER:$NOW_PASS" -H "Accept: application/json" \
+            "$BASE/api/now/table/sys_update_xml?sysparm_query=application=$APP_SYS_ID&sysparm_fields=name,type,action,payload,sys_updated_on&sysparm_limit=1000" \
+            | jq '.result' > export/technova-updates.json
+          echo "Records exported: $(jq length export/technova-updates.json)"
+
+      - name: Commit to an export branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git checkout -B servicenow-export
+          git add export/
+          git commit -m "Export TechNova records from ServiceNow" || echo "Nothing to commit"
+          git push -f origin servicenow-export
