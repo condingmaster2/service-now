@@ -1,20 +1,17 @@
 name: ServiceNow CI/CD
 
 on:
-  workflow_dispatch:     
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    env:
-      nowUsername: ${{ secrets.SN_USERNAME }}
-      nowPassword: ${{ secrets.SN_PASSWORD }}
-      nowSourceInstance: ${{ vars.SN_INSTANCE_DOMAIN }}
     steps:
-      - name: Apply changes from GitHub to ServiceNow
-        uses: ServiceNow/sncicd-apply-changes@main
-        with:
-          appSysId: 234cf0fb2ff1c3107e482a8a6fa4e36c
-          branchName: main
+      - name: Apply Changes
+        uses: ServiceNow/sncicd-apply-changes@2.0.0
+        env:
+          nowUsername: ${{ secrets.SN_USERNAME }}
+          nowPassword: ${{ secrets.SN_PASSWORD }}
+          nowSourceInstance: ${{ vars.SN_INSTANCE_DOMAIN }}
+          appSysID: 234cf0fb2ff1c3107e482a8a6fa4e36c
+          branch: main
