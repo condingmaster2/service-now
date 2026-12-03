@@ -21,7 +21,7 @@ jobs:
       - name: Run ATF Suite
         uses: ServiceNow/sncicd-tests-run@1.0
         with:
-          testSuiteSysId: PASTE_YOUR_SUITE_SYS_ID
+          testSuiteSysId: 8d4d67272ff897507e482a8a6fa4e35e
         env:
           nowUsername: ${{ secrets.SN_USERNAME }}
           nowPassword: ${{ secrets.SN_PASSWORD }}
