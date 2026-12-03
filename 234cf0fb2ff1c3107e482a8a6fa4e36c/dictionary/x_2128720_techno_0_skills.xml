@@ -13,6 +13,6 @@
             </choice>
         </element>
         <element label="Description" max_length="4000" name="description" type="journal"/>
-        <element display="true" label="Skill Name" max_length="40" name="skill_name" type="string"/>
+        <element display="true" label="nameee" max_length="40" name="skill_name" type="string"/>
     </element>
 </database>

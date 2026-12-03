@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update>
-    <sys_documentation element="skill_name" label="Skill Name" language="en" table="x_2128720_techno_0_skills">
+    <sys_documentation element="skill_name" label="nameee" language="en" table="x_2128720_techno_0_skills">
         <sys_documentation action="INSERT_OR_UPDATE">
             <element>skill_name</element>
             <help/>
             <hint/>
-            <label>Skill Name</label>
+            <label>nameee</label>
             <language>en</language>
             <name>x_2128720_techno_0_skills</name>
-            <plural>Skill Names</plural>
+            <plural>nameees</plural>
             <sys_class_name>sys_documentation</sys_class_name>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-07-08 12:54:15</sys_created_on>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_name>Skill Name</sys_name>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>nameee</sys_name>
             <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
             <sys_policy/>
             <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
             <sys_update_name>sys_documentation_x_2128720_techno_0_skills_skill_name_en</sys_update_name>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-07-08 12:54:15</sys_updated_on>
+            <sys_updated_on>2026-12-03 07:11:49</sys_updated_on>
             <url/>
             <url_target/>
         </sys_documentation>
