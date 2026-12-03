@@ -17,9 +17,8 @@ jobs:
           appSysID: 234cf0fb2ff1c3107e482a8a6fa4e36c
           branch: sn_instances/dev424445
 
-      # 2. Run the ATF suite
-      - name: Run ATF Suite
-        uses: ServiceNow/sncicd-tests-run@1.0
+       name: Run ATF Suite
+        uses: ServiceNow/sncicd-tests-run@1.0.0
         with:
           testSuiteSysId: 8d4d67272ff897507e482a8a6fa4e35e
         env:
