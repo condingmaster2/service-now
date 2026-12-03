@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow write for status in x_2128720_techno_0_technova_project_management, for users with role technova.operations.</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_2128720_techno_0_technova_project_management.status</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 05:19:47</sys_created_on>
+        <sys_id>07fb04022fcec3507e482a8a6fa4e3d0</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_2128720_techno_0_technova_project_management.status</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_security_acl_07fb04022fcec3507e482a8a6fa4e3d0</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 05:19:49</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

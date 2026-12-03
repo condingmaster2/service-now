@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="55e07b082f4a87107e482a8a6fa4e3bb" label="Resource Allocation" max_length="40" name="x_2128720_techno_0_resource_allocation" type="collection">
+        <element label="Group" max_length="32" name="group" reference="sys_user_group" type="reference"/>
+        <element label="Assigned To" max_length="32" name="assigned_to" reference="sys_user" type="reference"/>
+        <element label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <element attributes="ignore_filter_on_new=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Assigned Roles" max_length="40" name="assigned_roles" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Architecct" sequence="0" value="Architecct"/>
+                <element inactive_on_update="false" label="QA" sequence="2" value="QA"/>
+                <element inactive_on_update="false" label="Developer" sequence="1" value="Developer"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Statuss" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive="true" inactive_on_update="true" label="Approval Requested" sequence="4" value="Approval Requested"/>
+                <element inactive="true" inactive_on_update="true" label="-TBDTARGET-x_2128720_techno_0_resource_allocation" sequence="0" value="-TBDTARGET-x_2128720_techno_0_resource_allocation"/>
+                <element inactive="true" inactive_on_update="true" label="Approval" sequence="2" value="Approval"/>
+                <element inactive_on_update="false" label="Approved" sequence="6" value="Approved"/>
+                <element inactive_on_update="false" label="Pending" sequence="3" value="Pending"/>
+                <element inactive_on_update="false" label="Rejected" sequence="5" value="Rejected"/>
+                <element inactive_on_update="false" label="New" sequence="1" value="New"/>
+            </choice>
+        </element>
+        <element label="Comments" max_length="4000" name="comments" type="journal"/>
+        <element label="Projectsss" max_length="32" name="project" reference="x_2128720_techno_0_technova_project_management" type="reference"/>
+        <element label="Assigned Date" max_length="40" name="assigned_date" type="glide_date"/>
+        <index name="index">
+            <element name="assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="group"/>
+        </index>
+        <index name="index3">
+            <element name="project"/>
+        </index>
+        <index name="index4">
+            <element name="requested_by"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="INSERT_OR_UPDATE">
+        <catalog_item/>
+        <catalog_variable>IO:4e87c2862fd247107e482a8a6fa4e386</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-27 00:37:44</sys_created_on>
+        <sys_id>4d68020a2fd247107e482a8a6fa4e361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>desk_width_confirmation</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_4d68020a2fd247107e482a8a6fa4e361</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-27 00:37:44</sys_updated_on>
+        <table/>
+        <ui_policy display_value="UI for desk">c318c6c62fd247107e482a8a6fa4e34a</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>desk_width_confirmation</variable>
+        <variable_set display_value="External Monitor Configuration">42958e422fd247107e482a8a6fa4e394</variable_set>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=4d68020a2fd247107e482a8a6fa4e361"/>
+</record_update>

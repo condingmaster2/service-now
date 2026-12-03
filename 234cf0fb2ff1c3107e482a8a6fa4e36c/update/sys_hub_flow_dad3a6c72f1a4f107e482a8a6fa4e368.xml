@@ -1,0 +1,927 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=111126000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>TechNova wants to enhance the New Project Request Service Catalog flow
+to ensure that fulfillment activities begin only after managerial approval.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>project_request_fulfillment_with_approvalbased_task_creation</internal_name>
+        <label_cache>[{"name":"4b6269fc-36d2-477a-9191-be74c29fd91e.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"79124ca2-4968-4e19-8a32-487a6d60da63":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.43f6371f2ff903107e482a8a6fa4e3c7}}","label":"TechNova Managers","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"4b6269fc-36d2-477a-9191-be74c29fd91e":["approval_conditions"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"4b6269fc-36d2-477a-9191-be74c29fd91e":["record"],"03951dfb-fbd8-4d6e-b196-01a86b6a4d0c":["request_item"],"337f0763-f827-439d-8c63-9f10987b30aa":["record"]},"attributes":{"default_search_field":"number"}}]</label_cache>
+        <master_snapshot>b888ae032f5a4f107e482a8a6fa4e3cf</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Project Request Fulfillment with Approval-Based Task Creation</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>cd88ee032f5a4f107e482a8a6fa4e355</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:11:12</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dad3a6c72f1a4f107e482a8a6fa4e368</sys_id>
+        <sys_mod_count>21</sys_mod_count>
+        <sys_name>Project Request Fulfillment with Approval-Based Task Creation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_hub_flow_dad3a6c72f1a4f107e482a8a6fa4e368</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:25</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>06cbc5272f9e03507e482a8a6fa4e327</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_variable_value action="delete_multiple" query="document_key=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_flow_catalog_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <catalog_item/>
+        <name/>
+        <published_version/>
+        <run_flow_in/>
+        <sys_class_name>sys_flow_catalog_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>cd88ee032f5a4f107e482a8a6fa4e355</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:21</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=dad3a6c72f1a4f107e482a8a6fa4e368^sys_idNOT IN12d3a6c72f1a4f107e482a8a6fa4e36a"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>dad3a6c72f1a4f107e482a8a6fa4e368</id>
+        <name>Project Request Fulfillment with Approval-Based Task Creation</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:11:12</sys_created_on>
+        <sys_id>12d3a6c72f1a4f107e482a8a6fa4e36a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:11:12</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=12d3a6c72f1a4f107e482a8a6fa4e36a"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=dad3a6c72f1a4f107e482a8a6fa4e368^sys_idNOT IN3b56e60f2f1a4f107e482a8a6fa4e3a7,f356e60f2f1a4f107e482a8a6fa4e36e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</model>
+        <model_id>dad3a6c72f1a4f107e482a8a6fa4e368</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_dad3a6c72f1a4f107e482a8a6fa4e368</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:22:14</sys_created_on>
+        <sys_id>3b56e60f2f1a4f107e482a8a6fa4e3a7</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=3b56e60f2f1a4f107e482a8a6fa4e3a7"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</model>
+        <model_id>dad3a6c72f1a4f107e482a8a6fa4e368</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_dad3a6c72f1a4f107e482a8a6fa4e368</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:22:13</sys_created_on>
+        <sys_id>f356e60f2f1a4f107e482a8a6fa4e36e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:31:33</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=f356e60f2f1a4f107e482a8a6fa4e36e"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=dad3a6c72f1a4f107e482a8a6fa4e368^sys_idNOT IN6756620f2f1a4f107e482a8a6fa4e384"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:22:13</sys_created_on>
+        <sys_id>6756620f2f1a4f107e482a8a6fa4e384</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:18</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61T32vbMBD+V4KeNvDATtZm8dsYFALdCk3Xl1KMIp0SMVlyJdmtF/q/7y62k7TzxqB70/38vrv7dLdjhq/BsJxd13ZyYdzjZGlZwrSN4C03N20FGBRbpwWgv3tc6hBZfrdjagUPNVgM5R+yhKlbbmrKX3PxY+NdbSXWqMsTCEUQ2k6OGZN3EhSvTXxPucuSb6gDvVdgQESQLFfcBEDP93BqfdUhaLvpHc/Jn/ko5+HvfF5mvIHFfcJKbiWPzrfHJO/KGygrwyMcnM5L8CzP0jRhDRFdtWEpO1TLS8L3tS2IYaHpKE0/DT6lDtisvT16xFYb6cHiXZBCxT12iNR/9yqkCeI8XaRiPl3M59N0NktTdbZWQgkx/5Sl59nZAhuOC2OUWHylktPJ4CmClScL+307Hri8subo2KL8uqlK/hT0T2z+MaU8Bb67LsUOZtFvY1gEsQh7fZp/V14zJt1+kJS0NdbrhWqaMbENqyBd9Ghf/j/B7M0Ep0SwW91VFbVDsbAZnZavDdWENnQH9yCwpIhebzZYiEXO1KX9NqaLnv2JSuuA14KKFEEnHr7Hauser4dzXmi7p9QHjRPcHCweEXldR9rfjnHZcKwgRUePGM97VRQPNVXs/8mAVewnooQgvK7iZxF1A4dP+wt8tA/9CQUAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=dad3a6c72f1a4f107e482a8a6fa4e368^sys_idNOT IN46862e0f2f1a4f107e482a8a6fa4e379,58876e8f2f1a4f107e482a8a6fa4e3e1,c54866032f5a4f107e482a8a6fa4e3b2"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:22:55</sys_created_on>
+        <sys_id>46862e0f2f1a4f107e482a8a6fa4e379</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:06:36</sys_updated_on>
+        <ui_id>4b6269fc-36d2-477a-9191-be74c29fd91e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/aPBT9V5CfKXMIhMBbVdSp035I0G8vpYqMcwOeTMJipxtD/O/fTeyQDAqDiT103UslX99rn3s4J7b7sCYiJAPS86M29PttOnUodSn1u5z6LkzdntdzGaekSWK2AMxMgSdpiOMnJrM8sF6PIX0SHBo3TDOZzAKnlcLXDJQOhIbFZoPJoVBLyVafbQ1G+FzIMIWYDB4em2TJUlxeQ0oG652pU/FJNgWJqaMS4C5gvVrm4zDh2QJiBFcG39vKoZ1p3A1xBotyOLRJ4LuGOATEETGpoEkWLA6ZTtIVGeg0w0AKLPwUy9U2Yy5ibfpcsO9K/MCN3XaeFwE2xi0H22Fg+THhaIhEjnFlrrN0S1eCFCtDSQgRy6S+qcdMwqelFklsSjSbyrI6kdki/mgIIdsFaj9HphAELPM+c+SmrWg8T76NSpC3Ii4YsS3KhDO5HTGtUzHNdA5nTUBCQfGCLZcingXLNHkSRTFCWbRmEgetSCbfcE8lZnGL8Rx3C1llrVuMD4vwZ5aKvIkPuAwWb5pErdSNZEpVrSCHwdcsR2Iasy0EBQuGgryOp2Kpr3GXJ7CYN02r/Sk/qi1eScksV0lf8QCVXqh8X+Mj4wEIG3dm/jzFn4CqVPy9hbWD0uq9GAbF3M9yL8oaH82EVbtzXO02Usnd6OQZtfv0BandtvXi5f4rpUPHc7v4pxe51Gk71AfP93mfMu57XrfjVhpCBNgDk6hvpnDtSvNvcd3GtZ3eV/3u9HmiPwFgKfpyj8aoRHgQujWCwp8snu2YYFwGrQHaZxrg8Pfe8V6TBTJxv8Oyiezx/Ge8km/3Xyzwi3uX68hrT70+9cOrMKLTq47vdq8YB3oFntOFbujxruP+AX9R59g3O/SfEWkkQNZvU+ygs9jvmuoEVHumurWwDsG1liqGz50tRf3O2XI5a/mUviRvvabLFD8qNqgdMV+SLI2POCCYC1Uo46ATahnnOeIEkKUj3hmUu4bYBf87fnD/+eHv90One1RqtWv7VtU8iUORI1Y1V5gvM6gRfAGu1XW8evuwXivNtOCtjht5bg9FHUV96jq0Bx2/zXzmRawDLu9tNo/7LrrAiue57gQqtm/4TIL6FTXWc9V9zxbVfVfdEu2k9V7nUq/6F2a91/LS4Ue1FvUrbYUZEsR0/Vm/nhADe0IGExInMUxIc0LyrCAXVxHGDAS3nShi640ZZymz5U5tWNWGbKWKTMXnEKIyi+hPkaCwgo1f4j9oJzBSum+YQWNoKNknqXxMlTgNK2LvxBvbhGKlN/eifvJ1L3bydf6Z7xJPp2D7uMBjDb99F3Tk4/9KL+pTYxYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=46862e0f2f1a4f107e482a8a6fa4e379"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>79124ca2-4968-4e19-8a32-487a6d60da63</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:27:11</sys_created_on>
+        <sys_id>58876e8f2f1a4f107e482a8a6fa4e3e1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:06:36</sys_updated_on>
+        <ui_id>03951dfb-fbd8-4d6e-b196-01a86b6a4d0c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVTW/bMAz9K4bORmDXXdDmVqQIMGBrh6bIpWsM2aITbbLlSnTaLMh/H2UpadA22AbsEt/0+Eg9foh+2DAp2IgNU0g+XabDMkuz7CxJzi7O02KYFemZyDjAOYtZw2sgJvJCQd4fYrbiqnOgLXPk9ichQtpW8fUsGMYcudKL6N5by6VUwkDDRg+PMWu5oTAIho02b0x/K0rxAhRR752qIyJx3X6IfTn0jW68QRvh9CQxgxeERgAJqbiyELOaN4KjNms2QtMRYICL20at94ylbJACMsd9sfIXXXuROF4FlFkJ3rY/5qFYHq6uqVZTilxiZwK1XGpZgvU1EVDxTuH4EPOE2xalbrxLn2bw1qqrmxtfErYPsOsNIZ0lEdC6PJ3ykEY1Xernu53KiWz6kgSj0iVX+xNHNLLo0OnZMFBQU6C85m0rm0XeGr2SvTNpqQcLRYdBpfQzXWrlohnw0gkfUFn5YEL4dQ/PuJEui68Uhpy3MbNrO1bc2tdcqIj5U+eU+MxCDrkvg3MpjWzxii5YQZC7jXfTLiC5PDpYafE6SP2A28NJX2qDTn4fnsR/75IkE9+M/gElRlPAru2nff6O87mRKLkKHPdeook20VXrygQi2sW4gye6E6O5RY7gfdO58WguEWqPbTZTMCtqfxReWZ4ODlnb7fv3eGry/3Fh/Lmvu4UxkaCE/aDRu20BNdUNIfeNf7MxgjGaBWPYGun/2hrpMOm/E9odPrmTXx0Hf4kjS+TxN878htY0BwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=58876e8f2f1a4f107e482a8a6fa4e3e1"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>1c2ef302-bc7d-4a89-9c0d-ffd84db89c71</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:30:30</sys_created_on>
+        <sys_id>c54866032f5a4f107e482a8a6fa4e3b2</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:06:36</sys_updated_on>
+        <ui_id>337f0763-f827-439d-8c63-9f10987b30aa</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPxthxGtq8jYRAoWshGX3pOiNL14mG/FFJTpuF/PddW7JjktKl0Jcwv90v6Zzjc+2nHRGcTMgIeBDehGMWhVE0DILh9ShMxlESDnlEAULikZxmgJ0KWKE4xhsqqzqx2y1BbQSDwZQaKotVHPoKXirQJhYGsv0em7nQpaTbRzeDGbYWkivIyeTp2SMlVXi8AUUmu6PSufgkTUBi66IFeAzYbMs65gWrMsgRXJu8c5MzVxnczrCCQzWcMPAIvBnIOSCQlEoNHslozqkp1JZMjKowoYDyh1xuu461yI0lmtE3Lf7gzaOg7ksBmTEnQhfGTiCbTmeo5BJPZqZSnV4FaqytJhxSWkkz7edsw0NpRJHbEUMT2U4Xssrye6sI6Q7ovY9KIwgoa541cksrXa6L10ULci7yRhJHURaMyi6ixiiRVKaGsyMgodE4o2Up8lVcqmIjmmGEkvkriYGfyuIV79RilfuU1bh9VJX6c8zPmvQjVaIm8R2PweG9R/RWTyXV+kAFNYxfqhqJJeYoxI0KjQRx44R6mClRmm941QYc8L3nNiC5+shh7OZgqN6Zhy3QLEbTN4Y/tfvCrgPwwa2tf878Z0Brzf+jeeXvQ3X+P8nd9WcH97bg3H/1Ze6/viT3OxoXb/9/mT4YfvhZ7Tmp8bnuG95QAz+rIIj46BfiQ4ZU2ljBb2Do9tNFOG/oc9txBod2O+YCJNfvkGpXAzJEayC2JI/WwxUHj67Y/SC+bEfCcdA8F7Qp/81/4vkvTtDW3isJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=c54866032f5a4f107e482a8a6fa4e3b2"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=dad3a6c72f1a4f107e482a8a6fa4e368^sys_idNOT IN784822cb2f1a4f107e482a8a6fa4e30f,d0e6e64f2f1a4f107e482a8a6fa4e329"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6488ae032f5a4f107e482a8a6fa4e373</block>
+        <comment/>
+        <connected_to>79124ca2-4968-4e19-8a32-487a6d60da63</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:30:29</sys_created_on>
+        <sys_id>784822cb2f1a4f107e482a8a6fa4e30f</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:18</sys_updated_on>
+        <ui_id>1c2ef302-bc7d-4a89-9c0d-ffd84db89c71</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e088ae032f5a4f107e482a8a6fa4e36f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:24:27</sys_created_on>
+        <sys_id>d0e6e64f2f1a4f107e482a8a6fa4e329</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:18</sys_updated_on>
+        <ui_id>79124ca2-4968-4e19-8a32-487a6d60da63</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Uy27bMBD8lUJnWdDDlivfghYBCrQN0AS5tIGwIlc2UYpUScqJa/jfu9TDNhoHLYocexOH2t2Z0az2ge5c2zl7p6+sFWsVrL4+hIFQHqPnfaCgwWAVMK24cEKrsgfCYAuy8xf0yIVtJezuTwjbCMkNjt1aMFTj0ASr/W9XbtdiKaFCSYW3zgi1pnLB6VTHUCcFS1iW5lkax+nbeVLlWZWkPAOEjN6bCt9N5N587JHwRdZ+HuF2mqQN97SSOAzwyaHiSKNrkBbDoAHFwWmzOyIGgd8oeQI2QrlBcQNPVvyk3uli4V+skTSy0Y7jsRytmlzSguFN6wkOiINKThZq2TXq86DDm4w1dNKdmdxZ6oetJ+1ZjJTq241+/DINvBaqFzheSs1AHk/gyIaqc2j9h0GJDTUqG2hbMqdsjd6Kvpi4NNFa0iGqpX6koT4pETBPPCKPILom/H0P34MRXsUnakPFA80KrGBlnypq5wxJOPS2lD86T2gQOEopBzfoBcuMaN0VzdniyPoQPo/kWRr3+3mVp3lRs1mW83Q2Xy5hViRFMqtwOWdpUfMiwYi4kTqQpXXg8HD41sVxxgeUEvAs0q/V9jX2ooBFvUjixeW9mOeX9uLCRry8DOkflsF/vr/chTiO/y/D+TIIWw6hHrX1w/95Fx588IcJdsgNRyYsEbnz2IfpL+4vdhQAwc6hR22+ewkn7PALdTJ6jA8GAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_dad3a6c72f1a4f107e482a8a6fa4e368</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:22:14</sys_created_on>
+        <sys_id>7356e60f2f1a4f107e482a8a6fa4e3a3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:22:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_dad3a6c72f1a4f107e482a8a6fa4e368</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:22:14</sys_created_on>
+        <sys_id>c866e60f2f1a4f107e482a8a6fa4e3b4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:22:14</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_dad3a6c72f1a4f107e482a8a6fa4e368"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>TechNova wants to enhance the New Project Request Service Catalog flow
+to ensure that fulfillment activities begin only after managerial approval.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>project_request_fulfillment_with_approvalbased_task_creation</internal_name>
+        <label_cache>[{"name":"4b6269fc-36d2-477a-9191-be74c29fd91e.approval_state","label":"1 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"79124ca2-4968-4e19-8a32-487a6d60da63":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"{{static.43f6371f2ff903107e482a8a6fa4e3c7}}","label":"TechNova Managers","reference":"sys_user_group","reference_display":"Group","type":"reference","base_type":"reference","usedInstances":{"4b6269fc-36d2-477a-9191-be74c29fd91e":["approval_conditions"]}},{"name":"Service Catalog_1.request_item","label":"Trigger - Service Catalog➛Requested Item Record","reference":"sc_req_item","reference_display":"Requested Item","type":"reference","base_type":"reference","usedInstances":{"4b6269fc-36d2-477a-9191-be74c29fd91e":["record"],"03951dfb-fbd8-4d6e-b196-01a86b6a4d0c":["request_item"],"337f0763-f827-439d-8c63-9f10987b30aa":["record"]},"attributes":{"default_search_field":"number"}}]</label_cache>
+        <master>true</master>
+        <name>Project Request Fulfillment with Approval-Based Task Creation</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Project Request Fulfillment with Approval-Based Task Creation">dad3a6c72f1a4f107e482a8a6fa4e368</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b888ae032f5a4f107e482a8a6fa4e3cf</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:21</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b888ae032f5a4f107e482a8a6fa4e3cf^sys_idNOT IN7888ae032f5a4f107e482a8a6fa4e3d0"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b888ae032f5a4f107e482a8a6fa4e3cf</id>
+        <name>Project Request Fulfillment with Approval-Based Task Creation</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>7888ae032f5a4f107e482a8a6fa4e3d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:31:35</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=7888ae032f5a4f107e482a8a6fa4e3d0"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b888ae032f5a4f107e482a8a6fa4e3cf^sys_idNOT INb088ae032f5a4f107e482a8a6fa4e3ed,fc88ae032f5a4f107e482a8a6fa4e3d1"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>default_search_field=number,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>request_item</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Request Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</model>
+        <model_id>b888ae032f5a4f107e482a8a6fa4e3cf</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b888ae032f5a4f107e482a8a6fa4e3cf</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="sc_req_item">sc_req_item</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>b088ae032f5a4f107e482a8a6fa4e3ed</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=b088ae032f5a4f107e482a8a6fa4e3ed"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>sc_req_item</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>table_name</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">table_name</internal_type>
+        <label>Table Name</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</model>
+        <model_id>b888ae032f5a4f107e482a8a6fa4e3cf</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_b888ae032f5a4f107e482a8a6fa4e3cf</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>true</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>fc88ae032f5a4f107e482a8a6fa4e3d1</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:20</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=fc88ae032f5a4f107e482a8a6fa4e3d1"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b888ae032f5a4f107e482a8a6fa4e3cf^sys_idNOT IN0588ee032f5a4f107e482a8a6fa4e308"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</flow>
+        <generation_source/>
+        <name>Service Catalog</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>0588ee032f5a4f107e482a8a6fa4e308</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:20</sys_updated_on>
+        <trigger_definition display_value="Service Catalog">c43a1011c36813002841b63b12d3ae15</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/61T32vbMBD+V4KeNvDATtZm8dsYFALdCk3Xl1KMIp0SMVlyJdmtF/q/7y62k7TzxqB70/38vrv7dLdjhq/BsJxd13ZyYdzjZGlZwrSN4C03N20FGBRbpwWgv3tc6hBZfrdjagUPNVgM5R+yhKlbbmrKX3PxY+NdbSXWqMsTCEUQ2k6OGZN3EhSvTXxPucuSb6gDvVdgQESQLFfcBEDP93BqfdUhaLvpHc/Jn/ko5+HvfF5mvIHFfcJKbiWPzrfHJO/KGygrwyMcnM5L8CzP0jRhDRFdtWEpO1TLS8L3tS2IYaHpKE0/DT6lDtisvT16xFYb6cHiXZBCxT12iNR/9yqkCeI8XaRiPl3M59N0NktTdbZWQgkx/5Sl59nZAhuOC2OUWHylktPJ4CmClScL+307Hri8subo2KL8uqlK/hT0T2z+MaU8Bb67LsUOZtFvY1gEsQh7fZp/V14zJt1+kJS0NdbrhWqaMbENqyBd9Ghf/j/B7M0Ep0SwW91VFbVDsbAZnZavDdWENnQH9yCwpIhebzZYiEXO1KX9NqaLnv2JSuuA14KKFEEnHr7Hauser4dzXmi7p9QHjRPcHCweEXldR9rfjnHZcKwgRUePGM97VRQPNVXs/8mAVewnooQgvK7iZxF1A4dP+wt8tA/9CQUAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>service_catalog</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b888ae032f5a4f107e482a8a6fa4e3cf^sys_idNOT IN0188ee032f5a4f107e482a8a6fa4e307,8588ee032f5a4f107e482a8a6fa4e304,8988ee032f5a4f107e482a8a6fa4e305"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>1c2ef302-bc7d-4a89-9c0d-ffd84db89c71</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>0188ee032f5a4f107e482a8a6fa4e307</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:31:35</sys_updated_on>
+        <ui_id>337f0763-f827-439d-8c63-9f10987b30aa</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VVXWvbMBT9K0HPxthxGtq8jYRAoWshGX3pOiNL14mG/FFJTpuF/PddW7JjktKl0Jcwv90v6Zzjc+2nHRGcTMgIeBDehGMWhVE0DILh9ShMxlESDnlEAULikZxmgJ0KWKE4xhsqqzqx2y1BbQSDwZQaKotVHPoKXirQJhYGsv0em7nQpaTbRzeDGbYWkivIyeTp2SMlVXi8AUUmu6PSufgkTUBi66IFeAzYbMs65gWrMsgRXJu8c5MzVxnczrCCQzWcMPAIvBnIOSCQlEoNHslozqkp1JZMjKowoYDyh1xuu461yI0lmtE3Lf7gzaOg7ksBmTEnQhfGTiCbTmeo5BJPZqZSnV4FaqytJhxSWkkz7edsw0NpRJHbEUMT2U4Xssrye6sI6Q7ovY9KIwgoa541cksrXa6L10ULci7yRhJHURaMyi6ixiiRVKaGsyMgodE4o2Up8lVcqmIjmmGEkvkriYGfyuIV79RilfuU1bh9VJX6c8zPmvQjVaIm8R2PweG9R/RWTyXV+kAFNYxfqhqJJeYoxI0KjQRx44R6mClRmm941QYc8L3nNiC5+shh7OZgqN6Zhy3QLEbTN4Y/tfvCrgPwwa2tf878Z0Brzf+jeeXvQ3X+P8nd9WcH97bg3H/1Ze6/viT3OxoXb/9/mT4YfvhZ7Tmp8bnuG95QAz+rIIj46BfiQ4ZU2ljBb2Do9tNFOG/oc9txBod2O+YCJNfvkGpXAzJEayC2JI/WwxUHj67Y/SC+bEfCcdA8F7Qp/81/4vkvTtDW3isJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0188ee032f5a4f107e482a8a6fa4e307"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Ask For Approval">f8f2e9920b10030085c083eb37673abd</action_type>
+        <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>8588ee032f5a4f107e482a8a6fa4e304</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:21</sys_updated_on>
+        <ui_id>4b6269fc-36d2-477a-9191-be74c29fd91e</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Y32/aPBT9V5CfKXMIhMBbVdSp035I0G8vpYqMcwOeTMJipxtD/O/fTeyQDAqDiT103UslX99rn3s4J7b7sCYiJAPS86M29PttOnUodSn1u5z6LkzdntdzGaekSWK2AMxMgSdpiOMnJrM8sF6PIX0SHBo3TDOZzAKnlcLXDJQOhIbFZoPJoVBLyVafbQ1G+FzIMIWYDB4em2TJUlxeQ0oG652pU/FJNgWJqaMS4C5gvVrm4zDh2QJiBFcG39vKoZ1p3A1xBotyOLRJ4LuGOATEETGpoEkWLA6ZTtIVGeg0w0AKLPwUy9U2Yy5ibfpcsO9K/MCN3XaeFwE2xi0H22Fg+THhaIhEjnFlrrN0S1eCFCtDSQgRy6S+qcdMwqelFklsSjSbyrI6kdki/mgIIdsFaj9HphAELPM+c+SmrWg8T76NSpC3Ii4YsS3KhDO5HTGtUzHNdA5nTUBCQfGCLZcingXLNHkSRTFCWbRmEgetSCbfcE8lZnGL8Rx3C1llrVuMD4vwZ5aKvIkPuAwWb5pErdSNZEpVrSCHwdcsR2Iasy0EBQuGgryOp2Kpr3GXJ7CYN02r/Sk/qi1eScksV0lf8QCVXqh8X+Mj4wEIG3dm/jzFn4CqVPy9hbWD0uq9GAbF3M9yL8oaH82EVbtzXO02Usnd6OQZtfv0BandtvXi5f4rpUPHc7v4pxe51Gk71AfP93mfMu57XrfjVhpCBNgDk6hvpnDtSvNvcd3GtZ3eV/3u9HmiPwFgKfpyj8aoRHgQujWCwp8snu2YYFwGrQHaZxrg8Pfe8V6TBTJxv8Oyiezx/Ge8km/3Xyzwi3uX68hrT70+9cOrMKLTq47vdq8YB3oFntOFbujxruP+AX9R59g3O/SfEWkkQNZvU+ygs9jvmuoEVHumurWwDsG1liqGz50tRf3O2XI5a/mUviRvvabLFD8qNqgdMV+SLI2POCCYC1Uo46ATahnnOeIEkKUj3hmUu4bYBf87fnD/+eHv90One1RqtWv7VtU8iUORI1Y1V5gvM6gRfAGu1XW8evuwXivNtOCtjht5bg9FHUV96jq0Bx2/zXzmRawDLu9tNo/7LrrAiue57gQqtm/4TIL6FTXWc9V9zxbVfVfdEu2k9V7nUq/6F2a91/LS4Ue1FvUrbYUZEsR0/Vm/nhADe0IGExInMUxIc0LyrCAXVxHGDAS3nShi640ZZymz5U5tWNWGbKWKTMXnEKIyi+hPkaCwgo1f4j9oJzBSum+YQWNoKNknqXxMlTgNK2LvxBvbhGKlN/eifvJ1L3bydf6Z7xJPp2D7uMBjDb99F3Tk4/9KL+pTYxYAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8588ee032f5a4f107e482a8a6fa4e304"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Create Record">2de05916c31332002841b63b12d3aee1</action_type>
+        <action_type_parent display_value="Create Record">02f0b88cc3c632002841b63b12d3aeff</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>2de05916c31332002841b63b12d3aee1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</flow>
+        <generation_source/>
+        <order>3</order>
+        <parent_ui_id>79124ca2-4968-4e19-8a32-487a6d60da63</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>8988ee032f5a4f107e482a8a6fa4e305</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:31:35</sys_updated_on>
+        <ui_id>03951dfb-fbd8-4d6e-b196-01a86b6a4d0c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/9VVTW/bMAz9K4bORmDXXdDmVqQIMGBrh6bIpWsM2aITbbLlSnTaLMh/H2UpadA22AbsEt/0+Eg9foh+2DAp2IgNU0g+XabDMkuz7CxJzi7O02KYFemZyDjAOYtZw2sgJvJCQd4fYrbiqnOgLXPk9ichQtpW8fUsGMYcudKL6N5by6VUwkDDRg+PMWu5oTAIho02b0x/K0rxAhRR752qIyJx3X6IfTn0jW68QRvh9CQxgxeERgAJqbiyELOaN4KjNms2QtMRYICL20at94ylbJACMsd9sfIXXXuROF4FlFkJ3rY/5qFYHq6uqVZTilxiZwK1XGpZgvU1EVDxTuH4EPOE2xalbrxLn2bw1qqrmxtfErYPsOsNIZ0lEdC6PJ3ykEY1Xernu53KiWz6kgSj0iVX+xNHNLLo0OnZMFBQU6C85m0rm0XeGr2SvTNpqQcLRYdBpfQzXWrlohnw0gkfUFn5YEL4dQ/PuJEui68Uhpy3MbNrO1bc2tdcqIj5U+eU+MxCDrkvg3MpjWzxii5YQZC7jXfTLiC5PDpYafE6SP2A28NJX2qDTn4fnsR/75IkE9+M/gElRlPAru2nff6O87mRKLkKHPdeook20VXrygQi2sW4gye6E6O5RY7gfdO58WguEWqPbTZTMCtqfxReWZ4ODlnb7fv3eGry/3Fh/Lmvu4UxkaCE/aDRu20BNdUNIfeNf7MxgjGaBWPYGun/2hrpMOm/E9odPrmTXx0Hf4kjS+TxN878htY0BwAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=8988ee032f5a4f107e482a8a6fa4e305"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b888ae032f5a4f107e482a8a6fa4e3cf^sys_idNOT IN4588ee032f5a4f107e482a8a6fa4e300,4988ee032f5a4f107e482a8a6fa4e302"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">e088ae032f5a4f107e482a8a6fa4e36f</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>4588ee032f5a4f107e482a8a6fa4e300</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:21</sys_updated_on>
+        <ui_id>79124ca2-4968-4e19-8a32-487a6d60da63</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXWvbMBT9K0PPjvFH4sx5KymFQbfCWvqyFXMtyYmYbHmSnDQL+e+7shwnrBlbWR/3Zh3pXp1zdA/eE9XZtrPmQV0ZI1YNWXx5CohoHIbfe9JAzcmCUNUwYYVqih4IyAZk5zbwkwnTStg9nhC6FpJpPnRrQWON5Zos9r9sCYYFVQRVnNOYpkmWJlGUvJ/GZZaWccJS4JBiQwkll3h0eaTx7rZHgt/ys7vW4cZq0ayG9e3Q5f4IKs0cqzgKCH+2vGEc+VQgDQ9IDQ0Dq/RuRDQHdtfIE7AWjfWCa3g24gdemMxm7mDFUSId3BiXxeCUh6trsIBUOmo7PRqnBOXGm8N4BZ20y3PMH7hrnVRfYqGUx2olu7r55B0hY4Ozh+kMkuCtU+qoDzqq+7Xafj6yvBFN78qwKRUFOa7AondlZx2fPeGS19ioqKFt0dGi1Woj+mLkUocriYuwkmqLl7rpCoE64iEaC+EN4tc9/AhaOBUfsQ0We5olGEGLfhKxHdrEySEgZmeWEow5iUR3i++do+glD+IK748roVq09gpv3vBBxyF4OdhnM73fT8ssyfKKTtKMJZPpfA6TPM7jScnnU5rkFctjHiJb1AuyMBYsPxy+dlGUMo/iIL0Ixlu1fV26cphVsziaXU7XNLuUrgu5emWkkj9Eyr3nXyYqiqL/kfrnSAlT+CAM2vrL3zBRTy4+/s7RayoMUntw2IfjH8Vt7HC4BD2Htkp/c6JO2OEnbiFkrJsGAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">6488ae032f5a4f107e482a8a6fa4e373</block>
+        <comment/>
+        <connected_to>79124ca2-4968-4e19-8a32-487a6d60da63</connected_to>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Project Request Fulfillment with Approval-Based Task Creation">b888ae032f5a4f107e482a8a6fa4e3cf</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>4988ee032f5a4f107e482a8a6fa4e302</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:21</sys_updated_on>
+        <ui_id>1c2ef302-bc7d-4a89-9c0d-ffd84db89c71</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>request_item</element>
+        <help/>
+        <hint/>
+        <label>Request Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b888ae032f5a4f107e482a8a6fa4e3cf</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>0588ae032f5a4f107e482a8a6fa4e3f4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:31:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>table_name</element>
+        <help/>
+        <hint/>
+        <label>Table Name</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b888ae032f5a4f107e482a8a6fa4e3cf</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:35</sys_created_on>
+        <sys_id>b888ae032f5a4f107e482a8a6fa4e3e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:31:35</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b888ae032f5a4f107e482a8a6fa4e3cf"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>dad3a6c72f1a4f107e482a8a6fa4e368</sys_id>
+        <latest_snapshot>b888ae032f5a4f107e482a8a6fa4e3cf</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch2-04-17-2026_04-29-2026_2044.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=dad3a6c72f1a4f107e482a8a6fa4e368^sys_idNOT IN4188ee032f5a4f107e482a8a6fa4e357"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"4188ee032f5a4f107e482a8a6fa4e357","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>dad3a6c72f1a4f107e482a8a6fa4e368</plan_id>
+        <snapshot>0d8c81a72f9e03507e482a8a6fa4e363</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:31:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>4188ee032f5a4f107e482a8a6fa4e357</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 12:03:21</sys_updated_on>
+        <trigger display_value="">cd88ee032f5a4f107e482a8a6fa4e355</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=dad3a6c72f1a4f107e482a8a6fa4e368"/>
+</record_update>

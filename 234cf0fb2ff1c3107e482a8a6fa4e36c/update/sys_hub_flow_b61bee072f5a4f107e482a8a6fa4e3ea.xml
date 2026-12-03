@@ -1,0 +1,1569 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=72680000,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>The system shall continuously monitor Service Level Agreement (SLA)
+consumption for Project Issue records and automatically trigger event-
+based notifications when predefined SLA percentage thresholds are
+reached.</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>eventdriven_sla_percentage_monitoring_and_escalation_for_project_issues</internal_name>
+        <label_cache>[{"name":"SLA Task_1.task_sla_record.task.number","label":"Trigger - SLA Task➛Task SLA Record➛Task➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"task","column_name":"number","choices":[{"order":0.0}],"usedInstances":{}},{"name":"90db27e5-dbab-4d28-ba16-af2072980c70.record","label":"9 - Update Record➛x_2128720_techno_0_project_issue Record","reference":"x_2128720_techno_0_project_issue","reference_display":"Task","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"213c1bd5-2b2c-4c19-9d9e-f5947f51a5af.Record.project","label":"1 - Look Up Record➛x_2128720_techno_0_project_issue Record➛project","reference":"x_2128720_techno_0_technova_project_management","reference_display":"TechNova Project Management","type":"reference","base_type":"reference","parent_table_name":"x_2128720_techno_0_project_issue","column_name":"project","choices":[{"order":0.0}],"usedInstances":{"4f49bd68-8027-46b4-8319-96e1df2efef2":[null]}},{"name":"4f49bd68-8027-46b4-8319-96e1df2efef2.Records","label":"15 - Look Up Records➛Resource Allocation Records","reference":"x_2128720_techno_0_resource_allocation","reference_display":"Resource Allocation","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"SLA Task_1.task_sla_record","label":"Trigger - SLA Task➛Task SLA Record","reference":"task_sla","reference_display":"Task SLA","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"5fbe3623-5106-4fbb-b4d9-148dc30303c1":["record","event_name"]},"attributes":{"":""}},{"name":"f43ddad8-61c4-4cc4-8c1b-e925247046b9.record","label":"5 - Update Record➛x_2128720_techno_0_project_issue Record","reference":"x_2128720_techno_0_project_issue","reference_display":"Task","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"213c1bd5-2b2c-4c19-9d9e-f5947f51a5af.Record","label":"1 - Look Up Record➛x_2128720_techno_0_project_issue Record","reference":"x_2128720_techno_0_project_issue","reference_display":"Task","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master_snapshot>5f5083172f1ecf107e482a8a6fa4e3e5</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Event-Driven SLA Percentage Monitoring and Escalation for Project Issues</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id>8860c3172f1ecf107e482a8a6fa4e3d0</remote_trigger_id>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:42:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b61bee072f5a4f107e482a8a6fa4e3ea</sys_id>
+        <sys_mod_count>52</sys_mod_count>
+        <sys_name>Event-Driven SLA Percentage Monitoring and Escalation for Project Issues</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_hub_flow_b61bee072f5a4f107e482a8a6fa4e3ea</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:19</sys_updated_on>
+        <type>flow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>b46007172f1ecf107e482a8a6fa4e38c</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_variable_value action="delete_multiple" query="document_key=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_flow_trigger action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <name>sla_task</name>
+        <published_version/>
+        <sys_class_name>sys_flow_trigger</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8860c3172f1ecf107e482a8a6fa4e3d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:19</sys_updated_on>
+        <trigger_definition/>
+    </sys_flow_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=b61bee072f5a4f107e482a8a6fa4e3ea^sys_idNOT IN361b62872f5a4f107e482a8a6fa4e343"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>b61bee072f5a4f107e482a8a6fa4e3ea</id>
+        <name>Event-Driven SLA Percentage Monitoring and Escalation for Project Issues</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:42:55</sys_created_on>
+        <sys_id>361b62872f5a4f107e482a8a6fa4e343</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:42:55</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=361b62872f5a4f107e482a8a6fa4e343"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=b61bee072f5a4f107e482a8a6fa4e3ea^sys_idNOT IN952be2872f5a4f107e482a8a6fa4e375,992be2872f5a4f107e482a8a6fa4e393"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_sla_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>task_sla_record</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</model>
+        <model_id>b61bee072f5a4f107e482a8a6fa4e3ea</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b61bee072f5a4f107e482a8a6fa4e3ea</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="task_sla">task_sla</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:43:04</sys_created_on>
+        <sys_id>952be2872f5a4f107e482a8a6fa4e375</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=952be2872f5a4f107e482a8a6fa4e375"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDb2508317731ecf102b7c84787fc7aa02</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>234cf0fb2ff1c3107e482a8a6fa4e36c</scope_name>
+        <serialized_content>{"FlowDesigner:FDb2508317731ecf102b7c84787fc7aa02":{"duration":"String","duration.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"duration\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"32\"}"},"relative_duration_works_on":"String","relative_duration_works_on.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"relative_duration_works_on\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"32\"}"},"is_repair":"Boolean","is_repair.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"false\",\"label\":\"is_repair\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"32\"}"},"duration_type":"String","duration_type.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"duration_type\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"32\"}"},"name":"String","name.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"32\"}"}},"FlowDesigner:FDb2508317731ecf102b7c84787fc7aa02.$type_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDb2508317731ecf102b7c84787fc7aa02\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"sla_flow_inputs\",\"mandatory\":\"false\",\"order\":\"100\",\"max_length\":\"4096\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:14</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>b65083172f1ecf107e482a8a6fa4e302</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:14</sys_updated_on>
+        <type>complex_object_schema</type>
+    </sys_complex_object>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>co_type_name=FDb2508317731ecf102b7c84787fc7aa02,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_flow_inputs</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>sla_flow_inputs</label>
+        <mandatory>false</mandatory>
+        <max_length>4096</max_length>
+        <model display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</model>
+        <model_id>b61bee072f5a4f107e482a8a6fa4e3ea</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_b61bee072f5a4f107e482a8a6fa4e3ea</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:43:05</sys_created_on>
+        <sys_id>992be2872f5a4f107e482a8a6fa4e393</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:14</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=992be2872f5a4f107e482a8a6fa4e393"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=b61bee072f5a4f107e482a8a6fa4e3ea^sys_idNOT INcd2be2872f5a4f107e482a8a6fa4e31e"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <name>SLA Task</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:43:03</sys_created_on>
+        <sys_id>cd2be2872f5a4f107e482a8a6fa4e31e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:43:03</sys_updated_on>
+        <trigger_definition display_value="SLA Task">f5ce00a873723300d70877186bf6a759</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/4uOBQApu0wNAgAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>sla_task</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=b61bee072f5a4f107e482a8a6fa4e3ea^sys_idNOT IN0ed136872f9a4f107e482a8a6fa4e3da,2f8fee8b2f5a4f107e482a8a6fa4e32e,3035f64f2f9a4f107e482a8a6fa4e3de,377cae0b2f5a4f107e482a8a6fa4e3b0,48b1be472f9a4f107e482a8a6fa4e3da,4e643acb2f9a4f107e482a8a6fa4e3d7,7963f64b2f9a4f107e482a8a6fa4e39a,9fcc2a4b2f5a4f107e482a8a6fa4e3ad,b0b27ec72f9a4f107e482a8a6fa4e3d0,b907f2432fda4f107e482a8a6fa4e359,bccf6e032f9a4f107e482a8a6fa4e3a8,d0c032072f9a4f107e482a8a6fa4e389"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="SLA Percentage Timer">a1a50c4573873300d70877186bf6a762</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a1a50c4573873300d70877186bf6a762</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>11➛12</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:12:21</sys_created_on>
+        <sys_id>0ed136872f9a4f107e482a8a6fa4e3da</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>64fa3a56-17cd-4983-92c6-a3a705dcbae5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1bbW+jOBD+KxXqxygHeWnSfNvbKNKeettTs9ovmwoZYxJvHeAMpO1W+e87NuBACDnC5a4ti1QlZYzHM888Mx6c5NuLRm1tovVsNNTxYDjqj0f9vq7bI308GhnjK8u5QqMronU0F60J3BkwZDrMezSp60dhAAMbxCIx8rLQNoQH1HMX2mShGV19oXUWGvbWPiNPt9Z3gsM5XpE1gnG4eQZapiSgS5fwyWyKbcvWbdyz8KgnTNDh2hrYfXgfjIdGMsmOOArTJeYhp+5SrpLKu5cOJcw2HYRJGMRz5lRY8CfyZ0IoZ74sFgstol+efXKDLMLE5US8JCoXQim8cIJs03PZs7rBQSwganxF3VANKWmsWMmDvE6bOChioSlxK05mOXuUv+nwGrk2Cj1eZpHHbcLVWC8z78lkxF2GKzXYl6Nb+OsITxkstCFmuqL56PGHwCxCXX5n08A/gkm9cAwqh4MGJic+olwi9rvnMYJcCb8a+bdof+ER+W2Ws/YsiFuJscchzyvO475zvh7Mw8owq8CGwoOSmiIHm8btvOf1cO5XxllsHvvwClnTUJV+1gPTqAamQPPEnbN7KWJcG+N451bWYU9SxkxdlfdU2L7T+YSRNXFDc418H3A2fe5taBYIaBi6SwairuwzbOloF2G5vQOgqLvz/yviFFnSE5/sysVZeODl/T6JB3tdUl1K6PoxUgz066ssLQICYDD6Q+b1zONrFEf2j/nt52IrVuin4OoSb9J/5MzvaIO6DLnLbiZvLzdyLFn0aN9QT2V276unYb+s19OSFK0ak7db6IttGvgMPX9t2+O2PW7b4yrhaNvjEsVte9y2x01AtW2P2/ZYcqhtj3/59hivKLM5cbXJt5f0cDk1DIZ9xEEWEg6KNVkFZS4Ck4Ugk4gwLV4FKqk6iy623yAJMKd++AGLeGgTyaxUCDphNtCecBexG+o+xFMyRt53YNVprFQsLs7C43U7msx4lremE5+sw3s6kPGu6G94QOXNvkbJf23S62jkKSSuTWzlh0odJRFZfgtJrgQirWOLIFsC+gPW6/fEfQ4BF3GCkro0EwRjsTOF0gKGRDiMOEnR8SgmQQxOfHHrS3/kcChKT3Knx6K1+zn2WgQnrhaZ4CSSaSFqUQCWEF94K8xPfHHmK+/xLjV1Rl0JTDLIPIyYukIhwGdFoTBURDl4Dj4yFAQ7a8Bl8+9ITIktSRYzY0e2B5mz7SjWlud4M3l81N8qmJzC9UHL9bfEdbX5nEjt3dPU/0/v5Ilrn98Zk4ocz/p5wPXwkOYDvioaD5tGYyfx7x1zOdcGNbNU77tY4vkpBbnfNCa/bxLLt0ZyN/Es7+cpTDVapr4+U+/3uJl77GuJ2hL1FYjaFOK1BwotAd8EAdv2sqVieyjVkvTVSNoeLzWMkO/geOm+U/m3E6p63Xy4EJ/OXnxKfzxR+quKhALxp6x7DLhNhWffM6+Guq6fjQBJ8D6esUqdN+xJFcnivKEBBXsgEKZjZ4iYrzcqAtmP+0E+m2JiGNgZjoaGQbBj6MZYH/WtoaWPeuOefd0TuHFvnYv2ofiXfQ8Abq7/DQDtrCdQkv3oOPuvdxwPUfBgCkc5wUBc7R/qdL7olp0hpElYwQxVmMGOC5GJd6kdpQYmSbhLh3we3mXk//mTVGpdST6mXr3XvHTmBHG8mol9Pk4IrTRZs/Golq/ZSB1Iv2Lk30v69a6P8n6wYzesj0EtWpJM5hm6Xky+WHha/lWwI82/v7KGHDIuyTrRhy0J38u5T0pa7fAM0qBiwg1+yY1vh/IaUijlhV7IoB3ubz017n8C92l4MNU6AAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0ed136872f9a4f107e482a8a6fa4e3da"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>06b14085-be76-4794-bee0-5eb781af3bea</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:02:21</sys_created_on>
+        <sys_id>2f8fee8b2f5a4f107e482a8a6fa4e32e</sys_id>
+        <sys_mod_count>6</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>5fbe3623-5106-4fbb-b4d9-148dc30303c1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX0XQtWVIFHXKXdEkiwI9rd32piiEETmMuZAlV6LceI28e0lJPjtOXLgBFt2bABpxyJ//zJeRvy5tye0rm7ngu8hRCN/1Pc+NIkgCDixK/Ex4QO2BXcAU9coKWVlx/TyHvDGB5ZJ4PvMyHjgkI8yhzEuchCfoiCChkQg8CEAMR23ew4PO5LKe5bD40m+gI2wic15hYV99/TawZ1DpsxRW9tVy79VzxeaQYa6XjlZq99Wrxcw885I1UyxUKlfBt33mdf/GenOt3+gkI4cMbLxXWHDUOgTkNQ7sKRQcVFkt7CtVNTpQIfAPRb5Yr5jIQpkdsZYVcuuvXHLshFll9g8yZYmqnFpqghbOzZEKshxts/V9Lf/VOn1ithWofWC9ZevHtLezC4trUDDWQphqqrW7pWRYdw5q26DJ1evtWLfgw0zJsuhSOgVddpk30+J955+93mCrek2tReDM2GIu2rkgxpPyx2gl8lYWrYG9I3nJIF8/gVKVzBpl5CztRn46VpsufLw6mGO7cAqzmSzu0llVzmV7nlY/Hd4Zw4ciL39ombW8K4bAzFWHum4wvNXx6zb8BSpp7v1Ob6OTzZmfC/m9wTem64THIPCI7xA/0l2esNiJKeo/WUYJTWJGWGg/DOx6Ub/Ooa43julSpd8bc+HOv96ptDW7c9rksUrO1CutbI69NQ+DHs+Yner4BDcN3jZQ2j5sEKWJi4gsIyIAKnQ60phADKEAij7SQybvU+KROCJuqpBNijJ1h6Obv1M/DVxLe8NMoc/F9hmXWGF7M+8OOHapntwNDrvcjrbiPbXeJagdL2qFU+umA3QCyqonZZNzK0NLmBWneNU90d2hwjtZq7a5jgHc7T5qF1XQ4nhxpI9pOZvx3qMzIBdjhIpNbiXmfL+kj/wD2C7xLv7bRX4R+BFdH3kknAgodSgNMkdj7zvMDZIEXEKER34B/qe45/HJSZdtENHwTb0t5C8wZp9x+IrXj6utLO9QUg+s7mhdnj1ax6tgjyo9jWofeYzVV8XCag3oAK2wLvM51pYqLbDW568pjV3X/Q/N1fOZe4SrtRO7UK1r8SJEhYGbuC4RDg9jdKgniANeEjuE+JnHQ0ZJmPwGotjJIQTRpn1XH2HzR0eiMcZ8vqWyrht8zhA9yDjzw/dp8SsiP/Xq9y7Ts9g+bg/Ut9tp1vvuRc+kfyaT3TzdouxPZGzH4V3Odjx+EdYSQqkI49jJCHCHxiHV08uNncijLtH9RPzA/x3Ti55sV7E7KsiFp9fThx9OL3Io6ZzpFfw/vf6Q6SVoSH0WRQ7VPaZ/DMaaqAgDxw+4iCiPWBh7FyTq20+9HoaoqBEAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2f8fee8b2f5a4f107e482a8a6fa4e32e"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:27:01</sys_created_on>
+        <sys_id>3035f64f2f9a4f107e482a8a6fa4e3de</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>4f49bd68-8027-46b4-8319-96e1df2efef2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VW227iMBD9FZRnQA53eKuoKq3Ui0SrvnQry7Ed8K5JsonDpYh/33HsBBZSFnZTqat9ijIz9sycOcf2y8YRzBk5yO8gRNzuoI9Qu41Qr9emxPW8do96yOsOnboTkDmHyCSMFVbriINpQWRa2EhCwcREEkmyfrYeUlNh7Q3sdCYki3ngjF5e605EYthN8dgZbQ5c55YjicclhD5C7tqTqaekxOwzghyhoPn/rV06zo1hzHQp7brDV4oHjEMNPpEJrztzEjCiwnhdWGJO2EMgd4aZCBTs5ujgVSLeIF+7peN8Dl1RbnzFL7YQGbN/TRR5VHFKVRrbUFNsAnhsijYLIEswt+WjbX0X/6bjyWE84/sL3C3gzbhPUqnGf5bTvTRnS+c0DT5ESoQwdaet50I8mbcfynQe3JtZOkWFzyVkM57rdziXJgA2j/RA9YTsuPzHWbic5NO4EUFWl3XKkBJZ/BGlYuGlSuOycXyGfcElwyKQItCZYGyaPlzyOWTAcxJFIpjiKA4XItsVepk3pxJ+mr4MlxoLMQ2ahOrOm0As0rwB+3Vmfiax0CjcwTawuK4TzmCpzYcTGotI4aVgU6522fMoFqolkd/L/JZxOB9U1p6zrTvJOhlLkiQ7sIGm+EeqMTDQW/RwNqhsSVbFFXSw4BYozYFMtrR/UrbdA4maQe/x5fj8uPjkOKOEHIUHzciat36vKnt0mJlnEb8eHzfaUbs3jpzelR0hA1TNEVIm8WMJXqTAY2lpqv2Fsj5QQGWKvZz4BpvfsL9z8tLquTuewZBxzBOANNljv4sQOlaAWzfmy2RwRi25DO7IqjYpiimt0CoBSMqnGbD7MvhSWK0GOpVpoPN5NZAPq/QGymdW8QX0MTKp/hoYnH69oR3NaBgwoWvc1wG09Y1T9TWF1Wyzablt6nqs22h5LdroUHfYGLIhb/jdYafvd13SJX5zwimwr2mXbrfHOqpo18tkeAYSuQzH+1CUwZO/ZA9tt2Ub5M+zCqWIPq8Y/5EL6YPundMk63g7Ppntdkpb4ZbbGvRbCCtOZ0GIkT70wzSGiRKpAcqmcaSliQ2qXe0HVSmNrOpcGk+27IMurCCy37L3Wbbs4H2G/s/32ee8eaAgIYEh2IzQcAq2XGAq0yRzxCRIzF4V3lOvPwFYKMB/9hAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3035f64f2f9a4f107e482a8a6fa4e3de"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="SLA Percentage Timer">a1a50c4573873300d70877186bf6a762</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a1a50c4573873300d70877186bf6a762</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>3➛4</order>
+        <parent_ui_id>06b14085-be76-4794-bee0-5eb781af3bea</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:49:00</sys_created_on>
+        <sys_id>377cae0b2f5a4f107e482a8a6fa4e3b0</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>2093686a-2696-4fd5-a7a8-d66f7e7feef7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1bbW+jOBD+KxXqxygHeWnSfNvbKNKeettTs9ovmwoZYxJvHeAMpO1W+e87NuBACDnC5a4ti1QlZYzHM888Mx6c5NuLRm1tovVsNNTxYDjqj0f9vq7bI308GhnjK8u5QqMronU0F60J3BkwZDrMezSp60dhAAMbxCIx8rLQNoQH1HMX2mShGV19oXUWGvbWPiNPt9Z3gsM5XpE1gnG4eQZapiSgS5fwyWyKbcvWbdyz8KgnTNDh2hrYfXgfjIdGMsmOOArTJeYhp+5SrpLKu5cOJcw2HYRJGMRz5lRY8CfyZ0IoZ74sFgstol+efXKDLMLE5US8JCoXQim8cIJs03PZs7rBQSwganxF3VANKWmsWMmDvE6bOChioSlxK05mOXuUv+nwGrk2Cj1eZpHHbcLVWC8z78lkxF2GKzXYl6Nb+OsITxkstCFmuqL56PGHwCxCXX5n08A/gkm9cAwqh4MGJic+olwi9rvnMYJcCb8a+bdof+ER+W2Ws/YsiFuJscchzyvO475zvh7Mw8owq8CGwoOSmiIHm8btvOf1cO5XxllsHvvwClnTUJV+1gPTqAamQPPEnbN7KWJcG+N451bWYU9SxkxdlfdU2L7T+YSRNXFDc418H3A2fe5taBYIaBi6SwairuwzbOloF2G5vQOgqLvz/yviFFnSE5/sysVZeODl/T6JB3tdUl1K6PoxUgz066ssLQICYDD6Q+b1zONrFEf2j/nt52IrVuin4OoSb9J/5MzvaIO6DLnLbiZvLzdyLFn0aN9QT2V276unYb+s19OSFK0ak7db6IttGvgMPX9t2+O2PW7b4yrhaNvjEsVte9y2x01AtW2P2/ZYcqhtj3/59hivKLM5cbXJt5f0cDk1DIZ9xEEWEg6KNVkFZS4Ck4Ugk4gwLV4FKqk6iy623yAJMKd++AGLeGgTyaxUCDphNtCecBexG+o+xFMyRt53YNVprFQsLs7C43U7msx4lremE5+sw3s6kPGu6G94QOXNvkbJf23S62jkKSSuTWzlh0odJRFZfgtJrgQirWOLIFsC+gPW6/fEfQ4BF3GCkro0EwRjsTOF0gKGRDiMOEnR8SgmQQxOfHHrS3/kcChKT3Knx6K1+zn2WgQnrhaZ4CSSaSFqUQCWEF94K8xPfHHmK+/xLjV1Rl0JTDLIPIyYukIhwGdFoTBURDl4Dj4yFAQ7a8Bl8+9ITIktSRYzY0e2B5mz7SjWlud4M3l81N8qmJzC9UHL9bfEdbX5nEjt3dPU/0/v5Ilrn98Zk4ocz/p5wPXwkOYDvioaD5tGYyfx7x1zOdcGNbNU77tY4vkpBbnfNCa/bxLLt0ZyN/Es7+cpTDVapr4+U+/3uJl77GuJ2hL1FYjaFOK1BwotAd8EAdv2sqVieyjVkvTVSNoeLzWMkO/geOm+U/m3E6p63Xy4EJ/OXnxKfzxR+quKhALxp6x7DLhNhWffM6+Guq6fjQBJ8D6esUqdN+xJFcnivKEBBXsgEKZjZ4iYrzcqAtmP+0E+m2JiGNgZjoaGQbBj6MZYH/WtoaWPeuOefd0TuHFvnYv2ofiXfQ8Abq7/DQDtrCdQkv3oOPuvdxwPUfBgCkc5wUBc7R/qdL7olp0hpElYwQxVmMGOC5GJd6kdpQYmSbhLh3we3mXk//mTVGpdST6mXr3XvHTmBHG8mol9Pk4IrTRZs/Golq/ZSB1Iv2Lk30v69a6P8n6wYzesj0EtWpJM5g31Yu5J2WnZV8GKNPv+yppxyLQk50QXtiR8L+M+KWm1ozNIgorpNvglt70dymtIoJQVeiF/dri/9cS4/wnnojAw0zoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=377cae0b2f5a4f107e482a8a6fa4e3b0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:11:40</sys_created_on>
+        <sys_id>48b1be472f9a4f107e482a8a6fa4e3da</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>b283c030-3acb-4731-8ce1-223a3a89f883</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X3W7bOBCFX0XQtWVIFGVJuSuaZlGg2xZ2tzdFIYzIYcyFLDkU5cYb5N1LSvK/48QLN8CiexNAIw55eGa+jPztwZXcvXKZD6GPHIUI/TAI/DiGNOLA4jTMRQDUHbglzNCsVMgqxc3zAorGBh4eSBCyIOeRR3LCPMqC1Et5ip6IUhqLKIAIxHDc5j0+mkwu63kBy6/9BibCprLgCkv36tv3gTsHZc7SqNyrh71XLxVbQI6FWTpeqd1Xr5dz+8wr1syw1JlcBT/0mdf9G+f9tXljkqwcMnDxXmPJ0egQUNQ4cGdQctCVWrpXWjUmoBD4p7JYrldMZantjlhLhdz5o5AcO2FOlf+NTDtCVTNHT9HBhT1SQ16ga7e+r+U/RmdI7LYCjQ+st2z9mPV2dmFxDRomRgjTjVq7W0mGdeegsQ2aQr/djnULPs21rMoupVPQZVdFMys/dv656w22qtfURgTOrS32op0LYjKtfoxXIm9k2RrYO1JUDIr1E2itZN5oK+fBbeSXY7XpwsergwW2C2cwn8vyNpuraiHb84z62fDWGj4URfXDyKzlbTkEZq86NHWD4Y2JX7fhr6CkvfefZhuTbM/8q5R3Db63XScCBlFAQo+EsenylCVeQtH8yXNKaJowwkbu48Ctl/XbAup645gpVXbX2At3/vVOZa3ZndM2jyk512+MsgX21jwOejwTdqrjU9w0eNtAWfuwQTQEgQSpICICKkw60oRAAiMBFMMkOWTyPiMBSWLiZxrZtKwy3wB8l4VZHDmfUTFb6HOxfcElVti+W3QHHLtUT+4Gh11ux1vxntrgEtROlrXGmfOuA3QK2qmnVVNwJ0dH2BWneDU90d1B4a2sddtcxwDudh+3ixS0OF4c6WNazma89+gMyMUEQbHpjcSC75f0iX8A2yXexX+7yK8CP6IfIo+FFwOlHqVR7hnsQ4/5UZqCT4gIyL+A/znueXJy0uUbRAx8s2AL+QuM2RccvuL182orJziU1ANrOtqUZ4/WySrYo0pPo9pHnmL1Tbl0WgM6QBXWVbHA2tGVA876/DWlie/7/6G5ej5zT3C1dmIXqnUtXoWoUeSnvk+Ex0cJejQQxIMgTTxCwjzgI0bJKP0FRLGTQwjiTfuuPsIWT45Ea4z9fMtkXTf4kiF6kHHmh+/z4ldEfunV712mZ7F93B6oH7bTnI/di57J8Ewmu3m6RdnvyNiOw7uc7Xj8KqylhFIxShIvJ8A9moyomV5+4sUB9YnpJxJG4a+YXvRku4rdUUEuPL2eP/xwepFDSedMr+j/6fWbTC9BRzRkcexR02Pmx2BiiIox8sKIi5jymI2S4IJEff8JwnHflqgRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=48b1be472f9a4f107e482a8a6fa4e3da"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:23:33</sys_created_on>
+        <sys_id>4e643acb2f9a4f107e482a8a6fa4e3d7</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>0e38a39a-f82b-4e50-9a6a-f6f36533a85c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX0XQtWWIFHXKXdE0iwLdtrC7vSkKYUQOYy5kyZEoN94g715Skk9x4sQLN8CiexNAIw7585/5MvK3O1cJ98LlPgQ+CpQy8ANC/DiGNBTA4zTIJQHmjtwS5mhW1sirWpjnJRStDdzdURJwkovQoznlHuMk9VKRoifDlMUyJBCCHE+6vPt7kylUsyhg9XXYwET4TBWixtK9+PZ95C6gNmdprN2LuwevXiq2gBwLs3SyVvtQvV4t7LOoeDvHUmdqHfwwZF4Ob5z3l+aNSbJy6MjFW42lQKNDQtHgyJ1DKUBX9cq90HVrAjWC+FQWq82KmSq13REbVaNw/iiUwF6YU+V/I9eOrKu5o2fo4NIeqSEv0LVb3zbqH6MzoHZbicYHPli2ecwGO/uwvAQNUyOE67beuFspjk3voLEN2kK/3Y31Cz4ttKrKPqVX0GdXRTsvP/b+uZsNdqrXNkYELqwt9qK9C3I6q35M1iKvVNkZODhSVByKzRNoXau81VbOnduqL4/Vpg8/Xh0ssFs4h8VCldfZoq6WqjvPqJ+Pr63hY1lUP4zMRl2XY+D2qmNTNxhfmfhlF/4KtbL3/tNsY5LtmX+V6qbF97brJOEQEhp4NIhNl6c88RKG5k+eM8rShFMeufcjt1k1bwtomq1jplTZTWsv3Ps3OJV1ZvdO2zxeq4V+Y5QtcbDmfjTgmfBjHZ/itsG7Bsq6hy2iMicSoiSgMgQmTTqyhEICkQSGQRweMnmbUUKTmPqZRj4rq8w3AN9kQUZ8P/uMNbeVPpXbF9xize27ZX/AY7ca0N3ysA/uZCc+YEvOge101WicO+96QmegnWZWtYVwcnSkXXEMWNMU/R1qvFaN7rrrMYL73Sfdoho6Hs/O9GNaToZ88OgEyuUUoeazK4WFeFjSJ/4D7JZ4n//dIr8K/Yh+gCKWXgyMeYyFuWe4Dzzuh2kKPqWS0H9B/3Pgi+ToqMu3iBj45mSH+TPM2Rccvub183orhxxKGoA1HW3K84DW6To4oMqOozpEnmL1TblyOgN6QGtsqmKJjaMrB5zN+RtKE9/3/0OD9XTmnuBq48Q+VJtavApRUeinvk+lJ6IEPUYk9YCkiUdpkBMRcUaj9BcQxY8OIYi37bv+Cls+OROtMfb7LVNN0+JLpuhBxolfvs+LXxP5ZVD/4DIDi93j7kD9sJvmfOxfDEwGJzLZz9Mdyn5HxvYc3udsz+NXYS2ljMkoSbycgvBYEjEzvfzEiwnzqeknGoTBr5he7Gi7yv1RQc88vZ4//HB60UNJp0yv8P/p9ZtML8kiFvA49pjpMfNrMDFExRh6QShkzETMo4SckajvPwHxiQHoqREAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=4e643acb2f9a4f107e482a8a6fa4e3d7"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:19:10</sys_created_on>
+        <sys_id>7963f64b2f9a4f107e482a8a6fa4e39a</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>213c1bd5-2b2c-4c19-9d9e-f5947f51a5af</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX32/iOBD+V6I8Uy4hQKBvq1ZIK/W20pbry97KcmKn+NbYWdtpS1H/9xsnDnCQAtnCqad7ijwee35934zzbekz4l/6AxKMs/F4MIqDIIqCYDiMUhwmSTRMkyBJQr/jCzynoKmlMsgscgqiR8yLlQzrFESE6Zzjxb3bwZ6R3gvI0xnjRFHhX3773vFzrOA2Q5V/udzaOtYdjhPKQfUObHvTyp8GF8vPJdiQLK3XN+7oVS2UilhXoo5Pnw0VhIIPGeaadvw5FgQbqRYriaKY3Aq+FsyYMHCbb5WfNXsBe1HP6mUUokpptbdaIpeiSpxdY4PvjCpSUyinWjmrIR/LVZirRDbk3LkfvHbW+i9WH2/rE7p5IHyFfBOa4YKbq1+zGba12bM2qwBvc8MkVN2PbF1wwuvwJS/m4ktVS3/l4X0D2Kqd6zcwV2hINs1tQW2FXLmyu5l8+lpXY8JE6Zfb5DLFfLXCxiiWFMbmZelnBGWMcoKY4ExYS1A2Cx/K6RwsoDnOcyYeUK7kIytvhVjm3QcOi27G5ZPNBXsQXZzayLsALNydgPy6FN9jxWwWfodr4HDHGpzBUWcP6VSx3KAnRh6oWVuvtYg0T5j/aNp3iEN1ocrw/NeOrxf6imOt18kGmKKfhc1BlXqXPVQWqjxSevEJInikLlEWAyVtw720xWSLolWhN/Cy2z9ad44jXKizcGsR6SWLt7xyraOqeanxz/YxsRvel2qjhvfJWsgoOE0LaaL4LgVbMXCXWhZq72DWGQnUxNj2wK9ycwj9471Da7zGGcvQHPLJck6RoilgRyOsKMpkIQiqgtughU12xpQ2TnmXJl8plF54EjDlmRn1Sm1vpd2SQofjqCn0OfPqQJw17UEgXhmItwqkXdhtRnb/ZHzrn4hv63E4wYyX1dCG5hvlpEpJ9cbYPlDIPYg4cqYf6VR4UqfeP/SbKNA4/A/4euInwXka1+kHc0px0u/hYRyFYRCEAYmDURyHo2GSDXHcz9YcRUiLFN4ScHMGUIHrUQ2Nus7Bbv+pHhRtG80RXtUQvJbizyIIerHxrFtQX69267DjrqEkUnKKxVZHmcJE+G3i/Hd4HXy4rvKvTPH3sqFg0+1MV6LGXJ9r6BfsD8F+FvSzhdiIBr1RSNKLURzGF/2MDC/GBA8u8DgZxBGhaT87x0OYDPa+QjeeAqkUhNm49AbDRDFPqLKAj8hyeXfzyZti/QOFXWM/mmPXBct1t9J+fd2l5S/f047HR0Rb8/hqM9ymFNTDf1t203RBPaxOSNfgv0TYD/nsPtPrmux9leL+Gk/VdWs2PaNe2BvFvQAZms6ERIGN9C+aGsS0Lv+Rt3hzxImWDDnsfM2QqfN+KxjHi3LZ9DNaHtv6GQ3+nz+jH/NRBw4xDghBVQm1LFSZykeU8kKXGwoL7f6CTjeSvv8NkNlXEOMVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=7963f64b2f9a4f107e482a8a6fa4e39a"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>06b14085-be76-4794-bee0-5eb781af3bea</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:50:19</sys_created_on>
+        <sys_id>9fcc2a4b2f5a4f107e482a8a6fa4e3ad</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>f43ddad8-61c4-4cc4-8c1b-e925247046b9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27iMBT9FeQ1oDgBWtiNiiqN1IdEq246VeTYN+DKeYztUBjEv8+N4wBiOohKXUylySr36XOu70meN0QKMiFBKAI6piMe0SgKgyC8HNBkFCU0FBEDANIlOcsAM5dMVWDQdi/oMLAELe36RxUEkbhlr4XGqJCmVGz9dDKJL6QSGnIyeX7pkpJpPMKCJpPNUehcjIoloDD1WoIS5h3Qdl3WtoUM0VmIGxKN/8YXP/pg58kHCy1qUDQIugRWFnIBiCdlykCXZCwXzBZ6TSZWV+jQwMR9rta7jIXMLbYlde7KyF8IgI4C99TZKSBNDk3Gzoz9ABt3OmWWPWB/bivtU/mikBxJuQEJSFml7NWhr0m4L60s8qbEskS11YWqsvyuGQ/ZNWjvCz2VQRBQ1mxr/A259GFRvM1akNcyd5PxRFXBmdpZzFotk8rWcDYEFGTYJ85YWcp8Hpe6WEpXjFCy/lyh0U9V8YZnGjnP+4zXuPs4W9a/Rv/UuZ+YljWJW2yDxdsuMWtzpZgxeyo4w/hnVSNpiHkKsZuCG0Hs1qIu5lqW9hsetQQPfNv1khjAyXWj++3SwHFFDiSx2YQ04jQRw16YhLw34HTcG4sx9NLheHCRDikbsrQ/c3Xb7Z9y+bA2zgDbamPWoj1G77UhCl65q5LiSBhTH+l8nx6q4rNEMfgvh39YDsnw1Ibx8X6hDnruJbGKQxpeXoRBbIEv8iIOas6vwHHPjHGf2SMNnFHxMY2cwaDVyKPbjPcZtb+QY9/NYW3nrgl4kQw/TSSXX0kknsaXV8nftPHyG0ysmws/CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9fcc2a4b2f5a4f107e482a8a6fa4e3ad"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:16:05</sys_created_on>
+        <sys_id>b0b27ec72f9a4f107e482a8a6fa4e3d0</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>54ba4e25-9340-4124-80a6-c62e5acb4c84</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Wf2ypOWqB926iQJjGQAPECKHLsG+LJ+ZjtAF3V/75rx2mrjqEi8TCk9an3s+fcnJPerYgUZE6iWER0Ro94QpMkjqL4ZEKzoySjsUgYAJAhqVgJ2PnEVAsGY/8FE6aotU0FGK5lY2Vd3bdRlIhrxQZfNTBegMBuIU2j2PL2XUO8kEpoqMj87mFIGqYRggVN5qu90qEcFMtAYeuZBCXMK6TssnGxhRLRWkg7kl3+PAzfhOLgNhRrLRwoGkVDAi8WKoHo5zlTBoakZJVgttZLMre6xQTSE5eVWm46CllZXEtc74uRvxAAPYr8x3XngDQ5dB2bMA0H7dL5gll2jfu5bXVo5UUtOZLyBxKQs1bZ091c13Dpz9+NWJapfrpWbVlddOchmwX988NMaxAENI6tw9+Ry6+L+vmqB3kmK3+ZQFTVnKlNxKzVMmutg7MioKDEPWnJmkZWj2mj6yfphxFKOX5UGIxzVT870cjHasy4wz3G27LxGeYXPn3LtHQkvuMaHF4PiVmaU8WM2VLBG6Y/W4ekIxYopP4K/gSpl4Ub9vL8gj/1BAH4ehgsM4E35Ua36tLAUSI7llmtYppwmonpKM5iPppwOhvNxAxG+XQ2Oc6nlE1ZPr7yc+v1n/Z5tzcOANt746pHu48+eEPUvPWPSoo9YyxCZfBtseuKjzLF5L8d/mE7ZNO3FMZnW0Ht7Nxa4iWNaXxyHEepBV5UdRo5zj+Ao86M8a/ZPQ8cMPE+jxzAoPfIjVfG64z6v5D93Pnu7OCiKwSTTD/MJCefySSBxqd3yd+88fAbujR5HF8JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0b27ec72f9a4f107e482a8a6fa4e3d0"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>17</order>
+        <parent_ui_id>e7f3a913-ba4c-4f28-9143-8a647c109e5a</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:35:00</sys_created_on>
+        <sys_id>b907f2432fda4f107e482a8a6fa4e359</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>5a58f7d0-4c5d-4556-9d4b-c0dfa59acf65</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX0XQtWWIFHXKXdE0iwLZdmF3e1MUxogcxlzIkiNRbrxB3n1JST7HTrxwAyy6NwE44pA//5kP43x7dJVwr1zuQ+CjQCkDPyDEj2NIQwE8ToNMEmDuwC1ghmZnhbyshFkvIG9s4PGRkoCTTIQezSj3GCepl4oUPRmmLJYhgRDkcNTmPT2ZTKHqeQ7Lr/0BJsKnKhcVFu7Vt+8Ddw6VuUtj5V497n16rdgcMszN1tFK7b56vZzbtSh5M8NCT9QqeNtnXvdfnI/X5otJsnLowMUHjYVAo0NCXuPAnUEhQJfV0r3SVWMCFYL4XOTL9Y6pKrQ9EWtVoXB+y5XATphTZn8h146sypmjp+jgwl6pIcvRtUc/1OpvozOg9liJxgfeW7ZeTno7u7C8Bg1jI4Trplq7WyqOdeegsQ2aXL/fjnUbPs+1KosupVPQZZd5Mys+df656wO2qtfURgTOrS32oZ0Lcjwtf4xWIm9U0RrYO5KXHPL1CrSuVNZoK+fRbdSX52rThZ+vDubYbpzBfK6Ku8m8Kheqvc+onw3vrOFDmZc/jMxa3RVD4PapQ1M3GN6Y+HUb/gqVsu/+3Rxjku2dfxbqvsGPtusk4RASGng0iE2XpzzxEobmT5YxytKEUx65TwO3Xtbvc6jrjWOmVJP7xj648693atKa3Tlt83il5vqdUbbA3pqnQY9nwk91fIqbBm8baNIuNoiSkMSSJhmVITBp0pElFBKIJDAMInLI5MOEEprE1J9o5NOinPgG4HsncG6h1mcD+wr5K2A/WP1HntMzuwFhl9jRVrznlVyC1/Gy1jhzPnRoTkE79bRscuFk6Ei74xSpphu6N1R4p2rdttVz6Hanj9pNFbQgXhzm57ScTXfv0Rl4yzFCxac3CnOxX9Ij6G+XeBf87SK/CfaIfoAill4MjHmMhZlngA887odpCj6lktB/gf1LxIvk5IzLNogY+GZkC/YLDNhXXL7i9Y/VUQ45lNQDazralGeP1vEq2KPKTqPaR46x+q5YOq0BHaAV1mW+wNrRpQPO+v41pYnv+/+hiXo+c0e4WjuxC9W6Fm9CVBT6qe9T6YkoQY8RST0gaeJRGmRERJzRKP0JRPGTQwjiTfuufn4tjg5Da4z94TZRdd3ga8bnQcaZP3lfFr8i8kuvfu8xPYvtcnug3m6nOZ+6Dz2TwZlMdvN0i7JfkbEdh3c52/H4TVhLKWMyShIvoyA8lkTMTC8/8WLCfGr6iQZh8DOmFzvZrnJ3VNALT6+XLz+cXvRQ0jnTK/x/ev0i00uyiAU8jj1mesz8G5gYomIMvSAUMmYi5lFCLkjU938AByE3qaIRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b907f2432fda4f107e482a8a6fa4e359"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="SLA Percentage Timer">a1a50c4573873300d70877186bf6a762</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a1a50c4573873300d70877186bf6a762</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>7➛8</order>
+        <parent_ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:03:15</sys_created_on>
+        <sys_id>bccf6e032f9a4f107e482a8a6fa4e3a8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>ee287c10-a275-463f-b376-2b776aca9857</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1bbW+jOBD+KxXqxygHeSlpvu1tFGlPve2pWe2XTYUcYxJvHeAMpO1W+e87NuBACDnC5a4ti1QlZYzHM888Mx6c5NuLRm1trPVsNNTxYGj2R2a/r+u2qY9M0xhdLZwrZF4RraO5aE3gzoAhy2Heo0VdPwoDGNggFomRl7m2ITygnjvXxnPN6OpzrTPXsLf2GXm6XXwnOJzhFVkjGIebp6BlQgK6dAkfTyfYXti6jXsLbPaECTpcLwZ2H94Ho6GRTLIjjsJ0iVnIqbuUq6Ty7qVDCbMtB2ESBvGcGRUW/In8qRDKmS/z+VyL6Jdnn9ygBWHicixeEpVzoRReOEG25bnsWd3gIBYQNb6ibqiGlDRWrORBXqdNHBSx0JK4FSeznD3K33R4jVwbhR4vs8jjNuFqrJeZ92Qx4i7DlRrsy9Et/HWEpwwW2hArXdF69PhDYBWhLr+zaeAfwaReOAaVw0EDixMfUS4R+93zGEGuhF+N/Fu0v/CI/DbNWXsWxBeJscchzyvO475zvh7Mw8owq8CGwoOSmiIHm8btvOf1cO5XxllsHvvwClnTUJV+1gPTqAamQPPEnbN7KWJcG+N451bWYU9SxkpdlfdU2L7T+YSRNXFDa418H3C2fO5taBYIaBi6SwairuwzbOloF2G5vQOgqLvz/yviFC2kJz7ZlYuz8MDL+30SD/a6pLqU0PVjpBjo11dZWgQEwGD0h8zrqcfXKI7sH7Pbz8VWrNBPwdUl3qT/yJnf0QZ1GXKX3UzeXm7kWLLo0b6hnsrs3ldPw35Zr6clKVo1Jm+30BfbNPAZev7atsdte9y2x1XC0bbHJYrb9rhtj5uAatset+2x5FDbHv/y7TFeUWZz4mrjby/p4XJqGAz7iIMsJBwUa7IKylwEJgtBJhFhWrwKVFJ1Fl1sv0ESYE798AMW8dDGklmpEHTCbKA94S5iN9R9iKdkjLzvwKqTWKlYXJyFx+t2NJnxLG9NJz5Zh/d0IONd0d/wgMqbfY2S/9q419HIU0hcm9jKD5U6SiKy/BaSXAlEWscWQbYE9Aes1++J+xwCLuIEJXVpJQjGYmcCpQUMiXAYcZKi41FMghic+OLWl/7I4VCUnuROj0Vr93PstQhOXC0ywUkkk0LUogAsIb7wVpif+OLMVt7jXWrqlLoSmGSQeRgxdYVCgG8RhcJQEeXgOfjIUBDsrAGXrb8jMSW2JFnMih3ZHmTOtqNYW57jzeTxUX+rYHIK1wct198S19XmcyK1d09T/z+9kyeufX5nTCpyPOvnAdfDQ5oP+KpoPGwajZ3Ev3fM5Vwb1MxSve9iieenFOR+05j8vkks3xrJ3cSzvJ+nMNVomfr6TL3f42busa8lakvUVyBqU4jXHii0BHwTBGzby5aK7aFUS9JXI2l7vNQwQr6D46X7TuXfTqjqdfPhQnw6e/Ep/fFE6a8qEgrEn7LuMeA2FZ59z7wa6rp+NgIkwft4xip13rAnVSSL84YGFOyBQFiOnSFivt6oCGQ/7gf5dIKJYWBnaA4Ng2DH0I2RbvYXw4Vu9kY9+7oncOPeOhftQ/Ev+x4A3Fz/GwDaWU+gJPvRcfZf7zgeouDBEo5ygoG42j/U6XzRLTtDSJOwghmqMIMdFyIT71I7Sg1MknCXDvk8vMvI//MnqdS6knxMvXqveenMCOJ4NRX7fJwQWmmyZuNRLV+zkTqQfsXIv5f0610f5f1gx25YH4NatCSZzDOHxdyTstOyr4IVafb9lTXjkGlJzokubEn4XsZ9UtJqR2eQBBXTbfBLbns7lNeQQCkr9EL+7HB/64lx/xNbMdbL0zoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=bccf6e032f9a4f107e482a8a6fa4e3a8"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:07:35</sys_created_on>
+        <sys_id>d0c032072f9a4f107e482a8a6fa4e389</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:57:28</sys_updated_on>
+        <ui_id>90db27e5-dbab-4d28-ba16-af2072980c70</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U0W7aMBT9lcrPgOIEaOFtKkKa1LVSW/WlqyLHvimeHCezHVqG+PddJw4w1lZU6sMqjSd87z32OYd7uF8TKciUDEFEdELHPKFJEkdRfDak2TjJaCwSBkBJj2hWAE4a4KUReF4yVfvCeh3ThNNMjPpxFvP+kNNJfyIm0M9Hk+FpPqJsxPLBdYPbbBAppK0UW92FC7DCF1IJA5pM7x96pGIG33JgyHR90DqWrGIZKBy97tgesneryp9FyesCtEtlV7wIyFnonHydYQdBng6NegSeHWgBSCRnykKPFEwL5kqzIlNnaiwYYOJKq9V2YiG1a4UW7NnKX/jyMPJzOaAyHkzYHtNgUFvOZ8yxG7yZu9ps/SolB9t6IiBntXLn+7V24KpystQtxLFMdehS1YW+bB0h2wv2fo/aIgmovE7PvJWV3yzKp+uO5FzqxpIgUZWcqe2JOWdkVjtPZ01AQeNxwapK6se0MuVSNmCkUgweFR4GuSqf8E0rH/WAcc97gK6ywRzrs6Z8x4z0Ir7hNQje9Ihd2XPFrN1JQQ/Tn7Vn0goLEtLGhcaCtNkED+ZGVu4LPrWEQHzTC3GI4jc3DHYL1aTA7sXBwhKMdKvvdRQl4hy/Su/MX1v/6tz7snAE0y4LcwlK2Beohyw4KJCgg7SV8mccbkPz5C40t4n4sEjQcdR8/gfj3w1GNnpr3fhkt117d+7C8ZzGND47jaPUAV/oMo285h/A8Q/Y2mavDmJyBOJ9gTlCQReY22YzXlbUZeawdrGPPblsGyErow+LytlnCkmQ8elT8lo2Hn4DJPfkhEUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d0c032072f9a4f107e482a8a6fa4e389"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=b61bee072f5a4f107e482a8a6fa4e3ea^sys_idNOT IN3ad63e032fda4f107e482a8a6fa4e327,9c7c2e0b2f5a4f107e482a8a6fa4e343,c08cae0b2f5a4f107e482a8a6fa4e3b1,dad136872f9a4f107e482a8a6fa4e3db,fccf6e032f9a4f107e482a8a6fa4e3a9"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b2d63e032fda4f107e482a8a6fa4e327</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:34:15</sys_created_on>
+        <sys_id>3ad63e032fda4f107e482a8a6fa4e327</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:15</sys_updated_on>
+        <ui_id>e7f3a913-ba4c-4f28-9143-8a647c109e5a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51STW/bMAz9Lzonhr/gxbkVGAr0sBboil6GwpAlKhEmS5o+knqG//uo2EmLHney+Ug+vidyIiYGG4N/MXfey4Mm+19vGyJ1wvB/IpoOQPZEBhg82ZATVTHF01SLuu15s9vu8vLbtm76erurinbbNlBwUYIAUWbPwIzjfp6xlUtvFR1f/5+BHaXiDlaRljrUFsCR/fQlFUYLnaI9KBy0MmC/5BgWLRdtkbesKpuqzPNyVxd9U/VFySsKvMG6a+fDavrLGyR2DN2NFz9JRZlvCLwH0BxwkKDKw4YMVHMajBvJPriIgAPKn7QabxVHqQPSkVT77uVf5C7yPBUKQEcMluQt7NaHXGB2NJLBkw3S6AUJtFdrDzMqDvpxkZ9WAIJGFa4rQCR65AObNCcVqyTx82jOz9eB91Jf/K1JZRhVt4iG4GQfA/i0BlAwIFE3UGulPnTWmZO8NKOWITsoDDKhzBmHpnPLKEvCM3wimt0j/v0Cv1Ink4sfSIPN88V99yemuYuPVXG3mMYCz5y04Q7pTrCKm9/SvS5MfjkMDkx6HPiSsIfrlafEiEuW7DN0Nu53kvqBzf8AsMqjIy8DAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">187c2e0b2f5a4f107e482a8a6fa4e343</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following in Parallel">5d31e5dedfe50300b61ecae83df26326</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:48:45</sys_created_on>
+        <sys_id>9c7c2e0b2f5a4f107e482a8a6fa4e343</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:14</sys_updated_on>
+        <ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4c8cae0b2f5a4f107e482a8a6fa4e3b0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:49:00</sys_created_on>
+        <sys_id>c08cae0b2f5a4f107e482a8a6fa4e3b1</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:14</sys_updated_on>
+        <ui_id>06b14085-be76-4794-bee0-5eb781af3bea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">56d136872f9a4f107e482a8a6fa4e3db</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:12:21</sys_created_on>
+        <sys_id>dad136872f9a4f107e482a8a6fa4e3db</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:15</sys_updated_on>
+        <ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f4cf6e032f9a4f107e482a8a6fa4e3a9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 06:03:15</sys_created_on>
+        <sys_id>fccf6e032f9a4f107e482a8a6fa4e3a9</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:15</sys_updated_on>
+        <ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sla_flow_inputs</element>
+        <help/>
+        <hint/>
+        <label>sla_flow_inputs</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b61bee072f5a4f107e482a8a6fa4e3ea</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:43:05</sys_created_on>
+        <sys_id>192be2872f5a4f107e482a8a6fa4e3b3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:43:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>task_sla_record</element>
+        <help/>
+        <hint/>
+        <label>task_sla_record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_b61bee072f5a4f107e482a8a6fa4e3ea</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-30 05:43:05</sys_created_on>
+        <sys_id>552be2872f5a4f107e482a8a6fa4e38f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-30 05:43:05</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_b61bee072f5a4f107e482a8a6fa4e3ea"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=diagramming</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>The system shall continuously monitor Service Level Agreement (SLA)
+consumption for Project Issue records and automatically trigger event-
+based notifications when predefined SLA percentage thresholds are
+reached.</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>eventdriven_sla_percentage_monitoring_and_escalation_for_project_issues</internal_name>
+        <label_cache>[{"name":"SLA Task_1.task_sla_record.task.number","label":"Trigger - SLA Task➛Task SLA Record➛Task➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"task","column_name":"number","choices":[{"order":0.0}],"usedInstances":{}},{"name":"90db27e5-dbab-4d28-ba16-af2072980c70.record","label":"9 - Update Record➛x_2128720_techno_0_project_issue Record","reference":"x_2128720_techno_0_project_issue","reference_display":"Task","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"213c1bd5-2b2c-4c19-9d9e-f5947f51a5af.Record.project","label":"1 - Look Up Record➛x_2128720_techno_0_project_issue Record➛project","reference":"x_2128720_techno_0_technova_project_management","reference_display":"TechNova Project Management","type":"reference","base_type":"reference","parent_table_name":"x_2128720_techno_0_project_issue","column_name":"project","choices":[{"order":0.0}],"usedInstances":{"4f49bd68-8027-46b4-8319-96e1df2efef2":[null]}},{"name":"4f49bd68-8027-46b4-8319-96e1df2efef2.Records","label":"15 - Look Up Records➛Resource Allocation Records","reference":"x_2128720_techno_0_resource_allocation","reference_display":"Resource Allocation","type":"records","base_type":"records","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"SLA Task_1.task_sla_record","label":"Trigger - SLA Task➛Task SLA Record","reference":"task_sla","reference_display":"Task SLA","type":"reference","base_type":"reference","choices":[{"order":0.0}],"usedInstances":{"5fbe3623-5106-4fbb-b4d9-148dc30303c1":["record","event_name"]},"attributes":{"":""}},{"name":"f43ddad8-61c4-4cc4-8c1b-e925247046b9.record","label":"5 - Update Record➛x_2128720_techno_0_project_issue Record","reference":"x_2128720_techno_0_project_issue","reference_display":"Task","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"213c1bd5-2b2c-4c19-9d9e-f5947f51a5af.Record","label":"1 - Look Up Record➛x_2128720_techno_0_project_issue Record","reference":"x_2128720_techno_0_project_issue","reference_display":"Task","type":"reference","base_type":"reference","usedInstances":{},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}}]</label_cache>
+        <master>true</master>
+        <name>Event-Driven SLA Percentage Monitoring and Escalation for Project Issues</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">b61bee072f5a4f107e482a8a6fa4e3ea</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5f5083172f1ecf107e482a8a6fa4e3e5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:16</sys_updated_on>
+        <type>flow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_variable_value action="delete_multiple" query="document_key=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=5f5083172f1ecf107e482a8a6fa4e3e5^sys_idNOT IN1f5083172f1ecf107e482a8a6fa4e3e6"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>5f5083172f1ecf107e482a8a6fa4e3e5</id>
+        <name>Event-Driven SLA Percentage Monitoring and Escalation for Project Issues</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:16</sys_created_on>
+        <sys_id>1f5083172f1ecf107e482a8a6fa4e3e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:16</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=1f5083172f1ecf107e482a8a6fa4e3e6"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=5f5083172f1ecf107e482a8a6fa4e3e5^sys_idNOT IN2350c3172f1ecf107e482a8a6fa4e333,975083172f1ecf107e482a8a6fa4e3e9"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_sla_record</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>task_sla_record</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</model>
+        <model_id>5f5083172f1ecf107e482a8a6fa4e3e5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_5f5083172f1ecf107e482a8a6fa4e3e5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="task_sla">task_sla</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2350c3172f1ecf107e482a8a6fa4e333</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=2350c3172f1ecf107e482a8a6fa4e333"/>
+    <sys_complex_object action="INSERT_OR_UPDATE">
+        <label/>
+        <name>FDd3508317321ecf10e544e178ce47cae8</name>
+        <namespace>FlowDesigner</namespace>
+        <scope_name>234cf0fb2ff1c3107e482a8a6fa4e36c</scope_name>
+        <serialized_content>{"FlowDesigner:FDd3508317321ecf10e544e178ce47cae8":{"duration":"String","duration.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"duration\",\"mandatory\":\"false\",\"order\":\"2\",\"max_length\":\"32\"}"},"relative_duration_works_on":"String","relative_duration_works_on.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"relative_duration_works_on\",\"mandatory\":\"false\",\"order\":\"4\",\"max_length\":\"32\"}"},"is_repair":"Boolean","is_repair.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"True/False\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"boolean\",\"choiceOption\":\"\",\"default_value\":\"false\",\"label\":\"is_repair\",\"mandatory\":\"false\",\"order\":\"5\",\"max_length\":\"32\"}"},"duration_type":"String","duration_type.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"duration_type\",\"mandatory\":\"false\",\"order\":\"3\",\"max_length\":\"32\"}"},"name":"String","name.$field_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"String\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"string\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"name\",\"mandatory\":\"false\",\"order\":\"1\",\"max_length\":\"32\"}"}},"FlowDesigner:FDd3508317321ecf10e544e178ce47cae8.$type_facets":{"SimpleMapFacet":"{\"uiTypeLabel\":\"Object\",\"co_type_name\":\"FDd3508317321ecf10e544e178ce47cae8\",\"element_mapping_provider\":\"com.glide.flow_design.action.data.FlowDesignVariableMapper\",\"read_only\":\"false\",\"hint\":\"\",\"uiType\":\"object\",\"choiceOption\":\"\",\"default_value\":\"\",\"label\":\"sla_flow_inputs\",\"mandatory\":\"false\",\"order\":\"100\",\"max_length\":\"4096\"}"}}</serialized_content>
+        <sys_class_name>sys_complex_object</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d75083172f1ecf107e482a8a6fa4e3e8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:16</sys_updated_on>
+        <type>complex_object_schema</type>
+    </sys_complex_object>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>co_type_name=FDd3508317321ecf10e544e178ce47cae8,element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=object,uiTypeLabel=Object</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>sla_flow_inputs</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>sla_flow_inputs</label>
+        <mandatory>false</mandatory>
+        <max_length>4096</max_length>
+        <model display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</model>
+        <model_id>5f5083172f1ecf107e482a8a6fa4e3e5</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_5f5083172f1ecf107e482a8a6fa4e3e5</name>
+        <next_element/>
+        <order>100</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:16</sys_created_on>
+        <sys_id>975083172f1ecf107e482a8a6fa4e3e9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=975083172f1ecf107e482a8a6fa4e3e9"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=5f5083172f1ecf107e482a8a6fa4e3e5^sys_idNOT IN2b50c3172f1ecf107e482a8a6fa4e372"/>
+    <sys_hub_trigger_instance_v2 action="INSERT_OR_UPDATE">
+        <comment/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <name>SLA Task</name>
+        <published_version/>
+        <remote_sys_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2b50c3172f1ecf107e482a8a6fa4e372</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <trigger_definition display_value="SLA Task">f5ce00a873723300d70877186bf6a759</trigger_definition>
+        <trigger_inputs>H4sIAAAAAAAA/4uOBQApu0wNAgAAAA==</trigger_inputs>
+        <trigger_outputs/>
+        <trigger_type>sla_task</trigger_type>
+        <updation_source/>
+    </sys_hub_trigger_instance_v2>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=5f5083172f1ecf107e482a8a6fa4e3e5^sys_idNOT IN2350c3172f1ecf107e482a8a6fa4e35b,2750c3172f1ecf107e482a8a6fa4e35f,2750c3172f1ecf107e482a8a6fa4e361,2b50c3172f1ecf107e482a8a6fa4e360,2b50c3172f1ecf107e482a8a6fa4e362,6750c3172f1ecf107e482a8a6fa4e35c,a350c3172f1ecf107e482a8a6fa4e371,af50c3172f1ecf107e482a8a6fa4e35f,af50c3172f1ecf107e482a8a6fa4e361,af50c3172f1ecf107e482a8a6fa4e371,eb50c3172f1ecf107e482a8a6fa4e35d,eb50c3172f1ecf107e482a8a6fa4e36f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2350c3172f1ecf107e482a8a6fa4e35b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>213c1bd5-2b2c-4c19-9d9e-f5947f51a5af</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VX32/iOBD+V6I8Uy4hQKBvq1ZIK/W20pbry97KcmKn+NbYWdtpS1H/9xsnDnCQAtnCqad7ijwee35934zzbekz4l/6AxKMs/F4MIqDIIqCYDiMUhwmSTRMkyBJQr/jCzynoKmlMsgscgqiR8yLlQzrFESE6Zzjxb3bwZ6R3gvI0xnjRFHhX3773vFzrOA2Q5V/udzaOtYdjhPKQfUObHvTyp8GF8vPJdiQLK3XN+7oVS2UilhXoo5Pnw0VhIIPGeaadvw5FgQbqRYriaKY3Aq+FsyYMHCbb5WfNXsBe1HP6mUUokpptbdaIpeiSpxdY4PvjCpSUyinWjmrIR/LVZirRDbk3LkfvHbW+i9WH2/rE7p5IHyFfBOa4YKbq1+zGba12bM2qwBvc8MkVN2PbF1wwuvwJS/m4ktVS3/l4X0D2Kqd6zcwV2hINs1tQW2FXLmyu5l8+lpXY8JE6Zfb5DLFfLXCxiiWFMbmZelnBGWMcoKY4ExYS1A2Cx/K6RwsoDnOcyYeUK7kIytvhVjm3QcOi27G5ZPNBXsQXZzayLsALNydgPy6FN9jxWwWfodr4HDHGpzBUWcP6VSx3KAnRh6oWVuvtYg0T5j/aNp3iEN1ocrw/NeOrxf6imOt18kGmKKfhc1BlXqXPVQWqjxSevEJInikLlEWAyVtw720xWSLolWhN/Cy2z9ad44jXKizcGsR6SWLt7xyraOqeanxz/YxsRvel2qjhvfJWsgoOE0LaaL4LgVbMXCXWhZq72DWGQnUxNj2wK9ycwj9471Da7zGGcvQHPLJck6RoilgRyOsKMpkIQiqgtughU12xpQ2TnmXJl8plF54EjDlmRn1Sm1vpd2SQofjqCn0OfPqQJw17UEgXhmItwqkXdhtRnb/ZHzrn4hv63E4wYyX1dCG5hvlpEpJ9cbYPlDIPYg4cqYf6VR4UqfeP/SbKNA4/A/4euInwXka1+kHc0px0u/hYRyFYRCEAYmDURyHo2GSDXHcz9YcRUiLFN4ScHMGUIHrUQ2Nus7Bbv+pHhRtG80RXtUQvJbizyIIerHxrFtQX69267DjrqEkUnKKxVZHmcJE+G3i/Hd4HXy4rvKvTPH3sqFg0+1MV6LGXJ9r6BfsD8F+FvSzhdiIBr1RSNKLURzGF/2MDC/GBA8u8DgZxBGhaT87x0OYDPa+QjeeAqkUhNm49AbDRDFPqLKAj8hyeXfzyZti/QOFXWM/mmPXBct1t9J+fd2l5S/f047HR0Rb8/hqM9ymFNTDf1t203RBPaxOSNfgv0TYD/nsPtPrmux9leL+Gk/VdWs2PaNe2BvFvQAZms6ERIGN9C+aGsS0Lv+Rt3hzxImWDDnsfM2QqfN+KxjHi3LZ9DNaHtv6GQ3+nz+jH/NRBw4xDghBVQm1LFSZykeU8kKXGwoL7f6CTjeSvv8NkNlXEOMVAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2350c3172f1ecf107e482a8a6fa4e35b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>6</order>
+        <parent_ui_id>06b14085-be76-4794-bee0-5eb781af3bea</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2750c3172f1ecf107e482a8a6fa4e35f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>5fbe3623-5106-4fbb-b4d9-148dc30303c1</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX0XQtWVIFHXKXdEkiwI9rd32piiEETmMuZAlV6LceI28e0lJPjtOXLgBFt2bABpxyJ//zJeRvy5tye0rm7ngu8hRCN/1Pc+NIkgCDixK/Ex4QO2BXcAU9coKWVlx/TyHvDGB5ZJ4PvMyHjgkI8yhzEuchCfoiCChkQg8CEAMR23ew4PO5LKe5bD40m+gI2wic15hYV99/TawZ1DpsxRW9tVy79VzxeaQYa6XjlZq99Wrxcw885I1UyxUKlfBt33mdf/GenOt3+gkI4cMbLxXWHDUOgTkNQ7sKRQcVFkt7CtVNTpQIfAPRb5Yr5jIQpkdsZYVcuuvXHLshFll9g8yZYmqnFpqghbOzZEKshxts/V9Lf/VOn1ithWofWC9ZevHtLezC4trUDDWQphqqrW7pWRYdw5q26DJ1evtWLfgw0zJsuhSOgVddpk30+J955+93mCrek2tReDM2GIu2rkgxpPyx2gl8lYWrYG9I3nJIF8/gVKVzBpl5CztRn46VpsufLw6mGO7cAqzmSzu0llVzmV7nlY/Hd4Zw4ciL39ombW8K4bAzFWHum4wvNXx6zb8BSpp7v1Ob6OTzZmfC/m9wTem64THIPCI7xA/0l2esNiJKeo/WUYJTWJGWGg/DOx6Ub/Ooa43julSpd8bc+HOv96ptDW7c9rksUrO1CutbI69NQ+DHs+Yner4BDcN3jZQ2j5sEKWJi4gsIyIAKnQ60phADKEAij7SQybvU+KROCJuqpBNijJ1h6Obv1M/DVxLe8NMoc/F9hmXWGF7M+8OOHapntwNDrvcjrbiPbXeJagdL2qFU+umA3QCyqonZZNzK0NLmBWneNU90d2hwjtZq7a5jgHc7T5qF1XQ4nhxpI9pOZvx3qMzIBdjhIpNbiXmfL+kj/wD2C7xLv7bRX4R+BFdH3kknAgodSgNMkdj7zvMDZIEXEKER34B/qe45/HJSZdtENHwTb0t5C8wZp9x+IrXj6utLO9QUg+s7mhdnj1ax6tgjyo9jWofeYzVV8XCag3oAK2wLvM51pYqLbDW568pjV3X/Q/N1fOZe4SrtRO7UK1r8SJEhYGbuC4RDg9jdKgniANeEjuE+JnHQ0ZJmPwGotjJIQTRpn1XH2HzR0eiMcZ8vqWyrht8zhA9yDjzw/dp8SsiP/Xq9y7Ts9g+bg/Ut9tp1vvuRc+kfyaT3TzdouxPZGzH4V3Odjx+EdYSQqkI49jJCHCHxiHV08uNncijLtH9RPzA/x3Ti55sV7E7KsiFp9fThx9OL3Io6ZzpFfw/vf6Q6SVoSH0WRQ7VPaZ/DMaaqAgDxw+4iCiPWBh7FyTq20+9HoaoqBEAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2750c3172f1ecf107e482a8a6fa4e35f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>10</order>
+        <parent_ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2750c3172f1ecf107e482a8a6fa4e361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>b283c030-3acb-4731-8ce1-223a3a89f883</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X3W7bOBCFX0XQtWVIFGVJuSuaZlGg2xZ2tzdFIYzIYcyFLDkU5cYb5N1LSvK/48QLN8CiexNAIw55eGa+jPztwZXcvXKZD6GPHIUI/TAI/DiGNOLA4jTMRQDUHbglzNCsVMgqxc3zAorGBh4eSBCyIOeRR3LCPMqC1Et5ip6IUhqLKIAIxHDc5j0+mkwu63kBy6/9BibCprLgCkv36tv3gTsHZc7SqNyrh71XLxVbQI6FWTpeqd1Xr5dz+8wr1syw1JlcBT/0mdf9G+f9tXljkqwcMnDxXmPJ0egQUNQ4cGdQctCVWrpXWjUmoBD4p7JYrldMZantjlhLhdz5o5AcO2FOlf+NTDtCVTNHT9HBhT1SQ16ga7e+r+U/RmdI7LYCjQ+st2z9mPV2dmFxDRomRgjTjVq7W0mGdeegsQ2aQr/djnULPs21rMoupVPQZVdFMys/dv656w22qtfURgTOrS32op0LYjKtfoxXIm9k2RrYO1JUDIr1E2itZN5oK+fBbeSXY7XpwsergwW2C2cwn8vyNpuraiHb84z62fDWGj4URfXDyKzlbTkEZq86NHWD4Y2JX7fhr6CkvfefZhuTbM/8q5R3Db63XScCBlFAQo+EsenylCVeQtH8yXNKaJowwkbu48Ctl/XbAup645gpVXbX2At3/vVOZa3ZndM2jyk512+MsgX21jwOejwTdqrjU9w0eNtAWfuwQTQEgQSpICICKkw60oRAAiMBFMMkOWTyPiMBSWLiZxrZtKwy3wB8l4VZHDmfUTFb6HOxfcElVti+W3QHHLtUT+4Gh11ux1vxntrgEtROlrXGmfOuA3QK2qmnVVNwJ0dH2BWneDU90d1B4a2sddtcxwDudh+3ixS0OF4c6WNazma89+gMyMUEQbHpjcSC75f0iX8A2yXexX+7yK8CP6IfIo+FFwOlHqVR7hnsQ4/5UZqCT4gIyL+A/znueXJy0uUbRAx8s2AL+QuM2RccvuL182orJziU1ANrOtqUZ4/WySrYo0pPo9pHnmL1Tbl0WgM6QBXWVbHA2tGVA876/DWlie/7/6G5ej5zT3C1dmIXqnUtXoWoUeSnvk+Ex0cJejQQxIMgTTxCwjzgI0bJKP0FRLGTQwjiTfuuPsIWT45Ea4z9fMtkXTf4kiF6kHHmh+/z4ldEfunV712mZ7F93B6oH7bTnI/di57J8Ewmu3m6RdnvyNiOw7uc7Xj8KqylhFIxShIvJ8A9moyomV5+4sUB9YnpJxJG4a+YXvRku4rdUUEuPL2eP/xwepFDSedMr+j/6fWbTC9BRzRkcexR02Pmx2BiiIox8sKIi5jymI2S4IJEff8JwnHflqgRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2750c3172f1ecf107e482a8a6fa4e361"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>9</order>
+        <parent_ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2b50c3172f1ecf107e482a8a6fa4e360</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>90db27e5-dbab-4d28-ba16-af2072980c70</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1U0W7aMBT9lcrPgOIEaOFtKkKa1LVSW/WlqyLHvimeHCezHVqG+PddJw4w1lZU6sMqjSd87z32OYd7uF8TKciUDEFEdELHPKFJEkdRfDak2TjJaCwSBkBJj2hWAE4a4KUReF4yVfvCeh3ThNNMjPpxFvP+kNNJfyIm0M9Hk+FpPqJsxPLBdYPbbBAppK0UW92FC7DCF1IJA5pM7x96pGIG33JgyHR90DqWrGIZKBy97tgesneryp9FyesCtEtlV7wIyFnonHydYQdBng6NegSeHWgBSCRnykKPFEwL5kqzIlNnaiwYYOJKq9V2YiG1a4UW7NnKX/jyMPJzOaAyHkzYHtNgUFvOZ8yxG7yZu9ps/SolB9t6IiBntXLn+7V24KpystQtxLFMdehS1YW+bB0h2wv2fo/aIgmovE7PvJWV3yzKp+uO5FzqxpIgUZWcqe2JOWdkVjtPZ01AQeNxwapK6se0MuVSNmCkUgweFR4GuSqf8E0rH/WAcc97gK6ywRzrs6Z8x4z0Ir7hNQje9Ihd2XPFrN1JQQ/Tn7Vn0goLEtLGhcaCtNkED+ZGVu4LPrWEQHzTC3GI4jc3DHYL1aTA7sXBwhKMdKvvdRQl4hy/Su/MX1v/6tz7snAE0y4LcwlK2Beohyw4KJCgg7SV8mccbkPz5C40t4n4sEjQcdR8/gfj3w1GNnpr3fhkt117d+7C8ZzGND47jaPUAV/oMo285h/A8Q/Y2mavDmJyBOJ9gTlCQReY22YzXlbUZeawdrGPPblsGyErow+LytlnCkmQ8elT8lo2Hn4DJPfkhEUJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2b50c3172f1ecf107e482a8a6fa4e360"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>13</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2b50c3172f1ecf107e482a8a6fa4e362</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>54ba4e25-9340-4124-80a6-c62e5acb4c84</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VXU/bMBT9K5Wf2ypOWqB926iQJjGQAPECKHLsG+LJ+ZjtAF3V/75rx2mrjqEi8TCk9an3s+fcnJPerYgUZE6iWER0Ro94QpMkjqL4ZEKzoySjsUgYAJAhqVgJ2PnEVAsGY/8FE6aotU0FGK5lY2Vd3bdRlIhrxQZfNTBegMBuIU2j2PL2XUO8kEpoqMj87mFIGqYRggVN5qu90qEcFMtAYeuZBCXMK6TssnGxhRLRWkg7kl3+PAzfhOLgNhRrLRwoGkVDAi8WKoHo5zlTBoakZJVgttZLMre6xQTSE5eVWm46CllZXEtc74uRvxAAPYr8x3XngDQ5dB2bMA0H7dL5gll2jfu5bXVo5UUtOZLyBxKQs1bZ091c13Dpz9+NWJapfrpWbVlddOchmwX988NMaxAENI6tw9+Ry6+L+vmqB3kmK3+ZQFTVnKlNxKzVMmutg7MioKDEPWnJmkZWj2mj6yfphxFKOX5UGIxzVT870cjHasy4wz3G27LxGeYXPn3LtHQkvuMaHF4PiVmaU8WM2VLBG6Y/W4ekIxYopP4K/gSpl4Ub9vL8gj/1BAH4ehgsM4E35Ua36tLAUSI7llmtYppwmonpKM5iPppwOhvNxAxG+XQ2Oc6nlE1ZPr7yc+v1n/Z5tzcOANt746pHu48+eEPUvPWPSoo9YyxCZfBtseuKjzLF5L8d/mE7ZNO3FMZnW0Ht7Nxa4iWNaXxyHEepBV5UdRo5zj+Ao86M8a/ZPQ8cMPE+jxzAoPfIjVfG64z6v5D93Pnu7OCiKwSTTD/MJCefySSBxqd3yd+88fAbujR5HF8JAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=2b50c3172f1ecf107e482a8a6fa4e362"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="SLA Percentage Timer">a1a50c4573873300d70877186bf6a762</action_type>
+        <action_type_parent display_value="SLA Percentage Timer">6f0ebf3c73833300d70877186bf6a729</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a1a50c4573873300d70877186bf6a762</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>3➛4</order>
+        <parent_ui_id>06b14085-be76-4794-bee0-5eb781af3bea</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>6750c3172f1ecf107e482a8a6fa4e35c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>2093686a-2696-4fd5-a7a8-d66f7e7feef7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1bbW/iOBD+K1XUj4hLeSkt3/a2QtpTb3sqq/2yVJFxHPDWJDnHoe1W/e83dmKTEMKGHHdts5EqaMbxeOaZZ8YTA9+eLepaY6vnoqGNB8NR/2LU79u2O7IvRqOzi/O5d45G58TqWD5aEbgzYsjxWPDgUD+MRQQDa8RiOfI8s9aERzTwZ9Z4Zp117ZnVmVk4WIWMPN7MvxMspnhJVgjG4eYJaLkiEV34hI8nV9idu7aLe3M86kkTbLieD9w+vA8uhmfpJDfmSOglpoJTf6FW0fLuqUcJcx0PYSKiZM6USgv+ROFECtXM59lsZsX0y1NIrtGcMHk5li+pyplUCi+cINcJfPZkbvAQi4gZX1JfmCEjTRQbeZTX6RIPxUw4CrfiZJazx/irh1fId5EIeJlFAXcJN2O9zLxHhxF/IZZmsK9GX+CvIz1lsNCaOHpF5yHg95FThLr8zqaBvweTeuEYVA4HjRxOQkS5Quz3IGAE+Qp+M/Jv0f7CY/LbJGftURCfp8buhzyvOI/7xvl6MA8rw2wCK6QHJTVFDTaN23nP6+Hcr4yz3Dy24ZWypqGq/KwH5lk1MCWaB+6c3VMZ49oYJzu3sQ4HijKOdlXdU2H71vMJIyviC2eFwhBwdkIerGkWCGgYugsGoq7qM1zlaBdhtb0DoKi78f8r4hTNlSch2ZSLo/AgyPt9EA+2uqS6lLDtfaQY2JfnWVpEBMBg9IfK60nAVyiJ7B/Tm8/FVqzQT8HVKV7rf9TM72iNugz5i24mb0/XaixddG/fUE9ldu+rp2G7rNfTkhatGpNfXqAvdmkUMvT0tW2P2/a4bY+rhKNtj0sUt+1x2x43AdW2PW7bY8Whtj3+5dtjvKTM5cS3xt+e9eGyNgyGQ8RBJggHxZaqgioXgclSkElEmJasApXUnEUX22+QRJjTUHzAMh7WWDFLC0EnzAbaE+4jdk39+2RKxsi7Dqx6lSiVi8uz8GTdjqUynuWt6SQn6/CuBzLeFf0VO1Reb2tU/LfGvY5FHgXxXeIaP0zqGInM8htIciOQaZ1YBNkS0R+wXr8n7/MIuIhTlMylkyKYiL0rKC1gSIxFzIlGJ6CYRAk4ycVNqPxRw0KWnvTOgMUr/3PitQxOUi0ywUklV4WoxRFYQkLprTQ/9cWbLoOHW23qhPoKmHSQBRgxc4UEwDePhTRURjl6ij4yFEUba8Bl5+9YTkksSRdzEkdedjLnpWNYW57jzeTxXn+rYHII1wct198S183mcyC1N09T/z+90yeubX5nTCpyPOvnDtfFLs07fDU0HjaNxl7q3zvmcq4Namap3naxxPNDCnK/aUx+3yRWb43kbupZ3s9DmHrWMvX1mXq3xc3cY19L1Jaor0DUphCvPVBoCfgmCNi2ly0V20OplqSvRtL2eKlhhHwHx0t3ncq/nTDV6/rDifx09uST/vFE6a8qUgokn7JuMeBGC4++Z54Pbds+GgHS4H08YpU6btjTKpLFeU0jCvZAIBzPzRAxX29MBLIf94P85x/0S9x4sMpFe1f8y74HADfX/waAddQTKMV+tJ/9lxuOCxTdO9JRTjAQ1/pJnc4X3bIzBJ2EFcwwhRnsOJGZeKvtKDUwTcJNOuTz8DYj/8+fpLR1JfmovXqveelNCeJ4OZH7fJIQVmmyZuNRLV+zkdqRfsXIv5f0613u5f1gw25YH4NatCCZzBvaxdxTssOyr4IVOvv+ypqxy7Q052QXtiB8K+M+GWm1ozNIgorpNvglt70NyitIIM0Ku5A/G9zfemLc/QMyqpsO0zoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=6750c3172f1ecf107e482a8a6fa4e35c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
+        <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>15</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>a350c3172f1ecf107e482a8a6fa4e371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>4f49bd68-8027-46b4-8319-96e1df2efef2</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+VW227iMBD9FZRnQA53eKuoKq3Ui0SrvnQry7Ed8K5JsonDpYh/33HsBBZSFnZTqat9ijIz9sycOcf2y8YRzBk5yO8gRNzuoI9Qu41Qr9emxPW8do96yOsOnboTkDmHyCSMFVbriINpQWRa2EhCwcREEkmyfrYeUlNh7Q3sdCYki3ngjF5e605EYthN8dgZbQ5c55YjicclhD5C7tqTqaekxOwzghyhoPn/rV06zo1hzHQp7brDV4oHjEMNPpEJrztzEjCiwnhdWGJO2EMgd4aZCBTs5ujgVSLeIF+7peN8Dl1RbnzFL7YQGbN/TRR5VHFKVRrbUFNsAnhsijYLIEswt+WjbX0X/6bjyWE84/sL3C3gzbhPUqnGf5bTvTRnS+c0DT5ESoQwdaet50I8mbcfynQe3JtZOkWFzyVkM57rdziXJgA2j/RA9YTsuPzHWbic5NO4EUFWl3XKkBJZ/BGlYuGlSuOycXyGfcElwyKQItCZYGyaPlzyOWTAcxJFIpjiKA4XItsVepk3pxJ+mr4MlxoLMQ2ahOrOm0As0rwB+3Vmfiax0CjcwTawuK4TzmCpzYcTGotI4aVgU6522fMoFqolkd/L/JZxOB9U1p6zrTvJOhlLkiQ7sIGm+EeqMTDQW/RwNqhsSVbFFXSw4BYozYFMtrR/UrbdA4maQe/x5fj8uPjkOKOEHIUHzciat36vKnt0mJlnEb8eHzfaUbs3jpzelR0hA1TNEVIm8WMJXqTAY2lpqv2Fsj5QQGWKvZz4BpvfsL9z8tLquTuewZBxzBOANNljv4sQOlaAWzfmy2RwRi25DO7IqjYpiimt0CoBSMqnGbD7MvhSWK0GOpVpoPN5NZAPq/QGymdW8QX0MTKp/hoYnH69oR3NaBgwoWvc1wG09Y1T9TWF1Wyzablt6nqs22h5LdroUHfYGLIhb/jdYafvd13SJX5zwimwr2mXbrfHOqpo18tkeAYSuQzH+1CUwZO/ZA9tt2Ub5M+zCqWIPq8Y/5EL6YPundMk63g7Ppntdkpb4ZbbGvRbCCtOZ0GIkT70wzSGiRKpAcqmcaSliQ2qXe0HVSmNrOpcGk+27IMurCCy37L3Wbbs4H2G/s/32ee8eaAgIYEh2IzQcAq2XGAq0yRzxCRIzF4V3lOvPwFYKMB/9hAAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a350c3172f1ecf107e482a8a6fa4e371"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="SLA Percentage Timer">a1a50c4573873300d70877186bf6a762</action_type>
+        <action_type_parent display_value="SLA Percentage Timer">6f0ebf3c73833300d70877186bf6a729</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a1a50c4573873300d70877186bf6a762</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>7➛8</order>
+        <parent_ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>af50c3172f1ecf107e482a8a6fa4e35f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>ee287c10-a275-463f-b376-2b776aca9857</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1bbW/iOBD+K1XUj4hLeSkt3/a2QtpTb3sqq/2yVJFxHPDWJDnHoe1W/e83dmKTEMKGHHdts5EqaMbxeOaZZ8YTA9+eLepaY6vnoqGNB8NR/2LU79u2O7IvRqOzi/O5d45G58TqWD5aEbgzYsjxWPDgUD+MRQQDa8RiOfI8s9aERzTwZ9Z4Zp117ZnVmVk4WIWMPN7MvxMspnhJVgjG4eYJaLkiEV34hI8nV9idu7aLe3M86kkTbLieD9w+vA8uhmfpJDfmSOglpoJTf6FW0fLuqUcJcx0PYSKiZM6USgv+ROFECtXM59lsZsX0y1NIrtGcMHk5li+pyplUCi+cINcJfPZkbvAQi4gZX1JfmCEjTRQbeZTX6RIPxUw4CrfiZJazx/irh1fId5EIeJlFAXcJN2O9zLxHhxF/IZZmsK9GX+CvIz1lsNCaOHpF5yHg95FThLr8zqaBvweTeuEYVA4HjRxOQkS5Quz3IGAE+Qp+M/Jv0f7CY/LbJGftURCfp8buhzyvOI/7xvl6MA8rw2wCK6QHJTVFDTaN23nP6+Hcr4yz3Dy24ZWypqGq/KwH5lk1MCWaB+6c3VMZ49oYJzu3sQ4HijKOdlXdU2H71vMJIyviC2eFwhBwdkIerGkWCGgYugsGoq7qM1zlaBdhtb0DoKi78f8r4hTNlSch2ZSLo/AgyPt9EA+2uqS6lLDtfaQY2JfnWVpEBMBg9IfK60nAVyiJ7B/Tm8/FVqzQT8HVKV7rf9TM72iNugz5i24mb0/XaixddG/fUE9ldu+rp2G7rNfTkhatGpNfXqAvdmkUMvT0tW2P2/a4bY+rhKNtj0sUt+1x2x43AdW2PW7bY8Whtj3+5dtjvKTM5cS3xt+e9eGyNgyGQ8RBJggHxZaqgioXgclSkElEmJasApXUnEUX22+QRJjTUHzAMh7WWDFLC0EnzAbaE+4jdk39+2RKxsi7Dqx6lSiVi8uz8GTdjqUynuWt6SQn6/CuBzLeFf0VO1Reb2tU/LfGvY5FHgXxXeIaP0zqGInM8htIciOQaZ1YBNkS0R+wXr8n7/MIuIhTlMylkyKYiL0rKC1gSIxFzIlGJ6CYRAk4ycVNqPxRw0KWnvTOgMUr/3PitQxOUi0ywUklV4WoxRFYQkLprTQ/9cWbLoOHW23qhPoKmHSQBRgxc4UEwDePhTRURjl6ij4yFEUba8Bl5+9YTkksSRdzEkdedjLnpWNYW57jzeTxXn+rYHII1wct198S183mcyC1N09T/z+90yeubX5nTCpyPOvnDtfFLs07fDU0HjaNxl7q3zvmcq4Namap3naxxPNDCnK/aUx+3yRWb43kbupZ3s9DmHrWMvX1mXq3xc3cY19L1Jaor0DUphCvPVBoCfgmCNi2ly0V20OplqSvRtL2eKlhhHwHx0t3ncq/nTDV6/rDifx09uST/vFE6a8qUgokn7JuMeBGC4++Z54Pbds+GgHS4H08YpU6btjTKpLFeU0jCvZAIBzPzRAxX29MBLIf94P85x/0S9x4sMpFe1f8y74HADfX/waAddQTKMV+tJ/9lxuOCxTdO9JRTjAQ1/pJnc4X3bIzBJ2EFcwwhRnsOJGZeKvtKDUwTcJNOuTz8DYj/8+fpLR1JfmovXqveelNCeJ4OZH7fJIQVmmyZuNRLV+zkdqRfsXIv5f0613u5f1gw25YH4NatCCZzBsNi7mnZIdlXwUrdPb9lTVjl2lpzskubEH4VsZ9MtJqR2eQBBXTbfBLbnsblFeQQJoVdiF/Nri/9cS4+weOOX310zoAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=af50c3172f1ecf107e482a8a6fa4e35f"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="SLA Percentage Timer">a1a50c4573873300d70877186bf6a762</action_type>
+        <action_type_parent display_value="SLA Percentage Timer">6f0ebf3c73833300d70877186bf6a729</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>a1a50c4573873300d70877186bf6a762</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>11➛12</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>af50c3172f1ecf107e482a8a6fa4e361</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>64fa3a56-17cd-4983-92c6-a3a705dcbae5</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1bbW/iOBD+K1XUj4gL7y3f9rZC2lNvOZXVflmqyCQOeGuSnO3Qdiv++42dxCSEsCHHXdtspAqacTyeeeaZ8cTAtxeDOMbY6DpoYNr9wah3Ner1TNMZmVejUedquHCHaDTERsvw0BrDnZwiy6X+o0W8IBQcBjaIhnLkZW5sMOPE9+bGeG502ubcaM0N218HFD9NF9+xLWb2Cq8RjMPNE9BygzlZepiNJze2s3BMx+4u7FFXmmDC9aLv9OC9fzXoxJOckCGRLDETjHhLtUoib1+6BFPHcpGNBY/mzIi04E8UTKRQzXyZz+dGSL48B/gWLTCVl2P5EqucS6XwwjByLN+jz/oGF1GO9fiKeEIPaWmkWMt5VqeDXRRSYSnc8pNpxh7tbzK8Rp6DhM+KLPKZg5ke66bmPVkUe0ux0oM9NbqFv5b0lMJCG2wlK1qPPnvgVh7q4jvrBv4RTKqFo186HIRbDAeIMIXY775PMfIU/Hrk36L9hYX4t0nG2rMgvoiNPQ55VnEW953z1WAelIZZB1ZIDwpqihqsG7eznlfDuVcaZ7l57MMrZXVDVflZDcxOOTAlmifunO1LGePKGEc7t7bO9hVlrMRVdU+J7TuZjyleY09YaxQEgLMVMH9D0kBAw9BeUhC1VZ/hKEfbyFbbOwCK2jv/vyJG0EJ5EuBduTgLD/ys3yfxYK9LqkoJ0zxGir55PUzTgmMAg5IfKq8nPlujKLJ/zKaf861Yrp+Cq0t7k/yjZn5HG9SmyFu2U3l7uVFj8aJH+4ZqKtN7XzUN+2W9mpa4aFWYvN1CX+wQHlD0/LVpj5v2uGmPy4SjaY8LFDftcdMe1wHVpj1u2mPFoaY9/uXbY3tFqMOwZ4y/vSSHy4lhMBwgBjKBGSg2VBVUuQhMloJUIsK0aBWopPosOt9+g4TbjATigy3jYYwVsxIh6ITZQHvMPERvifcQTUkZed+CVW8ipXJxeRYerdsyVMbTrDWt6GQd3pOBlHd5f8UBlbf7GhX/jXG3ZeAngT0HO9oPnTpaIrN8CkmuBTKtI4sgWzj5Aev1uvI+F4OLdoySvrRiBCOxewOlBQwJbREynKDjExvzCJzoYhoof9SwkKUnvtOn4dr7HHktgxNVi1RwYslNLmohB0twIL2V5se+uLOV/3iXmDohngImHqS+jai+QgLgW4RCGiqjzJ/5R4o431kDLlt/h3JKZEm8mBU5sj3InG1Ls7Y4x+vJ46P+lsHkFK73G66/Ja7rzedEau+epv5/esdPXPv8TpmU53jazwOui0OaD/iqaTyoG43d2L93zOVMG1TPUr3vYoHnpxTkXt2Y/L5JrN5qyd3Ys6yfpzC10zD19Zl6v8fNzGNfQ9SGqK9A1LoQrzlQaAj4JgjYtJcNFZtDqYakr0bS5nipZoR8B8dL963Sv53Q1ev2w4X8dPbiU/LjicJfVcQUiD5l3WPANBGefc8cDkzTPBsB4uB9PGOVOm/Y4yqSxnlDOAF7IBCW66SImK03OgLpj/tB/vMP+iVuzF9non0o/kXfA4Cbq38DwDjrCZRiPzrO/usdxwXiD5Z0lGEbiGv8pE5ni27RGUKShCXM0IUZ7LiQmXiX2FFoYJyEu3TI5uFdSv6fP0kl1hXkY+LVe81Ld4YRs1cTuc9HCWEUJms6HuXyNR2pA+mXj/x7Sb/u9VHe93fshvVtUIuWOJV5HdPMJ18kPC3/StiR5N9faUMOGRdnnezDlpjt5dwnLS13eAZpUDLh+r/kxrdDeQ0plPDCzGXQDve3nhr3/wA07uzC1ToAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=af50c3172f1ecf107e482a8a6fa4e361"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>17</order>
+        <parent_ui_id>e7f3a913-ba4c-4f28-9143-8a647c109e5a</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>af50c3172f1ecf107e482a8a6fa4e371</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>5a58f7d0-4c5d-4556-9d4b-c0dfa59acf65</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX0XQtWWIFHXKXdE0iwLZdmF3e1MUxogcxlzIkiNRbrxB3n1JST7HTrxwAyy6NwE44pA//5kP43x7dJVwr1zuQ+CjQCkDPyDEj2NIQwE8ToNMEmDuwC1ghmZnhbyshFkvIG9s4PGRkoCTTIQezSj3GCepl4oUPRmmLJYhgRDkcNTmPT2ZTKHqeQ7Lr/0BJsKnKhcVFu7Vt+8Ddw6VuUtj5V497n16rdgcMszN1tFK7b56vZzbtSh5M8NCT9QqeNtnXvdfnI/X5otJsnLowMUHjYVAo0NCXuPAnUEhQJfV0r3SVWMCFYL4XOTL9Y6pKrQ9EWtVoXB+y5XATphTZn8h146sypmjp+jgwl6pIcvRtUc/1OpvozOg9liJxgfeW7ZeTno7u7C8Bg1jI4Trplq7WyqOdeegsQ2aXL/fjnUbPs+1KosupVPQZZd5Mys+df656wO2qtfURgTOrS32oZ0Lcjwtf4xWIm9U0RrYO5KXHPL1CrSuVNZoK+fRbdSX52rThZ+vDubYbpzBfK6Ku8m8Kheqvc+onw3vrOFDmZc/jMxa3RVD4PapQ1M3GN6Y+HUb/gqVsu/+3Rxjku2dfxbqvsGPtusk4RASGng0iE2XpzzxEobmT5YxytKEUx65TwO3Xtbvc6jrjWOmVJP7xj648693atKa3Tlt83il5vqdUbbA3pqnQY9nwk91fIqbBm8baNIuNoiSkMSSJhmVITBp0pElFBKIJDAMInLI5MOEEprE1J9o5NOinPgG4HsncG6h1mcD+wr5K2A/WP1HntMzuwFhl9jRVrznlVyC1/Gy1jhzPnRoTkE79bRscuFk6Ei74xSpphu6N1R4p2rdttVz6Hanj9pNFbQgXhzm57ScTXfv0Rl4yzFCxac3CnOxX9Ij6G+XeBf87SK/CfaIfoAill4MjHmMhZlngA887odpCj6lktB/gf1LxIvk5IzLNogY+GZkC/YLDNhXXL7i9Y/VUQ45lNQDazralGeP1vEq2KPKTqPaR46x+q5YOq0BHaAV1mW+wNrRpQPO+v41pYnv+/+hiXo+c0e4WjuxC9W6Fm9CVBT6qe9T6YkoQY8RST0gaeJRGmRERJzRKP0JRPGTQwjiTfuufn4tjg5Da4z94TZRdd3ga8bnQcaZP3lfFr8i8kuvfu8xPYvtcnug3m6nOZ+6Dz2TwZlMdvN0i7JfkbEdh3c52/H4TVhLKWMyShIvoyA8lkTMTC8/8WLCfGr6iQZh8DOmFzvZrnJ3VNALT6+XLz+cXvRQ0jnTK/x/ev0i00uyiAU8jj1mesz8G5gYomIMvSAUMmYi5lFCLkjU938AByE3qaIRAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=af50c3172f1ecf107e482a8a6fa4e371"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>5</order>
+        <parent_ui_id>06b14085-be76-4794-bee0-5eb781af3bea</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>eb50c3172f1ecf107e482a8a6fa4e35d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>f43ddad8-61c4-4cc4-8c1b-e925247046b9</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1Vy27iMBT9FeQ1oDgBWtiNiiqN1IdEq246VeTYN+DKeYztUBjEv8+N4wBiOohKXUylySr36XOu70meN0QKMiFBKAI6piMe0SgKgyC8HNBkFCU0FBEDANIlOcsAM5dMVWDQdi/oMLAELe36RxUEkbhlr4XGqJCmVGz9dDKJL6QSGnIyeX7pkpJpPMKCJpPNUehcjIoloDD1WoIS5h3Qdl3WtoUM0VmIGxKN/8YXP/pg58kHCy1qUDQIugRWFnIBiCdlykCXZCwXzBZ6TSZWV+jQwMR9rta7jIXMLbYlde7KyF8IgI4C99TZKSBNDk3Gzoz9ABt3OmWWPWB/bivtU/mikBxJuQEJSFml7NWhr0m4L60s8qbEskS11YWqsvyuGQ/ZNWjvCz2VQRBQ1mxr/A259GFRvM1akNcyd5PxRFXBmdpZzFotk8rWcDYEFGTYJ85YWcp8Hpe6WEpXjFCy/lyh0U9V8YZnGjnP+4zXuPs4W9a/Rv/UuZ+YljWJW2yDxdsuMWtzpZgxeyo4w/hnVSNpiHkKsZuCG0Hs1qIu5lqW9hsetQQPfNv1khjAyXWj++3SwHFFDiSx2YQ04jQRw16YhLw34HTcG4sx9NLheHCRDikbsrQ/c3Xb7Z9y+bA2zgDbamPWoj1G77UhCl65q5LiSBhTH+l8nx6q4rNEMfgvh39YDsnw1Ibx8X6hDnruJbGKQxpeXoRBbIEv8iIOas6vwHHPjHGf2SMNnFHxMY2cwaDVyKPbjPcZtb+QY9/NYW3nrgl4kQw/TSSXX0kknsaXV8nftPHyG0ysmws/CQAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=eb50c3172f1ecf107e482a8a6fa4e35d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Fire Event">80a30edeff30311077a95dac793bf19b</action_type>
+        <action_type_parent display_value="Fire Event">15e10e5eff30311077a95dac793bf11e</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>80a30edeff30311077a95dac793bf19b</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <generation_source/>
+        <order>14</order>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>eb50c3172f1ecf107e482a8a6fa4e36f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>0e38a39a-f82b-4e50-9a6a-f6f36533a85c</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+2X227bOBCGX0XQtWWIFHXKXdE0iwLdtrC7vSkKYUQOYy5kyZEoN94g715Skk9x4sQLN8CiexNAIw7585/5MvK3O1cJ98LlPgQ+CpQy8ANC/DiGNBTA4zTIJQHmjtwS5mhW1sirWpjnJRStDdzdURJwkovQoznlHuMk9VKRoifDlMUyJBCCHE+6vPt7kylUsyhg9XXYwET4TBWixtK9+PZ95C6gNmdprN2LuwevXiq2gBwLs3SyVvtQvV4t7LOoeDvHUmdqHfwwZF4Ob5z3l+aNSbJy6MjFW42lQKNDQtHgyJ1DKUBX9cq90HVrAjWC+FQWq82KmSq13REbVaNw/iiUwF6YU+V/I9eOrKu5o2fo4NIeqSEv0LVb3zbqH6MzoHZbicYHPli2ecwGO/uwvAQNUyOE67beuFspjk3voLEN2kK/3Y31Cz4ttKrKPqVX0GdXRTsvP/b+uZsNdqrXNkYELqwt9qK9C3I6q35M1iKvVNkZODhSVByKzRNoXau81VbOnduqL4/Vpg8/Xh0ssFs4h8VCldfZoq6WqjvPqJ+Pr63hY1lUP4zMRl2XY+D2qmNTNxhfmfhlF/4KtbL3/tNsY5LtmX+V6qbF97brJOEQEhp4NIhNl6c88RKG5k+eM8rShFMeufcjt1k1bwtomq1jplTZTWsv3Ps3OJV1ZvdO2zxeq4V+Y5QtcbDmfjTgmfBjHZ/itsG7Bsq6hy2iMicSoiSgMgQmTTqyhEICkQSGQRweMnmbUUKTmPqZRj4rq8w3AN9kQUZ8P/uMNbeVPpXbF9xize27ZX/AY7ca0N3ysA/uZCc+YEvOge101WicO+96QmegnWZWtYVwcnSkXXEMWNMU/R1qvFaN7rrrMYL73Sfdoho6Hs/O9GNaToZ88OgEyuUUoeazK4WFeFjSJ/4D7JZ4n//dIr8K/Yh+gCKWXgyMeYyFuWe4Dzzuh2kKPqWS0H9B/3Pgi+ToqMu3iBj45mSH+TPM2Rccvub183orhxxKGoA1HW3K84DW6To4oMqOozpEnmL1TblyOgN6QGtsqmKJjaMrB5zN+RtKE9/3/0OD9XTmnuBq48Q+VJtavApRUeinvk+lJ6IEPUYk9YCkiUdpkBMRcUaj9BcQxY8OIYi37bv+Cls+OROtMfb7LVNN0+JLpuhBxolfvs+LXxP5ZVD/4DIDi93j7kD9sJvmfOxfDEwGJzLZz9Mdyn5HxvYc3udsz+NXYS2ljMkoSbycgvBYEjEzvfzEiwnzqeknGoTBr5he7Gi7yv1RQc88vZ4//HB60UNJp0yv8P/p9ZtML8kiFvA49pjpMfNrMDFExRh6QShkzETMo4SckajvPwHxiQHoqREAAA==</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=eb50c3172f1ecf107e482a8a6fa4e36f"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=5f5083172f1ecf107e482a8a6fa4e3e5^sys_idNOT IN2750c3172f1ecf107e482a8a6fa4e357,2b50c3172f1ecf107e482a8a6fa4e354,ab50c3172f1ecf107e482a8a6fa4e358,af50c3172f1ecf107e482a8a6fa4e352,af50c3172f1ecf107e482a8a6fa4e355"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">56d136872f9a4f107e482a8a6fa4e3db</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>11</order>
+        <outputs_assigned/>
+        <parent_ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2750c3172f1ecf107e482a8a6fa4e357</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">4c8cae0b2f5a4f107e482a8a6fa4e3b0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2b50c3172f1ecf107e482a8a6fa4e354</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>06b14085-be76-4794-bee0-5eb781af3bea</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">b2d63e032fda4f107e482a8a6fa4e327</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="For Each">098e1dc5c3e232002841b63b12d3ae33</logic_definition>
+        <order>16</order>
+        <outputs_assigned/>
+        <parent_ui_id>979a4572-4eda-42c8-9947-17e8638a7ee7</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>ab50c3172f1ecf107e482a8a6fa4e358</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>e7f3a913-ba4c-4f28-9143-8a647c109e5a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/51TXWvjMBD8L3pOjD+CL85baSkU2iukpS9HCWtplYiTJZ8kJ/WZ/PdbxY5b+nhP9o52Z2fG8sBsF9ou+Fd7473aG7b59b5gykSM3gdmoEG2YSpg49mCHUF3sR6GlVxVtSjXy3Wa/1iuynq1XBdZtaxKzITMUaLMky1y64Q/n2lUKN9q6N/+n4EflBYOJ5EtONIW0LHN8O1ICVqQVUJWWVrxIi+LPE3z9Sqry6LOclEAipIINdSoqfVhcvfNbOjbWLpRwgQ8TjPbGaVHFJGnC4YfAY1AWi9Be1ywBoyAYF3PNsF1BDgE8Wx0P3cclAlEx2Lvh1d/aWOWprFRIhniOB7O5W7KcYTlHQR4IWoeOje18oNVHP0YhUAJnQ63X7Gx4bkNyppxJECtr9NWd435OSbBZoLrZyOk8yQC22g0Sp98yJeDPW2vKu+VuYQyHWrLQc8VhOBU3YWoZ2CosSGiXQNtq8x+1zp7VJdh0tIke01FIrU90dJ4RRPgUXhCuUJyT/jdBX4Dp6KLJ6Kh4fOC+d7favD+0wuFuPvTRSWjs8nDbowhjnCn2nBDC444yT2/x1s/cs+ZcuVJwmvEHq7/Sjzo6QYp/hU6Wfc7iv/Ezv8AsZp04XUDAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">187c2e0b2f5a4f107e482a8a6fa4e343</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Do the following in Parallel">5d31e5dedfe50300b61ecae83df26326</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>af50c3172f1ecf107e482a8a6fa4e352</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">f4cf6e032f9a4f107e482a8a6fa4e3a9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Event-Driven SLA Percentage Monitoring and Escalation for Project Issues">5f5083172f1ecf107e482a8a6fa4e3e5</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="Parallel Branch">a1168de173311300b61e66476bf6a7d0</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <parent_ui_id>035d3c38-933b-42c1-a4aa-ec4a3adc195a</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>af50c3172f1ecf107e482a8a6fa4e355</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <ui_id>0514c8ac-e571-41c7-a38a-0d46baca567f</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_hub_flow_variable action="delete_multiple" query="model=5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>task_sla_record</element>
+        <help/>
+        <hint/>
+        <label>task_sla_record</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5083172f1ecf107e482a8a6fa4e3e5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2350c3172f1ecf107e482a8a6fa4e33a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>sla_flow_inputs</element>
+        <help/>
+        <hint/>
+        <label>sla_flow_inputs</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_5f5083172f1ecf107e482a8a6fa4e3e5</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:17</sys_created_on>
+        <sys_id>2f5083172f1ecf107e482a8a6fa4e3fc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:17</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_5f5083172f1ecf107e482a8a6fa4e3e5"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>b61bee072f5a4f107e482a8a6fa4e3ea</sys_id>
+        <latest_snapshot>5f5083172f1ecf107e482a8a6fa4e3e5</latest_snapshot>
+        <compiler_build>glide-australia-02-11-2026__patch2-04-17-2026_04-29-2026_2044.zip</compiler_build>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=b61bee072f5a4f107e482a8a6fa4e3ea^sys_idNOT INc860c3172f1ecf107e482a8a6fa4e3d1"/>
+    <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
+        <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"c860c3172f1ecf107e482a8a6fa4e3d1","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
+        <plan_id>b61bee072f5a4f107e482a8a6fa4e3ea</plan_id>
+        <snapshot>8e11cf572f1ecf107e482a8a6fa4e3ba</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-31 01:54:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c860c3172f1ecf107e482a8a6fa4e3d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-31 01:54:19</sys_updated_on>
+        <trigger display_value="sla_task">8860c3172f1ecf107e482a8a6fa4e3d0</trigger>
+    </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=b61bee072f5a4f107e482a8a6fa4e3ea"/>
+</record_update>

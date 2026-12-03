@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_package_dependency_m2m">
+    <sys_package_dependency_m2m action="INSERT_OR_UPDATE">
+        <dependency display_value="Data Lookup and Record Matching Support" source="com.glide.data_lookup">e74ede7d08a403100a22e9371c04a409</dependency>
+        <min_version>1.0.6</min_version>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 00:48:28</sys_created_on>
+        <sys_id>6bfa9ca42fde47907e482a8a6fa4e347</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 00:48:28</sys_updated_on>
+    </sys_package_dependency_m2m>
+</record_update>

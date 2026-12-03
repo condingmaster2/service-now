@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true,update_synch=true" db_object_id="3154a0682f1287907e482a8a6fa4e38f" extends="dl_matcher" label="Project Priority Lookup" max_length="40" name="x_2128720_techno_0_project_priority_lookup" type="collection">
+        <element choice="1" label="Proirity" max_length="40" name="proirity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="2" value="Low"/>
+                <element inactive_on_update="false" label="High" sequence="0" value="High"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+            </choice>
+        </element>
+        <element choice="1" label="Impact" max_length="40" name="impact" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+                <element inactive_on_update="false" label="High" sequence="0" value="High"/>
+                <element inactive_on_update="false" label="Low" sequence="2" value="Low"/>
+            </choice>
+        </element>
+        <element choice="1" label="Project Size" max_length="40" name="project_size" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Enterprise" sequence="3" value="Enterprise"/>
+                <element inactive_on_update="false" label="Large" sequence="2" value="Large"/>
+                <element inactive_on_update="false" label="Small" sequence="0" value="Small"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+            </choice>
+        </element>
+        <element choice="1" label="Urgency" max_length="40" name="urgency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="Medium"/>
+                <element inactive_on_update="false" label="High" sequence="0" value="High"/>
+                <element inactive_on_update="false" label="Low" sequence="2" value="Low"/>
+            </choice>
+        </element>
+        <element label="No of developers" max_length="40" name="no_of_developers" type="string"/>
+    </element>
+</database>

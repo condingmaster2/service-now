@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>101</order>
+        <published_ref/>
+        <question display_value="Role">02919ac62f1647107e482a8a6fa4e3b1</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-27 01:18:50</sys_created_on>
+        <sys_id>0ad1d60e2f1647107e482a8a6fa4e32a</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>QA</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>question_choice_0ad1d60e2f1647107e482a8a6fa4e32a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-27 04:52:02</sys_updated_on>
+        <text>QA</text>
+        <value>3</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=0ad1d60e2f1647107e482a8a6fa4e32a"/>
+</record_update>

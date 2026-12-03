@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="d7f279d02f4ac7107e482a8a6fa4e3a8" extends="task" max_length="40" name="x_2128720_techno_0_project_issue" type="collection">
+        <element label="Closed Date" max_length="40" name="closed_date" type="glide_date"/>
+        <element label="Resolution Notes" max_length="4000" name="resolution_notes" type="journal_input"/>
+        <element choice="1" label="Severity" max_length="40" name="severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Major" sequence="1" value="Major"/>
+                <element inactive_on_update="false" label="Critical" sequence="0" value="Critical"/>
+                <element inactive_on_update="false" label="Minor" sequence="2" value="Minor"/>
+            </choice>
+        </element>
+        <element choice="1" label="Issue Category" max_length="40" name="issue_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ui Asset /Mockup" sequence="4" value="Ui Asset /Mockup"/>
+                <element inactive_on_update="false" label="Enviournment ANd Access" sequence="2" value="Enviournment ANd Access"/>
+                <element inactive_on_update="false" label="Ci CD &amp; Pipeline" sequence="0" value="Ci CD &amp; Pipeline"/>
+                <element inactive="true" inactive_on_update="true" label="Security Validation" sequence="0" value="Security Validation"/>
+                <element inactive_on_update="false" label="Security iolation" sequence="3" value="Security iolation"/>
+                <element inactive_on_update="false" label="Database and Api" sequence="1" value="Database and Api"/>
+            </choice>
+        </element>
+        <element label="Project" max_length="32" name="project" reference="x_2128720_techno_0_technova_project_management" type="reference"/>
+    </element>
+</database>

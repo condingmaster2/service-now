@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="metric_definition">
+    <metric_definition action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <description>kjhvcvhjkl</description>
+        <field>state</field>
+        <name>pppppppppppppp</name>
+        <number>MTRC0010004</number>
+        <order>100</order>
+        <script/>
+        <sys_class_name>metric_definition</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-17 11:15:16</sys_created_on>
+        <sys_id>1c1a784f2f86cb507e482a8a6fa4e3fa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>pppppppppppppp</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>metric_definition_1c1a784f2f86cb507e482a8a6fa4e3fa</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-17 11:15:16</sys_updated_on>
+        <table>x_2128720_techno_0_project_issue</table>
+        <timeline>true</timeline>
+        <type>field_value_duration</type>
+    </metric_definition>
+</record_update>

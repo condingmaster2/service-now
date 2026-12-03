@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-13 01:29:32</sys_created_on>
+        <sys_id>b9bd0ae12fc243507e482a8a6fa4e3d8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>.technova.qa</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_security_acl display_value="x_2128720_techno_0_resource_allocation">c98d86e12fc243507e482a8a6fa4e362</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_b9bd0ae12fc243507e482a8a6fa4e3d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-13 01:29:32</sys_updated_on>
+        <sys_user_role display_value="technova.qa" name="technova.qa">07f377972ff903107e482a8a6fa4e35f</sys_user_role>
+    </sys_security_acl_role>
+</record_update>

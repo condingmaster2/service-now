@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="" label="TechNova Project Management" language="en" table="x_2128720_techno_0_technova_project_management">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element/>
+            <help/>
+            <hint/>
+            <label>TechNova Project Management</label>
+            <language>en</language>
+            <name>x_2128720_techno_0_technova_project_management</name>
+            <plural>TechNova Project Managements</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-07-08 12:51:51</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>TechNova Project Management</sys_name>
+            <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+            <sys_update_name>sys_documentation_x_2128720_techno_0_technova_project_management__en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-07-08 12:51:51</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

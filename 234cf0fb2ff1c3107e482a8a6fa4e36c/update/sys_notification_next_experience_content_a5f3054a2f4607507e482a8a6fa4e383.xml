@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_notification_next_experience_content">
+    <sys_notification_next_experience_content action="INSERT_OR_UPDATE">
+        <action_name/>
+        <action_payload/>
+        <active>true</active>
+        <is_default>false</is_default>
+        <message><![CDATA[
+Name: ${name}
+Expected Finish Date: ${expected_finish_date}
+No Of Archietect: ${no_of_archietect}
+No Of Delelopers: ${no_of_delelopers}
+No Of Developer: ${no_of_developer}
+No Of Qa: ${no_of_qa}
+Description: ${description}]]></message>
+        <message_heading><![CDATA[New Project Assigned
+Name: ${name}]]></message_heading>
+        <name>Assigned User </name>
+        <notification display_value="Notii on Project Assigned">4172490e2fc207507e482a8a6fa4e37f</notification>
+        <route display_value="Next Experience Route">bccd1214533201107cd3ddeeff7b1289</route>
+        <sys_class_name>sys_notification_next_experience_content</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-14 09:27:47</sys_created_on>
+        <sys_id>a5f3054a2f4607507e482a8a6fa4e383</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Assigned User </sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>sys_notification_next_experience_content_a5f3054a2f4607507e482a8a6fa4e383</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-14 09:27:47</sys_updated_on>
+        <use_action>false</use_action>
+    </sys_notification_next_experience_content>
+</record_update>

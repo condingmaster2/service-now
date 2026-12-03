@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_2128720_techno_0_esource_group_lookup">
+    <x_2128720_techno_0_esource_group_lookup action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <assigned_role>Architecct</assigned_role>
+        <group display_value="TechNova Architects" name="TechNova Architects">05b937932f3d03107e482a8a6fa4e3c7</group>
+        <order>100</order>
+        <sys_class_name>x_2128720_techno_0_esource_group_lookup</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-07-22 01:12:13</sys_created_on>
+        <sys_id>174020602f1287907e482a8a6fa4e3d3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>100</sys_name>
+        <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
+        <sys_update_name>x_2128720_techno_0_esource_group_lookup_174020602f1287907e482a8a6fa4e3d3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-07-22 01:12:13</sys_updated_on>
+    </x_2128720_techno_0_esource_group_lookup>
+</record_update>

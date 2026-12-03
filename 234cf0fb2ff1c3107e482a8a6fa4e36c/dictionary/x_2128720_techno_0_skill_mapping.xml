@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="0d63989a2f5687107e482a8a6fa4e396" extends="sys_import_set_row" label="Skill mapping" max_length="40" name="x_2128720_techno_0_skill_mapping" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Proficiency" label="Proficiency" max_length="40" name="u_proficiency" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Skill Name" label="Skill Name" max_length="40" name="u_skill_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Employee Email" label="Employee Email" max_length="40" name="u_employee_email" type="string"/>
+    </element>
+</database>
