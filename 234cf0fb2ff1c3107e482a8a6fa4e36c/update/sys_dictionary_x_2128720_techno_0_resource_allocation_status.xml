@@ -2,7 +2,7 @@
     <sys_dictionary action="INSERT_OR_UPDATE" element="status" table="x_2128720_techno_0_resource_allocation">
         <active>true</active>
         <array>false</array>
-        <attributes/>
+        <attributes>edge_encryption_enabled=true</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -13,7 +13,7 @@
         <choice>1</choice>
         <choice_field/>
         <choice_table/>
-        <column_label>status</column_label>
+        <column_label>Statuss</column_label>
         <comments/>
         <create_roles/>
         <default_value/>
@@ -53,13 +53,13 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-07-08 18:11:51</sys_created_on>
-        <sys_name>status</sys_name>
+        <sys_name>Statuss</sys_name>
         <sys_package display_value="TechNova Project Management" source="x_2128720_techno_0">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_package>
         <sys_policy/>
         <sys_scope display_value="TechNova Project Management">234cf0fb2ff1c3107e482a8a6fa4e36c</sys_scope>
         <sys_update_name>sys_dictionary_x_2128720_techno_0_resource_allocation_status</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-07-08 18:11:51</sys_updated_on>
+        <sys_updated_on>2026-12-03 07:27:22</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

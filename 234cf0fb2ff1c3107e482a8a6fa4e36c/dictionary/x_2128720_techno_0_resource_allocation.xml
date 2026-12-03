@@ -11,15 +11,15 @@
                 <element inactive_on_update="false" label="Developer" sequence="1" value="Developer"/>
             </choice>
         </element>
-        <element choice="1" label="status" max_length="40" name="status" type="choice">
+        <element attributes="edge_encryption_enabled=true" choice="1" label="Statuss" max_length="40" name="status" type="choice">
             <choice>
-                <element inactive="true" inactive_on_update="true" label="Approval Requested" sequence="2" value="Approval Requested"/>
+                <element inactive="true" inactive_on_update="true" label="Approval Requested" sequence="4" value="Approval Requested"/>
                 <element inactive="true" inactive_on_update="true" label="-TBDTARGET-x_2128720_techno_0_resource_allocation" sequence="0" value="-TBDTARGET-x_2128720_techno_0_resource_allocation"/>
-                <element inactive="true" inactive_on_update="true" label="Approval" sequence="1" value="Approval"/>
-                <element inactive_on_update="false" label="Approved" sequence="3" value="Approved"/>
-                <element inactive_on_update="false" label="Pending" sequence="1" value="Pending"/>
-                <element inactive_on_update="false" label="Rejected" sequence="2" value="Rejected"/>
-                <element inactive_on_update="false" label="New" sequence="0" value="New"/>
+                <element inactive="true" inactive_on_update="true" label="Approval" sequence="2" value="Approval"/>
+                <element inactive_on_update="false" label="Approved" sequence="6" value="Approved"/>
+                <element inactive_on_update="false" label="Pending" sequence="3" value="Pending"/>
+                <element inactive_on_update="false" label="Rejected" sequence="5" value="Rejected"/>
+                <element inactive_on_update="false" label="New" sequence="1" value="New"/>
             </choice>
         </element>
         <element label="Comments" max_length="4000" name="comments" type="journal"/>
