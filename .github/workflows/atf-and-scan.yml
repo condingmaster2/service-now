@@ -10,15 +10,6 @@ jobs:
   quality-gate:
     runs-on: ubuntu-latest
     steps:
-      # Step 1: Pull the latest GitHub code into the instance
-      - name: Apply Changes
-        uses: ServiceNow/sncicd-apply-changes@2.0.0
-        env:
-          nowUsername: ${{ secrets.SN_USERNAME }}
-          nowPassword: ${{ secrets.SN_PASSWORD }}
-          nowSourceInstance: ${{ vars.SN_INSTANCE_DOMAIN }}
-          appSysID: 234cf0fb2ff1c3107e482a8a6fa4e36c
-          branch: sn_instances/dev424445
 
       # Step 2: Run the ATF test suite (the job stops here if it fails)
       - name: Run ATF Suite
@@ -39,3 +30,12 @@ jobs:
           nowUsername: ${{ secrets.SN_USERNAME }}
           nowPassword: ${{ secrets.SN_PASSWORD }}
           nowScanInstance: ${{ vars.SN_INSTANCE_DOMAIN }}
+           # Step 1: Pull the latest GitHub code into the instance
+      - name: Apply Changes
+        uses: ServiceNow/sncicd-apply-changes@2.0.0
+        env:
+          nowUsername: ${{ secrets.SN_USERNAME }}
+          nowPassword: ${{ secrets.SN_PASSWORD }}
+          nowSourceInstance: ${{ vars.SN_INSTANCE_DOMAIN }}
+          appSysID: 234cf0fb2ff1c3107e482a8a6fa4e36c
+          branch: sn_instances/dev424445
